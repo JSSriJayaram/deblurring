@@ -1,0 +1,6 @@
+torch
+torchvision
+numpy
+tifffile
+scikit-image
+Pillow
