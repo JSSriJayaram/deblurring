@@ -1,0 +1,14 @@
+{'kernel': 'disk r=5', 'r_true': 5.0, 'r_nonblind': 7.0, 'rel_err': 0.49741966728042286, 'reblur_psnr_vs_clean': 40.05640988982703, 'r_blind': [5.0, 5.0, 5.0, 5.0, 5.0], 'r_blind_mean': 5.0}
+{'kernel': 'disk r=10', 'r_true': 10.0, 'r_nonblind': 11.0, 'rel_err': 0.3401367233567793, 'reblur_psnr_vs_clean': 50.27443174293663, 'r_blind': [10.0, 10.0, 10.0, 10.0, 10.0], 'r_blind_mean': 10.0}
+{'kernel': 'disk r=20', 'r_true': 20.0, 'r_nonblind': 20.5, 'rel_err': 0.2525317179249491, 'reblur_psnr_vs_clean': 56.952399865476195, 'r_blind': [20.0, 20.0, 20.0, 20.0, 20.0], 'r_blind_mean': 20.0}
+{'kernel': 'disk r=40', 'r_true': 40.0, 'r_nonblind': 40.0, 'rel_err': 0.18086463537356975, 'reblur_psnr_vs_clean': 61.90471177043679, 'r_blind': [40.0, 40.0, 40.0, 40.0, 40.0], 'r_blind_mean': 40.0}
+{'kernel': 'disk r=80', 'r_true': 80.0, 'r_nonblind': 80.0, 'rel_err': 0.13104152120940177, 'reblur_psnr_vs_clean': 64.15888849945291, 'r_blind': [80.0, 80.0, 80.0, 80.0, 80.0], 'r_blind_mean': 80.0}
+{'kernel': 'disk r=120', 'r_true': 120.0, 'r_nonblind': 120.0, 'rel_err': 0.11959134151386175, 'reblur_psnr_vs_clean': 58.5676463347571, 'r_blind': [120.0, 120.0, 119.5, 119.5, 120.0], 'r_blind_mean': 119.8}
+{'kernel': 'disk r=160', 'r_true': 160.0, 'r_nonblind': 160.0, 'rel_err': 0.1309704602784774, 'reblur_psnr_vs_clean': 55.03864688818845, 'r_blind': [159.5, 159.0, 162.0, 159.5, 159.5], 'r_blind_mean': 159.9}
+{'kernel': 'disk r=200', 'r_true': 200.0, 'r_nonblind': 199.5, 'rel_err': 0.16675581148908886, 'reblur_psnr_vs_clean': 53.02292766941006, 'r_blind': [198.5, 198.5, 201.0, 198.5, 198.5], 'r_blind_mean': 199.0}
+{'kernel': 'disk r=240', 'r_true': 240.0, 'r_nonblind': 238.5, 'rel_err': 0.24372537593915972, 'reblur_psnr_vs_clean': 48.70512747255562, 'r_blind': [238.0, 238.0, 238.0, 238.0, 238.0], 'r_blind_mean': 238.0}
+{'kernel': 'HDC level 3 kernel', 'r_true': 20.5, 'r_nonblind': 20.0, 'rel_err': 0.13000662510394445, 'reblur_psnr_vs_clean': 40.88885576292154, 'r_blind': [19.0, 19.0, 19.0, 19.0, 19.0], 'r_blind_mean': 19.0}
+{'kernel': 'HDC level 7 kernel', 'r_true': 54.5, 'r_nonblind': 52.5, 'rel_err': 0.14152786920584723, 'reblur_psnr_vs_clean': 44.733976925625164, 'r_blind': [53.0, 53.0, 53.0, 53.0, 53.0], 'r_blind_mean': 53.0}
+{'kernel': 'HDC level 12 kernel', 'r_true': 98.5, 'r_nonblind': 93.0, 'rel_err': 0.1790062012202169, 'reblur_psnr_vs_clean': 46.7555022612175, 'r_blind': [94.0, 94.0, 94.0, 94.0, 94.0], 'r_blind_mean': 94.0}
+{'kernel': 'HDC level 15 kernel', 'r_true': 131.5, 'r_nonblind': 126.0, 'rel_err': 0.263142998913325, 'reblur_psnr_vs_clean': 47.367304823820454, 'r_blind': [128.5, 128.5, 128.5, 128.0, 128.0], 'r_blind_mean': 128.3}
+{'kernel': 'HDC level 19 kernel', 'r_true': 229.5, 'r_nonblind': 225.0, 'rel_err': 0.5311688831817689, 'reblur_psnr_vs_clean': 42.906600792768444, 'r_blind': [220.5, 123.0, 220.0, 220.5, 85.0], 'r_blind_mean': 173.8}
