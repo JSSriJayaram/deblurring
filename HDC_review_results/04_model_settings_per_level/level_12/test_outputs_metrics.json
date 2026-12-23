@@ -1,0 +1,341 @@
+{
+  "count": 40,
+  "mean": {
+    "psnr_blurred": 15.14980497556763,
+    "psnr_restored": 21.284434873459766,
+    "cer_restored": 0.3812651209677419,
+    "cer_sharp_reference": 0.20605342741935484,
+    "per_font": {
+      "Times": {
+        "psnr_restored": 20.835043902511234,
+        "cer_restored": 0.5131552419354839
+      },
+      "Verdana": {
+        "psnr_restored": 21.733825844408294,
+        "cer_restored": 0.24937499999999999
+      }
+    }
+  },
+  "metrics": [
+    {
+      "id": "times_0001",
+      "font": "Times",
+      "psnr_blurred": 15.309791557436625,
+      "psnr_restored": 20.164843053472765,
+      "cer_restored": 0.4375,
+      "cer_sharp_reference": 0.1875
+    },
+    {
+      "id": "times_0002",
+      "font": "Times",
+      "psnr_blurred": 15.519620598245748,
+      "psnr_restored": 20.789633990841562,
+      "cer_restored": 0.46875,
+      "cer_sharp_reference": 0.125
+    },
+    {
+      "id": "times_0003",
+      "font": "Times",
+      "psnr_blurred": 15.920019407966237,
+      "psnr_restored": 21.005277183703885,
+      "cer_restored": 0.59375,
+      "cer_sharp_reference": 0.46875
+    },
+    {
+      "id": "times_0004",
+      "font": "Times",
+      "psnr_blurred": 15.612529319852976,
+      "psnr_restored": 21.091532735170325,
+      "cer_restored": 0.5625,
+      "cer_sharp_reference": 0.15625
+    },
+    {
+      "id": "times_0005",
+      "font": "Times",
+      "psnr_blurred": 15.33895900226818,
+      "psnr_restored": 20.707592435959917,
+      "cer_restored": 0.5625,
+      "cer_sharp_reference": 0.25
+    },
+    {
+      "id": "times_0006",
+      "font": "Times",
+      "psnr_blurred": 15.27043489475237,
+      "psnr_restored": 20.33793114367584,
+      "cer_restored": 0.5625,
+      "cer_sharp_reference": 0.4375
+    },
+    {
+      "id": "times_0007",
+      "font": "Times",
+      "psnr_blurred": 15.420423509788852,
+      "psnr_restored": 20.83731609545088,
+      "cer_restored": 0.5483870967741935,
+      "cer_sharp_reference": 0.25806451612903225
+    },
+    {
+      "id": "times_0008",
+      "font": "Times",
+      "psnr_blurred": 15.591323389599443,
+      "psnr_restored": 21.200513863469823,
+      "cer_restored": 0.59375,
+      "cer_sharp_reference": 0.09375
+    },
+    {
+      "id": "times_0009",
+      "font": "Times",
+      "psnr_blurred": 15.575103095272734,
+      "psnr_restored": 20.591644041535847,
+      "cer_restored": 0.75,
+      "cer_sharp_reference": 0.28125
+    },
+    {
+      "id": "times_0010",
+      "font": "Times",
+      "psnr_blurred": 15.591333648842838,
+      "psnr_restored": 20.630455153122217,
+      "cer_restored": 0.4375,
+      "cer_sharp_reference": 0.1875
+    },
+    {
+      "id": "times_0011",
+      "font": "Times",
+      "psnr_blurred": 15.552996560509895,
+      "psnr_restored": 20.547898051266987,
+      "cer_restored": 0.4838709677419355,
+      "cer_sharp_reference": 0.12903225806451613
+    },
+    {
+      "id": "times_0012",
+      "font": "Times",
+      "psnr_blurred": 15.67281662834505,
+      "psnr_restored": 20.899723445253763,
+      "cer_restored": 0.40625,
+      "cer_sharp_reference": 0.28125
+    },
+    {
+      "id": "times_0013",
+      "font": "Times",
+      "psnr_blurred": 15.716027262959145,
+      "psnr_restored": 21.06642609350502,
+      "cer_restored": 0.5,
+      "cer_sharp_reference": 0.34375
+    },
+    {
+      "id": "times_0014",
+      "font": "Times",
+      "psnr_blurred": 15.556915752803576,
+      "psnr_restored": 21.175804942710393,
+      "cer_restored": 0.5,
+      "cer_sharp_reference": 0.28125
+    },
+    {
+      "id": "times_0015",
+      "font": "Times",
+      "psnr_blurred": 15.24372568655059,
+      "psnr_restored": 20.794164934796523,
+      "cer_restored": 0.5,
+      "cer_sharp_reference": 0.15625
+    },
+    {
+      "id": "times_0016",
+      "font": "Times",
+      "psnr_blurred": 15.417711932796356,
+      "psnr_restored": 21.049252370702494,
+      "cer_restored": 0.46875,
+      "cer_sharp_reference": 0.21875
+    },
+    {
+      "id": "times_0017",
+      "font": "Times",
+      "psnr_blurred": 15.780364927696969,
+      "psnr_restored": 20.927610198539995,
+      "cer_restored": 0.59375,
+      "cer_sharp_reference": 0.1875
+    },
+    {
+      "id": "times_0018",
+      "font": "Times",
+      "psnr_blurred": 15.54881471989382,
+      "psnr_restored": 20.854943162250233,
+      "cer_restored": 0.4375,
+      "cer_sharp_reference": 0.15625
+    },
+    {
+      "id": "times_0019",
+      "font": "Times",
+      "psnr_blurred": 15.23823460123651,
+      "psnr_restored": 20.72762320474216,
+      "cer_restored": 0.46875,
+      "cer_sharp_reference": 0.03125
+    },
+    {
+      "id": "times_0020",
+      "font": "Times",
+      "psnr_blurred": 15.732661518296103,
+      "psnr_restored": 21.30069195005413,
+      "cer_restored": 0.3870967741935484,
+      "cer_sharp_reference": 0.16129032258064516
+    },
+    {
+      "id": "verdana_0001",
+      "font": "Verdana",
+      "psnr_blurred": 14.708561586767125,
+      "psnr_restored": 21.71185388538526,
+      "cer_restored": 0.21875,
+      "cer_sharp_reference": 0.21875
+    },
+    {
+      "id": "verdana_0002",
+      "font": "Verdana",
+      "psnr_blurred": 14.922940678660746,
+      "psnr_restored": 21.55645012250149,
+      "cer_restored": 0.25,
+      "cer_sharp_reference": 0.125
+    },
+    {
+      "id": "verdana_0003",
+      "font": "Verdana",
+      "psnr_blurred": 14.74694903342139,
+      "psnr_restored": 21.867923434716072,
+      "cer_restored": 0.375,
+      "cer_sharp_reference": 0.15625
+    },
+    {
+      "id": "verdana_0004",
+      "font": "Verdana",
+      "psnr_blurred": 14.917846612806077,
+      "psnr_restored": 21.84368977009462,
+      "cer_restored": 0.15625,
+      "cer_sharp_reference": 0.3125
+    },
+    {
+      "id": "verdana_0005",
+      "font": "Verdana",
+      "psnr_blurred": 15.195962579298586,
+      "psnr_restored": 22.022633318386333,
+      "cer_restored": 0.3,
+      "cer_sharp_reference": 0.1
+    },
+    {
+      "id": "verdana_0006",
+      "font": "Verdana",
+      "psnr_blurred": 14.731738675934656,
+      "psnr_restored": 21.868908225762,
+      "cer_restored": 0.1875,
+      "cer_sharp_reference": 0.21875
+    },
+    {
+      "id": "verdana_0007",
+      "font": "Verdana",
+      "psnr_blurred": 14.83930327163765,
+      "psnr_restored": 21.824851016338073,
+      "cer_restored": 0.28125,
+      "cer_sharp_reference": 0.125
+    },
+    {
+      "id": "verdana_0008",
+      "font": "Verdana",
+      "psnr_blurred": 14.676009891038863,
+      "psnr_restored": 21.92496757878077,
+      "cer_restored": 0.15625,
+      "cer_sharp_reference": 0.15625
+    },
+    {
+      "id": "verdana_0009",
+      "font": "Verdana",
+      "psnr_blurred": 14.484486801703918,
+      "psnr_restored": 21.425409646072,
+      "cer_restored": 0.28125,
+      "cer_sharp_reference": 0.3125
+    },
+    {
+      "id": "verdana_0010",
+      "font": "Verdana",
+      "psnr_blurred": 14.509307092049168,
+      "psnr_restored": 21.39672159592586,
+      "cer_restored": 0.28125,
+      "cer_sharp_reference": 0.1875
+    },
+    {
+      "id": "verdana_0011",
+      "font": "Verdana",
+      "psnr_blurred": 14.888219230302314,
+      "psnr_restored": 21.95789008641413,
+      "cer_restored": 0.375,
+      "cer_sharp_reference": 0.21875
+    },
+    {
+      "id": "verdana_0012",
+      "font": "Verdana",
+      "psnr_blurred": 14.62223498437045,
+      "psnr_restored": 21.3177509646991,
+      "cer_restored": 0.46875,
+      "cer_sharp_reference": 0.375
+    },
+    {
+      "id": "verdana_0013",
+      "font": "Verdana",
+      "psnr_blurred": 14.617789314862506,
+      "psnr_restored": 21.558269096872067,
+      "cer_restored": 0.25,
+      "cer_sharp_reference": 0.21875
+    },
+    {
+      "id": "verdana_0014",
+      "font": "Verdana",
+      "psnr_blurred": 14.92250844822957,
+      "psnr_restored": 21.907704610017813,
+      "cer_restored": 0.15625,
+      "cer_sharp_reference": 0.09375
+    },
+    {
+      "id": "verdana_0015",
+      "font": "Verdana",
+      "psnr_blurred": 14.752127176189838,
+      "psnr_restored": 21.76851565727834,
+      "cer_restored": 0.1875,
+      "cer_sharp_reference": 0.125
+    },
+    {
+      "id": "verdana_0016",
+      "font": "Verdana",
+      "psnr_blurred": 15.171529131911313,
+      "psnr_restored": 21.331028597991338,
+      "cer_restored": 0.34375,
+      "cer_sharp_reference": 0.3125
+    },
+    {
+      "id": "verdana_0017",
+      "font": "Verdana",
+      "psnr_blurred": 14.78145095499988,
+      "psnr_restored": 21.833093520177393,
+      "cer_restored": 0.09375,
+      "cer_sharp_reference": 0.125
+    },
+    {
+      "id": "verdana_0018",
+      "font": "Verdana",
+      "psnr_blurred": 14.364199390027414,
+      "psnr_restored": 21.871851491437834,
+      "cer_restored": 0.09375,
+      "cer_sharp_reference": 0.09375
+    },
+    {
+      "id": "verdana_0019",
+      "font": "Verdana",
+      "psnr_blurred": 14.651687599652337,
+      "psnr_restored": 21.743923207480492,
+      "cer_restored": 0.1875,
+      "cer_sharp_reference": 0.15625
+    },
+    {
+      "id": "verdana_0020",
+      "font": "Verdana",
+      "psnr_blurred": 14.87753855372743,
+      "psnr_restored": 21.943081061834803,
+      "cer_restored": 0.34375,
+      "cer_sharp_reference": 0.21875
+    }
+  ]
+}
