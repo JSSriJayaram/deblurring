@@ -1,0 +1,31 @@
+{
+  "level": 17,
+  "images": 18,
+  "pairs": 3264,
+  "truth_win_rate": {
+    "conf": {
+      "Times": 0.6539,
+      "Verdana": 0.7121
+    },
+    "ocr_crnn": {
+      "Times": 0.9259,
+      "Verdana": 0.8889
+    },
+    "ocr_mamba": {
+      "Times": 0.8519,
+      "Verdana": 0.8148
+    },
+    "rand": {
+      "Times": 0.7952,
+      "Verdana": 0.7828
+    }
+  },
+  "truth_win_rate_overall": {
+    "conf": 0.6831,
+    "ocr_crnn": 0.9074,
+    "ocr_mamba": 0.8333,
+    "rand": 0.789
+  },
+  "median_rel_residual_truth": 0.19770988838736164,
+  "forward_rel_residual_photo_median": 0.1907963827252388
+}
