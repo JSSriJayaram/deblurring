@@ -1,0 +1,30 @@
+{
+  "Times": {
+    "size": 261,
+    "xscale": 1.0557510997952768,
+    "line_centres": [
+      462.0,
+      741.0,
+      1019.5
+    ],
+    "cx": 1182.5,
+    "ink": 0.7176470756530762,
+    "lines_measured": 186,
+    "heldout_median_height_error": 0.026030491247882537,
+    "heldout_median_width_error": 0.015183610163991057
+  },
+  "Verdana": {
+    "size": 245,
+    "xscale": 1.0219043749743053,
+    "line_centres": [
+      499.5,
+      795.0,
+      1089.5
+    ],
+    "cx": 1190.5,
+    "ink": 0.729411780834198,
+    "lines_measured": 267,
+    "heldout_median_height_error": 0.008368200836820106,
+    "heldout_median_width_error": 0.01041666666666663
+  }
+}
