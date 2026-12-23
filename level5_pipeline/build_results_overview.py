@@ -1,0 +1,29 @@
+"""Build a local overview of the final, saved 200-image test results."""
+from pathlib import Path
+import json
+
+root = Path(__file__).resolve().parent
+out = root / 'Collected-Deblurring-Results'
+folders = {5:'diffusion', 9:'diffusion/level9', 10:'diffusion/level10', 11:'diffusion/level11_glyph_context', 13:'diffusion/level13'}
+rows, table = [], []
+for level, folder in folders.items():
+    rel = folder + '/results/external_camera_calibrated'
+    data = json.loads((root / rel / 'metrics.json').read_text())
+    scores = data['metrics']
+    avg = lambda model, metric: sum(r[model][metric] for r in scores) / len(scores)
+    table.append(f'<tr><td>{level}</td><td>{len(scores)}</td><td>{avg("baseline","psnr_db"):.3f}</td><td>{avg("diffusion","psnr_db"):.3f}</td><td>{100*avg("baseline","cer"):.2f}%</td><td>{100*avg("diffusion","cer"):.2f}%</td><td><a href="files/{rel}/metrics.json">JSON</a></td></tr>')
+    for r in scores:
+        prefix = 'files/' + rel + '/' + r['id']
+        rows.append({'level':level, 'id':r['id'], 'font':r['font'], 'psnr':r['diffusion']['psnr_db'], 'cer':r['diffusion']['cer'], 'restored':prefix+'_deblurred.png', 'comparison':prefix+'_before_after.png'})
+page = '''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Deblurring results</title>
+<style>body{font:16px system-ui;margin:30px auto;padding:0 22px;max-width:1400px;color:#1b2b3e;background:#f5f7fa}a{color:#125eaf}h1{font-size:30px}p{line-height:1.6;max-width:1000px}table{border-collapse:collapse;background:white;display:block;overflow:auto;width:max-content;max-width:100%}td,th{padding:10px 16px;border-bottom:1px solid #dbe2ea;text-align:left}select,input,button{font:inherit;padding:9px;margin:6px 6px 6px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:18px}figure{background:white;margin:0;padding:14px;border-radius:8px}img{width:100%;height:240px;object-fit:contain}figcaption{line-height:1.7;font-size:14px}.toolbar{position:sticky;top:0;background:#f5f7fa;padding:10px 0}nav{line-height:2.2}small{color:#46556a}</style>
+<h1>Deblurring results</h1><p>The final U-Net + diffusion outputs for levels 5, 9, 10, 11 and 13. Each level has 40 external test images. These are the existing saved results, collected on 25 October 2026. Character errors remain, and individual images can worsen.</p>
+<nav><a href="RESULTS_SUMMARY.md">Detailed summary</a> · <a href="FINAL_RESULTS.csv">Aggregate scores CSV</a> · <a href="FINAL_PER_IMAGE_RESULTS.csv">All 200 per-image results CSV</a><br><a href="IMAGE_INDEX.html">All collected images, including earlier trials</a> · <a href="files/kernel_transfer/run_20261008/gallery.html">Kernel comparison browser</a> · <a href="FILE_MANIFEST.csv">Complete file manifest</a></nav>
+<h2>Final external results</h2><p><small>Higher PSNR and lower OCR character error are better. Each row uses that level's own test captures. The earlier two-image level-11 evaluation is a separate diagnostic set.</small></p>
+<table><thead><tr><th>Level</th><th>Images</th><th>U-Net PSNR (dB)</th><th>Hybrid PSNR (dB)</th><th>U-Net OCR error</th><th>Hybrid OCR error</th><th>Source</th></tr></thead><tbody>__TABLE__</tbody></table>
+<h2>Final restored images</h2><p>Open a restored image for its native resolution. The before/after link compares the actual blurred input with the restored output.</p>
+<div class="toolbar"><select id="level"><option value="all">All levels</option><option>5</option><option>9</option><option>10</option><option>11</option><option>13</option></select><select id="font"><option value="all">Both fonts</option><option>Times</option><option>Verdana</option></select><input id="query" placeholder="Sample ID, e.g. times_0001"><button id="prev">Previous</button><button id="next">Next</button><span id="status"></span></div><div class="grid" id="grid"></div>
+<p><small>Raw datasets, checkpoints and NumPy arrays were excluded from this image/report collection. The original project files remain in place. Kernel transfer is distinct from feeding an image through a model trained at another level; that model-transfer experiment was deferred in the supplied chat.</small></p>
+<script>const rows=__DATA__,$=id=>document.getElementById(id);let page=0,filtered=rows;const size=12;function show(){const pages=Math.max(1,Math.ceil(filtered.length/size));page=Math.min(Math.max(page,0),pages-1);$('grid').replaceChildren();for(const r of filtered.slice(page*size,(page+1)*size)){const f=document.createElement('figure'),a=document.createElement('a'),i=document.createElement('img'),c=document.createElement('figcaption'),b=document.createElement('a');a.href=r.restored;a.target='_blank';i.src=r.restored;i.loading='lazy';i.alt=`Level ${r.level}, ${r.id}, restored`;a.append(i);c.textContent=`Level ${r.level} · ${r.id} · PSNR ${r.psnr.toFixed(2)} dB · OCR error ${(r.cer*100).toFixed(2)}% `;b.href=r.comparison;b.target='_blank';b.textContent='Before / after';c.append(document.createElement('br'),b);f.append(a,c);$('grid').append(f)}$('status').textContent=`${filtered.length} images · ${page+1} / ${pages}`;$('prev').disabled=page===0;$('next').disabled=page===pages-1}function filter(){filtered=rows.filter(r=>($('level').value==='all'||r.level===$('level').value*1)&&($('font').value==='all'||r.font===$('font').value)&&r.id.includes($('query').value.toLowerCase().trim()));page=0;show()}$('level').onchange=filter;$('font').onchange=filter;$('query').oninput=filter;$('prev').onclick=()=>{page--;show()};$('next').onclick=()=>{page++;show()};show();</script></html>'''
+(out / 'START_HERE.html').write_text(page.replace('__TABLE__',''.join(table)).replace('__DATA__',json.dumps(rows)), encoding='utf-8')
+print('Created START_HERE.html for',len(rows),'final restored images')
