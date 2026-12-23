@@ -1,0 +1,41 @@
+{
+ "prior": {
+  "10": 2303,
+  "8": 116,
+  "9": 564,
+  "7": 16,
+  "6": 1
+ },
+ "results": {
+  "15": {
+   "crnn_original/greedy": 0.5487228607918263,
+   "crnn_original/length_prior": 0.5674605455208903,
+   "crnn_finetuned/greedy": 0.6638945904032111,
+   "crnn_finetuned/length_prior": 0.6690159186279876
+  },
+  "16": {
+   "crnn_original/greedy": 0.7690435139573071,
+   "crnn_original/length_prior": 0.7800225779967159,
+   "crnn_finetuned/greedy": 0.8031752873563219,
+   "crnn_finetuned/length_prior": 0.8064778325123154
+  },
+  "17": {
+   "crnn_original/greedy": 0.5085816912972085,
+   "crnn_original/length_prior": 0.5266071428571429,
+   "crnn_finetuned/greedy": 0.689373973727422,
+   "crnn_finetuned/length_prior": 0.6961843185550082
+  },
+  "18": {
+   "crnn_original/greedy": 0.25491037219485496,
+   "crnn_original/length_prior": 0.2693767104542967,
+   "crnn_finetuned/greedy": 0.47379538405400473,
+   "crnn_finetuned/length_prior": 0.46972997628170043
+  },
+  "19": {
+   "crnn_original/greedy": 0.07595238095238094,
+   "crnn_original/length_prior": 0.10267036124794744,
+   "crnn_finetuned/greedy": 0.24969622331691296,
+   "crnn_finetuned/length_prior": 0.2459790640394089
+  }
+ }
+}
