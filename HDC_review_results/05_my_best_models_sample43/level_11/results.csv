@@ -1,0 +1,4 @@
+level,model,image,psnr,ssim,crnn_text,crnn_char_acc,crnn_token_acc,crnn_letters_correct,mamba_text,mamba_char_acc,mamba_token_acc,mamba_letters_correct,true_text
+11,yours,GT (sharp),,,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,1.0,1.0,29/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,1.0,1.0,29/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk
+11,yours,Blurred,14.155,0.4541,ee,0.0,0.0,0/29,e e,0.0312,0.0,0/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk
+11,yours,"Your U-Net (0.75 v7 + 0.25 v5, Times recipe)",25.065,0.8981,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,1.0,1.0,29/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,1.0,1.0,29/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk
