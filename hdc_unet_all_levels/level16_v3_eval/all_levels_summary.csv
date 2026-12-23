@@ -1,0 +1,4 @@
+,crnn_char_acc,crnn_char_acc,crnn_char_acc,crnn_token_acc,crnn_token_acc,crnn_token_acc,mamba_char_acc,mamba_char_acc,mamba_char_acc,mamba_token_acc,mamba_token_acc,mamba_token_acc,psnr,psnr,ssim,ssim
+method,Blurred,Sharp GT,U-Net,Blurred,Sharp GT,U-Net,Blurred,Sharp GT,U-Net,Blurred,Sharp GT,U-Net,Blurred,U-Net,Blurred,U-Net
+level,,,,,,,,,,,,,,,,
+16,0.0015625,1.0,0.5103578629032258,0.0,1.0,0.0375,0.00078125,1.0,0.46020329301075263,0.0,1.0,0.02125,13.0704874541159,18.169376658548657,0.5146956323948718,0.8817714119652674
