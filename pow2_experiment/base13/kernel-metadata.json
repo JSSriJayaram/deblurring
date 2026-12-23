@@ -1,0 +1,20 @@
+{
+  "id": "srijayaram/hdc2021-level13-unet-deblurring",
+  "id_no": 144088277,
+  "title": "HDC2021 level13 UNet deblurring",
+  "code_file": "hdc2021-level13-unet-deblurring.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "srijayaram/hdc2021-step13-training-data",
+    "srijayaram/hdc2021-test-steps-10-to-14"
+  ],
+  "competition_sources": [],
+  "model_sources": []
+}
