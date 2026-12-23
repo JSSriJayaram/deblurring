@@ -1,0 +1,125 @@
+{
+  "level": 12,
+  "iters": 6000,
+  "smoke": false,
+  "charset": " 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+  "line_height": 64,
+  "max_width": 640,
+  "n_real_sharp_lines": 1014,
+  "n_real_unet_lines": 534,
+  "n_other_step_sharp_lines": 480,
+  "fonts": {
+    "serif": [
+      "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
+    ],
+    "sans": [
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
+    ]
+  },
+  "train_info": {
+    "crnn_sharp": {
+      "best_iter": 2000,
+      "val_cer_sharp": 0.0,
+      "val_cer_unet": 0.1359375,
+      "train_minutes": 25.9
+    },
+    "crnn_robust": {
+      "best_iter": 6000,
+      "val_cer_sharp": 0.0,
+      "val_cer_unet": 0.012752016129032257,
+      "train_minutes": 38.1
+    },
+    "mamba_sharp": {
+      "best_iter": 1000,
+      "val_cer_sharp": 0.0,
+      "val_cer_unet": 0.1425907258064516,
+      "train_minutes": 68.4
+    },
+    "mamba_robust": {
+      "best_iter": 4000,
+      "val_cer_sharp": 0.0,
+      "val_cer_unet": 0.015826612903225807,
+      "train_minutes": 68.8
+    }
+  },
+  "test_cer": {
+    "tesseract|sharp": {
+      "all": 0.20605342741935484,
+      "Times": 0.21960685483870965,
+      "Verdana": 0.1925
+    },
+    "tesseract|unet": {
+      "all": 0.3906905241935484,
+      "Times": 0.5226310483870968,
+      "Verdana": 0.25875
+    },
+    "tesseract|diffusion": {
+      "all": 0.331192876344086,
+      "Times": 0.4237399193548388,
+      "Verdana": 0.23864583333333336
+    },
+    "crnn_sharp|sharp": {
+      "all": 0.0015625,
+      "Times": 0.003125,
+      "Verdana": 0.0
+    },
+    "crnn_sharp|unet": {
+      "all": 0.20980846774193548,
+      "Times": 0.36305443548387095,
+      "Verdana": 0.0565625
+    },
+    "crnn_sharp|diffusion": {
+      "all": 0.13511088709677418,
+      "Times": 0.21990927419354836,
+      "Verdana": 0.0503125
+    },
+    "crnn_robust|sharp": {
+      "all": 0.00234375,
+      "Times": 0.0046875,
+      "Verdana": 0.0
+    },
+    "crnn_robust|unet": {
+      "all": 0.05498991935483871,
+      "Times": 0.09591733870967742,
+      "Verdana": 0.0140625
+    },
+    "crnn_robust|diffusion": {
+      "all": 0.05814180107526882,
+      "Times": 0.09117943548387096,
+      "Verdana": 0.025104166666666667
+    },
+    "mamba_sharp|sharp": {
+      "all": 0.00234375,
+      "Times": 0.0046875,
+      "Verdana": 0.0
+    },
+    "mamba_sharp|unet": {
+      "all": 0.24038138440860216,
+      "Times": 0.398991935483871,
+      "Verdana": 0.08177083333333332
+    },
+    "mamba_sharp|diffusion": {
+      "all": 0.15482022849462365,
+      "Times": 0.2451612903225806,
+      "Verdana": 0.06447916666666667
+    },
+    "mamba_robust|sharp": {
+      "all": 0.0,
+      "Times": 0.0,
+      "Verdana": 0.0
+    },
+    "mamba_robust|unet": {
+      "all": 0.058193884408602146,
+      "Times": 0.09742943548387098,
+      "Verdana": 0.018958333333333334
+    },
+    "mamba_robust|diffusion": {
+      "all": 0.06288138440860215,
+      "Times": 0.10367943548387097,
+      "Verdana": 0.022083333333333333
+    }
+  },
+  "note": "CER on the 40 official level-12 test pairs; inputs: sharp photo, frozen v3 U-Net output, U-Net + diffusion (same settings as the diffusion run)."
+}
