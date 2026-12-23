@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":36.112997806,"data":"     27s real-scan reference from 20 training forms\n"}
+,{"stream_name":"stdout","time":1522.12718625,"data":"   1513s funsd_test 2 {'r_hat': 2.04, 'psnr_blur': 29.649, 'psnr_wiener': 20.5, 'psnr_net': 36.19, 'cer_blur': 0.226, 'cer_wiener': 0.385, 'cer_net': 0.158, 'cer_net_true_r': 0.158}\n"}
+,{"stream_name":"stdout","time":1522.127305001,"data":"   1513s funsd_test 4 {'r_hat': 4.04, 'psnr_blur': 23.663, 'psnr_wiener': 19.553, 'psnr_net': 30.915, 'cer_blur': 0.573, 'cer_wiener': 0.579, 'cer_net': 0.233, 'cer_net_true_r': 0.229}\n"}
+,{"stream_name":"stdout","time":1522.127554126,"data":"   1513s funsd_test 6 {'r_hat': 5.98, 'psnr_blur': 21.57, 'psnr_wiener': 20.193, 'psnr_net': 30.095, 'cer_blur': 0.791, 'cer_wiener': 0.582, 'cer_net': 0.278, 'cer_net_true_r': 0.278}\n"}
+,{"stream_name":"stdout","time":1522.127821952,"data":"   1513s funsd_test 8 {'r_hat': 7.98, 'psnr_blur': 20.718, 'psnr_wiener': 20.862, 'psnr_net': 28.894, 'cer_blur': 0.837, 'cer_wiener': 0.59, 'cer_net': 0.322, 'cer_net_true_r': 0.322}\n"}
+,{"stream_name":"stdout","time":1522.128090585,"data":"   1513s funsd_test 12 {'r_hat': 12.0, 'psnr_blur': 19.878, 'psnr_wiener': 21.501, 'psnr_net': 27.2, 'cer_blur': 0.9, 'cer_wiener': 0.686, 'cer_net': 0.433, 'cer_net_true_r': 0.433}\n"}
+,{"stream_name":"stdout","time":3955.152615865,"data":"   3946s invoices 2 {'r_hat': 1.5, 'psnr_blur': 27.642, 'psnr_wiener': 21.706, 'psnr_net': 30.577, 'cer_blur': 0.017, 'cer_wiener': 0.982, 'cer_net': 0.016, 'cer_net_true_r': 0.015}\n"}
+,{"stream_name":"stdout","time":3955.15266056,"data":"   3946s invoices 4 {'r_hat': 4.0, 'psnr_blur': 23.697, 'psnr_wiener': 19.443, 'psnr_net': 27.925, 'cer_blur': 0.408, 'cer_wiener': 1.0, 'cer_net': 0.115, 'cer_net_true_r': 0.115}\n"}
+,{"stream_name":"stdout","time":3955.152835421,"data":"   3946s invoices 6 {'r_hat': 6.0, 'psnr_blur': 22.688, 'psnr_wiener': 20.032, 'psnr_net': 26.604, 'cer_blur': 0.788, 'cer_wiener': 1.0, 'cer_net': 0.331, 'cer_net_true_r': 0.331}\n"}
+,{"stream_name":"stdout","time":3955.153063762,"data":"   3946s invoices 8 {'r_hat': 8.0, 'psnr_blur': 22.377, 'psnr_wiener': 20.732, 'psnr_net': 26.188, 'cer_blur': 0.916, 'cer_wiener': 1.0, 'cer_net': 0.507, 'cer_net_true_r': 0.507}\n"}
+,{"stream_name":"stdout","time":3955.153283616,"data":"   3946s invoices 12 {'r_hat': 12.0, 'psnr_blur': 21.946, 'psnr_wiener': 21.473, 'psnr_net': 25.052, 'cer_blur': 0.944, 'cer_wiener': 1.0, 'cer_net': 0.594, 'cer_net_true_r': 0.594}\n"}
+,{"stream_name":"stdout","time":3955.158021436,"data":"   3946s DONE\n"}
+,{"stream_name":"stderr","time":3962.102532142,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3962.102573786,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3962.36690783,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3962.366943727,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3963.199348858,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3964.278787581,"data":"[NbConvertApp] Writing 339325 bytes to __results__.html\n"}
+]
