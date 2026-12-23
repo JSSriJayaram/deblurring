@@ -1,0 +1,21 @@
+level,best_model,psnr,crnn_letters,mamba_letters,models_tried
+0,Our U-Net,31.509,28/28,28/28,Our U-Net
+1,Our U-Net,34.788,29/29,29/29,Our U-Net
+2,Our U-Net,32.839,30/30,30/30,Our U-Net
+3,Our U-Net,30.39,30/30,30/30,Our U-Net
+4,Our U-Net,28.669,29/29,29/29,Our U-Net
+5,Our U-Net,27.292,30/30,30/30,"Our U-Net, Your U-Net"
+6,Our U-Net,26.96,28/28,28/28,Our U-Net
+7,Our U-Net,25.333,30/30,30/30,Our U-Net
+8,Our U-Net,25.004,29/29,29/29,Our U-Net
+9,Our U-Net,23.862,30/30,30/30,"Our U-Net, Your U-Net"
+10,Your U-Net,23.747,29/29,29/29,Your U-Net
+11,Your U-Net,25.065,29/29,29/29,Your U-Net
+12,Our diffusion,24.973,30/30,30/30,"Our U-Net, Our diffusion"
+13,Your U-Net,22.619,29/30,29/30,Your U-Net
+14,Our U-Net,21.778,30/30,27/30,"Our U-Net, Our diffusion"
+15,Our diffusion,22.543,29/30,29/30,"Our U-Net, Our diffusion"
+16,Our U-Net,22.417,28/30,27/30,"Our U-Net, Our diffusion"
+17,Our U-Net,20.003,19/28,18/28,Our U-Net
+18,Our U-Net,19.303,16/29,14/29,Our U-Net
+19,Our U-Net,19.257,3/29,3/29,Our U-Net

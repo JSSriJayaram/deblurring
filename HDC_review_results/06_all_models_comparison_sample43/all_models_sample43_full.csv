@@ -1,0 +1,67 @@
+level,model,setting,psnr,ssim,crnn_char_acc,crnn_token_acc,crnn_letters_correct,mamba_char_acc,mamba_token_acc,mamba_letters_correct,crnn_text,mamba_text,true_text
+0,GT,GT (sharp),,,1.0,1.0,28/28,1.0,1.0,28/28,UvYHwVV w qMpGCjsCET aYBEqDMKia,UvYHwVV w qMpGCjsCET aYBEqDMKia,UvYHwVV w qMpGCjsCET aYBEqDMKia
+0,Blurred,Blurred,20.225,0.4204,1.0,1.0,28/28,1.0,1.0,28/28,UvYHwVV w qMpGCjsCET aYBEqDMKia,UvYHwVV w qMpGCjsCET aYBEqDMKia,UvYHwVV w qMpGCjsCET aYBEqDMKia
+0,Our U-Net,U-Net,31.509,0.8527,1.0,1.0,28/28,1.0,1.0,28/28,UvYHwVV w qMpGCjsCET aYBEqDMKia,UvYHwVV w qMpGCjsCET aYBEqDMKia,UvYHwVV w qMpGCjsCET aYBEqDMKia
+1,GT,GT (sharp),,,1.0,1.0,29/29,1.0,1.0,29/29,AYH KUwfMu ecrkpPtzfR LSVsjkkmBi,AYH KUwfMu ecrkpPtzfR LSVsjkkmBi,AYH KUwfMu ecrkpPtzfR LSVsjkkmBi
+1,Blurred,Blurred,21.726,0.4488,1.0,1.0,29/29,1.0,1.0,29/29,AYH KUwfMu ecrkpPtzfR LSVsjkkmBi,AYH KUwfMu ecrkpPtzfR LSVsjkkmBi,AYH KUwfMu ecrkpPtzfR LSVsjkkmBi
+1,Our U-Net,U-Net,34.788,0.9447,1.0,1.0,29/29,1.0,1.0,29/29,AYH KUwfMu ecrkpPtzfR LSVsjkkmBi,AYH KUwfMu ecrkpPtzfR LSVsjkkmBi,AYH KUwfMu ecrkpPtzfR LSVsjkkmBi
+2,GT,GT (sharp),,,1.0,1.0,30/30,1.0,1.0,30/30,AsMuhLMDks fEtWJfGdFJ RDsLqqwfLK,AsMuhLMDks fEtWJfGdFJ RDsLqqwfLK,AsMuhLMDks fEtWJfGdFJ RDsLqqwfLK
+2,Blurred,Blurred,19.3,0.4216,1.0,1.0,30/30,1.0,1.0,30/30,AsMuhLMDks fEtWJfGdFJ RDsLqqwfLK,AsMuhLMDks fEtWJfGdFJ RDsLqqwfLK,AsMuhLMDks fEtWJfGdFJ RDsLqqwfLK
+2,Our U-Net,U-Net,32.839,0.9586,1.0,1.0,30/30,1.0,1.0,30/30,AsMuhLMDks fEtWJfGdFJ RDsLqqwfLK,AsMuhLMDks fEtWJfGdFJ RDsLqqwfLK,AsMuhLMDks fEtWJfGdFJ RDsLqqwfLK
+3,GT,GT (sharp),,,1.0,1.0,30/30,1.0,1.0,30/30,UsTCcQbCxf dRGLKWgnjk mvzFeGUuAe,UsTCcQbCxf dRGLKWgnjk mvzFeGUuAe,UsTCcQbCxf dRGLKWgnjk mvzFeGUuAe
+3,Blurred,Blurred,17.584,0.4109,0.9688,0.6667,29/30,0.875,0.3333,27/30,UsTCeQbCxf dRGLKWgnjk mvzFeGUuAe,UsTCeQbCxr dRGL KWenjk mvzFeGUuAe,UsTCcQbCxf dRGLKWgnjk mvzFeGUuAe
+3,Our U-Net,U-Net,30.39,0.9554,1.0,1.0,30/30,1.0,1.0,30/30,UsTCcQbCxf dRGLKWgnjk mvzFeGUuAe,UsTCcQbCxf dRGLKWgnjk mvzFeGUuAe,UsTCcQbCxf dRGLKWgnjk mvzFeGUuAe
+4,GT,GT (sharp),,,1.0,1.0,29/29,1.0,1.0,29/29,ptBsPrM PN gTYbNFmjpf VBuwtctnXu,ptBsPrM PN gTYbNFmjpf VBuwtctnXu,ptBsPrM PN gTYbNFmjpf VBuwtctnXu
+4,Blurred,Blurred,16.691,0.4041,0.5938,0.25,16/29,0.4688,0.25,12/29,pB PrM PN TYbNf ap VBoeaaXu,EP M PN FTtNFapr VrwenXe,ptBsPrM PN gTYbNFmjpf VBuwtctnXu
+4,Our U-Net,U-Net,28.669,0.945,1.0,1.0,29/29,1.0,1.0,29/29,ptBsPrM PN gTYbNFmjpf VBuwtctnXu,ptBsPrM PN gTYbNFmjpf VBuwtctnXu,ptBsPrM PN gTYbNFmjpf VBuwtctnXu
+5,GT,GT (sharp),,,1.0,1.0,30/30,1.0,1.0,30/30,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ
+5,Blurred,Blurred,15.433,0.4108,0.1562,0.0,5/30,0.125,0.0,2/30,vQz T Mw eW PewcN,e e w v v eM F X7,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ
+5,Our U-Net,U-Net,27.292,0.9424,1.0,1.0,30/30,1.0,1.0,30/30,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ
+5,Your U-Net,Your U-Net,24.156,0.9258,1.0,1.0,30/30,1.0,1.0,30/30,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ
+6,GT,GT (sharp),,,1.0,1.0,28/28,1.0,1.0,28/28,Dp bvhCuuX jcnSmhYDvV JqjQcJUA Y,Dp bvhCuuX jcnSmhYDvV JqjQcJUA Y,Dp bvhCuuX jcnSmhYDvV JqjQcJUA Y
+6,Blurred,Blurred,16.118,0.4097,0.125,0.0,2/28,0.0938,0.0,1/28,pw e wo v,Hee ee Ve e ee e v,Dp bvhCuuX jcnSmhYDvV JqjQcJUA Y
+6,Our U-Net,U-Net,26.96,0.9465,1.0,1.0,28/28,1.0,1.0,28/28,Dp bvhCuuX jcnSmhYDvV JqjQcJUA Y,Dp bvhCuuX jcnSmhYDvV JqjQcJUA Y,Dp bvhCuuX jcnSmhYDvV JqjQcJUA Y
+7,GT,GT (sharp),,,1.0,1.0,30/30,1.0,1.0,30/30,HbLuWuYHBe wzMWWdbUzK ffNPevwtxC,HbLuWuYHBe wzMWWdbUzK ffNPevwtxC,HbLuWuYHBe wzMWWdbUzK ffNPevwtxC
+7,Blurred,Blurred,15.021,0.412,0.125,0.0,2/30,0.125,0.0,2/30,e ee gee,e V ee,HbLuWuYHBe wzMWWdbUzK ffNPevwtxC
+7,Our U-Net,U-Net,25.333,0.9319,1.0,1.0,30/30,1.0,1.0,30/30,HbLuWuYHBe wzMWWdbUzK ffNPevwtxC,HbLuWuYHBe wzMWWdbUzK ffNPevwtxC,HbLuWuYHBe wzMWWdbUzK ffNPevwtxC
+8,GT,GT (sharp),,,1.0,1.0,29/29,1.0,1.0,29/29,NxXTb eivb cSkqHazuBz MtUxbTnEfb,NxXTb eivb cSkqHazuBz MtUxbTnEfb,NxXTb eivb cSkqHazuBz MtUxbTnEfb
+8,Blurred,Blurred,14.911,0.4555,0.0312,0.0,0/29,0.0938,0.0,1/29,o w,e e e,NxXTb eivb cSkqHazuBz MtUxbTnEfb
+8,Our U-Net,U-Net,25.004,0.9368,1.0,1.0,29/29,1.0,1.0,29/29,NxXTb eivb cSkqHazuBz MtUxbTnEfb,NxXTb eivb cSkqHazuBz MtUxbTnEfb,NxXTb eivb cSkqHazuBz MtUxbTnEfb
+9,GT,GT (sharp),,,1.0,1.0,30/30,1.0,1.0,30/30,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX
+9,Blurred,Blurred,14.544,0.4518,0.0938,0.0,2/30,0.0625,0.0,0/30,w ew,e e e,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX
+9,Our U-Net,U-Net,23.862,0.9289,1.0,1.0,30/30,1.0,1.0,30/30,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX
+9,Your U-Net,Your U-Net,23.072,0.9204,1.0,1.0,30/30,1.0,1.0,30/30,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX
+10,GT,GT (sharp),,,1.0,1.0,29/29,1.0,1.0,29/29,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ
+10,Blurred,Blurred,14.147,0.4466,0.0,0.0,0/29,0.0,0.0,0/29,oee,ee,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ
+10,Your U-Net,Your U-Net,23.747,0.8538,1.0,1.0,29/29,1.0,1.0,29/29,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ
+11,GT,GT (sharp),,,1.0,1.0,29/29,1.0,1.0,29/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,M TJHSNuEn ViKMLtrnkY GkniRvdHEk
+11,Blurred,Blurred,14.155,0.4541,0.0,0.0,0/29,0.0312,0.0,0/29,ee,e e,M TJHSNuEn ViKMLtrnkY GkniRvdHEk
+11,Your U-Net,"Your U-Net (0.75 v7 + 0.25 v5, Times recipe)",25.065,0.8981,1.0,1.0,29/29,1.0,1.0,29/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,M TJHSNuEn ViKMLtrnkY GkniRvdHEk
+12,GT,GT (sharp),,,1.0,1.0,30/30,1.0,1.0,30/30,WymPRJBiLX ZGgEydSkjU XssiVKgdnK,WymPRJBiLX ZGgEydSkjU XssiVKgdnK,WymPRJBiLX ZGgEydSkjU XssiVKgdnK
+12,Blurred,Blurred,14.125,0.4558,0.0,0.0,0/30,0.0312,0.0,1/30,,V e,WymPRJBiLX ZGgEydSkjU XssiVKgdnK
+12,Our U-Net,U-Net,22.652,0.9172,1.0,1.0,30/30,1.0,1.0,30/30,WymPRJBiLX ZGgEydSkjU XssiVKgdnK,WymPRJBiLX ZGgEydSkjU XssiVKgdnK,WymPRJBiLX ZGgEydSkjU XssiVKgdnK
+12,Our diffusion,"Diffusion (ddim_10, strength 0.75)",24.973,0.9397,1.0,1.0,30/30,1.0,1.0,30/30,WymPRJBiLX ZGgEydSkjU XssiVKgdnK,WymPRJBiLX ZGgEydSkjU XssiVKgdnK,WymPRJBiLX ZGgEydSkjU XssiVKgdnK
+13,GT,GT (sharp),,,1.0,1.0,30/30,1.0,1.0,30/30,XCbgmCfGyQ xecUtyTkXw UXcjwnuNuS,XCbgmCfGyQ xecUtyTkXw UXcjwnuNuS,XCbgmCfGyQ xecUtyTkXw UXcjwnuNuS
+13,Blurred,Blurred,14.42,0.4665,0.0,0.0,0/30,0.0625,0.0,1/30,,V e,XCbgmCfGyQ xecUtyTkXw UXcjwnuNuS
+13,Your U-Net,Your U-Net,22.619,0.915,0.9688,0.6667,29/30,0.9375,0.3333,29/30,XCbgmCfGyQ xecUtyTkXw UXcjwnNuS,XCbgmCfGyQ xecUJtyTkXw UXcjwnnNuS,XCbgmCfGyQ xecUtyTkXw UXcjwnuNuS
+14,GT,GT (sharp),,,1.0,1.0,30/30,1.0,1.0,30/30,dLhVAbfDgn BhnrwRqDdd DWZNXQEALN,dLhVAbfDgn BhnrwRqDdd DWZNXQEALN,dLhVAbfDgn BhnrwRqDdd DWZNXQEALN
+14,Blurred,Blurred,13.693,0.4493,0.0,0.0,0/30,0.0,0.0,0/30,,,dLhVAbfDgn BhnrwRqDdd DWZNXQEALN
+14,Our U-Net,U-Net,21.778,0.9108,0.9688,0.6667,30/30,0.9062,0.3333,27/30,dLhVAbfDgn BhmnrwRqDdd DWZNXQEALN,dLhVAbfDgn BhmrwRqDJd uWZNXQEALN,dLhVAbfDgn BhnrwRqDdd DWZNXQEALN
+14,Our diffusion,"Diffusion (one_step_x4, strength 0.5)",23.325,0.9262,0.9375,0.6667,28/30,0.9062,0.3333,27/30,dLhVAbfDgn BlmrwRqDdd DWZNXQEALN,dLhVAbfDgn BhmrwRqDJd uWZNXQEALN,dLhVAbfDgn BhnrwRqDdd DWZNXQEALN
+15,GT,GT (sharp),,,1.0,1.0,30/30,1.0,1.0,30/30,DtFHHsVsrM zVyBjVHbJC BMkFKQxWVi,DtFHHsVsrM zVyBjVHbJC BMkFKQxWVi,DtFHHsVsrM zVyBjVHbJC BMkFKQxWVi
+15,Blurred,Blurred,13.013,0.4983,0.0,0.0,0/30,0.0,0.0,0/30,,,DtFHHsVsrM zVyBjVHbJC BMkFKQxWVi
+15,Our U-Net,U-Net,22.522,0.8861,0.9688,0.6667,29/30,0.9062,0.0,27/30,DtFHHsVsrM zVvBjVHbJC BMkFKQxWVi,DtFHHsVrM zVvBjVHbJC BMkFKQxWvi,DtFHHsVsrM zVyBjVHbJC BMkFKQxWVi
+15,Our diffusion,"Diffusion (one_step_x4, strength 1.0)",22.543,0.9212,0.9688,0.6667,29/30,0.9688,0.6667,29/30,DtFHHsVsrM zVvBjVHbJC BMkFKQxWVi,DtFHHsVsrM zVvBjVHbJC BMkFKQxWVi,DtFHHsVsrM zVyBjVHbJC BMkFKQxWVi
+16,GT,GT (sharp),,,1.0,1.0,30/30,1.0,1.0,30/30,TUAUfVBFzD ruHJZqLheB WhTnDRvyNm,TUAUfVBFzD ruHJZqLheB WhTnDRvyNm,TUAUfVBFzD ruHJZqLheB WhTnDRvyNm
+16,Blurred,Blurred,12.987,0.5158,0.0,0.0,0/30,0.0,0.0,0/30,,,TUAUfVBFzD ruHJZqLheB WhTnDRvyNm
+16,Our U-Net,U-Net,22.417,0.9212,0.9375,0.3333,28/30,0.875,0.3333,27/30,TUAUfVBFzD uHJZqLheB WhTnDRvvNm,TUAUfVBFzD tHJZqLheB WhTnDRvvNmt,TUAUfVBFzD ruHJZqLheB WhTnDRvyNm
+16,Our diffusion,"Diffusion (ddim_4, strength 1.25)",18.931,0.8984,0.6562,0.0,22/30,0.6562,0.0,22/30,TUUfVfIFzD nrHJZuEkxB WhTnDRvvNmt,TLNUfVFzD nrHZqTtseB WhTnDRvvNmt,TUAUfVBFzD ruHJZqLheB WhTnDRvyNm
+17,GT,GT (sharp),,,1.0,1.0,28/28,1.0,1.0,28/28,rjTsb NVBR qQqqbZwqLs uCSPf GMrY,rjTsb NVBR qQqqbZwqLs uCSPf GMrY,rjTsb NVBR qQqqbZwqLs uCSPf GMrY
+17,Blurred,Blurred,13.279,0.5269,0.0,0.0,0/28,0.0,0.0,0/28,,,rjTsb NVBR qQqqbZwqLs uCSPf GMrY
+17,Our U-Net,U-Net,20.003,0.907,0.7188,0.4,19/28,0.6562,0.2,18/28,nTxb NVBR qQgqH7wals uCSPf GMY,tTu NVR qQaqtVwnL s uCSPf GMY,rjTsb NVBR qQqqbZwqLs uCSPf GMrY
+18,GT,GT (sharp),,,1.0,1.0,29/29,1.0,1.0,29/29,xxYaQzZEQt TwxPEppjaE gSTGZb nxx,xxYaQzZEQt TwxPEppjaE gSTGZb nxx,xxYaQzZEQt TwxPEppjaE gSTGZb nxx
+18,Blurred,Blurred,13.077,0.5532,0.0,0.0,0/29,0.0,0.0,0/29,,,xxYaQzZEQt TwxPEppjaE gSTGZb nxx
+18,Our U-Net,U-Net,19.303,0.9023,0.5312,0.25,16/29,0.5,0.0,14/29,eVnUzZEtc TrcUEppgat gJsTGZi nxx,tx nUzZEtJt fscPEpnaL sJTGZn nx,xxYaQzZEQt TwxPEppjaE gSTGZb nxx
+19,GT,GT (sharp),,,1.0,1.0,29/29,1.0,1.0,29/29,mtzLFXqtnB kFKvsrvYTC fu qkKvCmc,mtzLFXqtnB kFKvsrvYTC fu qkKvCmc,mtzLFXqtnB kFKvsrvYTC fu qkKvCmc
+19,Blurred,Blurred,13.088,0.5549,0.0,0.0,0/29,0.0,0.0,0/29,,,mtzLFXqtnB kFKvsrvYTC fu qkKvCmc
+19,Our U-Net,U-Net,19.257,0.903,0.0938,0.0,3/29,0.0625,0.0,3/29,usLENnafl zZisxr t1 C t 1 tiKz t1IL,ursLCXurufi 1Tisxr tl C i T tILKr tIIL,mtzLFXqtnB kFKvsrvYTC fu qkKvCmc
