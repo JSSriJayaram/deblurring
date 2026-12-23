@@ -1,0 +1,4 @@
+level,image,psnr,ssim,crnn_text,crnn_char_acc,crnn_token_acc,crnn_letters_correct,mamba_text,mamba_char_acc,mamba_token_acc,mamba_letters_correct,true_text
+17,GT (sharp),,,rjTsb NVBR qQqqbZwqLs uCSPf GMrY,1.0,1.0,28/28,rjTsb NVBR qQqqbZwqLs uCSPf GMrY,1.0,1.0,28/28,rjTsb NVBR qQqqbZwqLs uCSPf GMrY
+17,Blurred,13.279,0.5269,,0.0,0.0,0/28,,0.0,0.0,0/28,rjTsb NVBR qQqqbZwqLs uCSPf GMrY
+17,U-Net,20.003,0.907,nTxb NVBR qQgqH7wals uCSPf GMY,0.7188,0.4,19/28,tTu NVR qQaqtVwnL s uCSPf GMY,0.6562,0.2,18/28,rjTsb NVBR qQqqbZwqLs uCSPf GMrY
