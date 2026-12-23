@@ -1,0 +1,48 @@
+{
+  "level": 12,
+  "iters": 12000,
+  "patch": 384,
+  "batch": 8,
+  "timesteps": 1000,
+  "residual_scale": 0.25,
+  "choice": {
+    "Times": {
+      "sampler": "ddim_10",
+      "strength": 0.75,
+      "val_cer": 0.2248991935483871,
+      "val_psnr": 23.180804824829103,
+      "val_cer_unet_only": 0.38326612903225804
+    },
+    "Verdana": {
+      "sampler": "ddim_4",
+      "strength": 0.75,
+      "val_cer": 0.13245967741935485,
+      "val_psnr": 24.955820846557618,
+      "val_cer_unet_only": 0.18296370967741934
+    }
+  },
+  "test_40": {
+    "all": {
+      "cer_unet_dotfix": 0.3914465725806452,
+      "cer_diffusion": 0.3233282930107527,
+      "psnr_unet_dotfix": 21.300592708587647,
+      "psnr_diffusion": 21.87742953300476,
+      "cer_sharp_reference": 0.20605342741935484
+    },
+    "Times": {
+      "cer_unet_dotfix": 0.5257056451612903,
+      "cer_diffusion": 0.4143649193548387,
+      "psnr_unet_dotfix": 20.84336347579956,
+      "psnr_diffusion": 21.32707223892212,
+      "cer_sharp_reference": 0.21960685483870965
+    },
+    "Verdana": {
+      "cer_unet_dotfix": 0.2571875,
+      "cer_diffusion": 0.23229166666666665,
+      "psnr_unet_dotfix": 21.75782194137573,
+      "psnr_diffusion": 22.427786827087402,
+      "cer_sharp_reference": 0.1925
+    }
+  },
+  "note": "U-Net = frozen level-12 v3 bundle; background = median-filtered PSF calibration image (removes the centre dot)"
+}
