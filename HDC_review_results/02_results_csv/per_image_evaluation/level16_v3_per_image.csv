@@ -1,0 +1,121 @@
+level,file,font,method,psnr,ssim,crnn_text,crnn_char_acc,crnn_token_acc,mamba_text,mamba_char_acc,mamba_token_acc
+16,focusStep_16_timesR_size_30_sample_0001.tif,Times,Blurred,13.264954760014005,0.5141185394573733,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0001.tif,Times,U-Net,18.03001644318295,0.8785341458518794,At2SM7RzSaA PxvZdoQuJ VtCaVnZl,0.5625,0.0,Mt2XM7Nz5aA P0xwZtaz VtCaVnZi,0.5,0.0
+16,focusStep_16_timesR_size_30_sample_0001.tif,Times,Sharp GT,,,M2SM7Rz8aA PJxxZDpQsb VeCaV9siZR,1.0,1.0,M2SM7Rz8aA PJxxZDpQsb VeCaV9siZR,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0002.tif,Times,Blurred,13.156275197229157,0.5147071021207499,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0002.tif,Times,U-Net,17.588120299130907,0.877023558088735,eWMdGhE7a acAJsli d7wjxVLNJK,0.46875,0.0,eMdGSX7x a xrSia it4 uJuiNV LiNTK,0.3125,0.0
+16,focusStep_16_timesR_size_30_sample_0002.tif,Times,Sharp GT,,,BWMdG5B7xd gYSJiss4Di dJsd8VUNJK,1.0,1.0,BWMdG5B7xd gYSJiss4Di dJsd8VUNJK,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0003.tif,Times,Blurred,13.514111740132735,0.5263036249492755,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0003.tif,Times,U-Net,18.613350152909213,0.8860727755200722,tidut5KwttXi ViAs 7K amP JIutI,0.21875,0.0,tiut5KtrLtXi vin r sYK nmPFHIuI,0.25,0.0
+16,focusStep_16_timesR_size_30_sample_0003.tif,Times,Sharp GT,,,TRtq5K6QXk 3VF2sea3YK nrnPFTfxrd,1.0,1.0,TRtq5K6QXk 3VF2sea3YK nrnPFTfxrd,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0004.tif,Times,Blurred,13.508858462293784,0.5186821082643016,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0004.tif,Times,U-Net,18.31687028939214,0.8807358006353714,mSUH2Vid uqu v4ya wzc4PZA,0.34375,0.0,mSUiPVPd uutt JQS4 r2WveIP7t2,0.375,0.0
+16,focusStep_16_timesR_size_30_sample_0004.tif,Times,Sharp GT,,,mSC7P2VPrf qqnk3UQj9Y 42WzcJPZa2,1.0,1.0,mSC7P2VPrf qqnk3UQj9Y 42WzcJPZa2,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0005.tif,Times,Blurred,12.88421350332401,0.5139941344316077,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0005.tif,Times,U-Net,17.598751339791708,0.8731604817400297,fbdILUzk 7 yp7ufcsIsl fnWVbYcDL,0.34375,0.0,NxbdHLJzrh 7 F uPui8HtnXJ fntzVBYcDntt,0.34375,0.0
+16,focusStep_16_timesR_size_30_sample_0005.tif,Times,Sharp GT,,,9ybdH33zk7 FpPuRRHatH EmzWBYcDnE,1.0,1.0,9ybdH33zk7 FpPuRRHatH EmzWBYcDnE,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0006.tif,Times,Blurred,13.297444271678946,0.5143853030541595,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0006.tif,Times,U-Net,18.25133167286909,0.8840545124768522,oNtLicaVh hfttri ed HtzJff zuA,0.375,0.0,ruhltCi nVh AfztriT eu YtzJFzuSi,0.375,0.0
+16,focusStep_16_timesR_size_30_sample_0006.tif,Times,Sharp GT,,,gzNKEF3pVh SBz82i6Eed HfzJBFzuST,1.0,1.0,gzNKEF3pVh SBz82i6Eed HfzJBFzuST,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0007.tif,Times,Blurred,13.35903217410962,0.5295321224267246,g,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0007.tif,Times,U-Net,18.699990726245673,0.8857534683839877,ddLxQh8w NFxdcWNtcV x Qe LaF,0.53125,0.2,tdHLxh6w NFxqcWNKY vx Qe LaF7,0.5625,0.2
+16,focusStep_16_timesR_size_30_sample_0007.tif,Times,Sharp GT,,,iJiHLvQb8w NFxt8cWMRY 9x Qe LaE9,1.0,1.0,iJiHLvQb8w NFxt8cWMRY 9x Qe LaE9,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0008.tif,Times,Blurred,13.156349641538599,0.5088639455247764,g,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0008.tif,Times,U-Net,17.69700497523896,0.8768627893954792,tAdiEtz al ARfrWtl Afr7RQiTeC,0.3125,0.0,utSditEtz YFNRfr r hfe7NQixTe,0.4375,0.0
+16,focusStep_16_timesR_size_30_sample_0008.tif,Times,Sharp GT,,,nkSdKbpEtz YJFXRPYiaE Me7RQKxTcG,1.0,1.0,nkSdKbpEtz YJFXRPYiaE Me7RQKxTcG,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0009.tif,Times,Blurred,13.023741638593943,0.5120723026850661,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0009.tif,Times,U-Net,17.87281818831046,0.8743301290501498,RldlLESllPr xuiAcrAsl 7LRizMWjw,0.4375,0.0,KhtlLESliPrx xuc trMtrAvti 7LRizMWjw,0.375,0.0
+16,focusStep_16_timesR_size_30_sample_0009.tif,Times,Sharp GT,,,R3dEE5HPrx yu4rMqbWuk 7XLRigMWjw,1.0,1.0,R3dEE5HPrx yu4rMqbWuk 7XLRigMWjw,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0010.tif,Times,Blurred,13.324949289554763,0.5187296323204295,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0010.tif,Times,U-Net,18.047323501462877,0.8828953067803622,VI QPKwe7 kalt71 eK1A UxUiUL 7tZeA,0.3548387096774194,0.0,Vi QPKwvaf7 Aatltr71a eRf w USV iCL7tZeA,0.29032258064516125,0.0
+16,focusStep_16_timesR_size_30_sample_0010.tif,Times,Sharp GT,,,VTQPKwvd2 hdJCH7qKLw USUCL7bZeA,1.0,1.0,VTQPKwvd2 hdJCH7qKLw USUCL7bZeA,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0011.tif,Times,Blurred,13.684689289773594,0.5319047321639532,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0011.tif,Times,U-Net,18.469061458416135,0.8936359242060438,tVrch51 YW xkttrovy LUeKtZTr5,0.5,0.0,taVtchXf Y xkttrxS LV leKtZTg3i,0.43333333333333335,0.0
+16,focusStep_16_timesR_size_30_sample_0011.tif,Times,Sharp GT,,,kxVgchS4 YWxkkivpvy DUeK6ZTg3i,1.0,1.0,kxVgchS4 YWxkkivpvy DUeK6ZTg3i,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0012.tif,Times,Blurred,13.126920501229613,0.5067203085909843,,0.0,0.0,e,0.03125,0.0
+16,focusStep_16_timesR_size_30_sample_0012.tif,Times,U-Net,17.173729463294936,0.8622489614643699,nXrAcwCCz qizftuIIgaik ie7xHC7Vh,0.375,0.0,narMtwCCFM ui 7fEVITtgttb ie7axH7vht,0.3125,0.0
+16,focusStep_16_timesR_size_30_sample_0012.tif,Times,Sharp GT,,,BNrMcwGCFW qL7EbBBg8k ieZ4xHX2Yh,1.0,1.0,BNrMcwGCFW qL7EbBBg8k ieZ4xHX2Yh,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0013.tif,Times,Blurred,13.29343292915668,0.5210691426437608,g,0.03125,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0013.tif,Times,U-Net,18.198739432992657,0.8832590000463041,N4HkVJ7 5 wI cxAttz1 q7rYWpr3Kk,0.375,0.0,zHkVTI7t 5 wT lcxitL J 7uYWpriaiHk,0.21875,0.0
+16,focusStep_16_timesR_size_30_sample_0013.tif,Times,Sharp GT,,,VzH4kVH7Y3 wDegRtpcLf 4ZbYW563Kk,1.0,1.0,VzH4kVH7Y3 wDegRtpcLf 4ZbYW563Kk,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0014.tif,Times,Blurred,12.9727228780326,0.5104925550837434,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0014.tif,Times,U-Net,17.58347779385361,0.86412286427266,2YaMaXf wi Aid9yxS r AHLKW7t z,0.375,0.0,zYLrMaNJt f ii t NfatjsyxS Px SHKWZt r,0.15625,0.0
+16,focusStep_16_timesR_size_30_sample_0014.tif,Times,Sharp GT,,,2Y3MaXJ6F9 WjTCMRby8S 7v5HEKWZCz,1.0,1.0,2Y3MaXJ6F9 WjTCMRby8S 7v5HEKWZCz,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0015.tif,Times,Blurred,13.36540517438099,0.5263192422801668,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0015.tif,Times,U-Net,18.274915920263485,0.880501064350292,tpTv7b5uR LzeVs5Q7c Urs KJQec,0.4375,0.0,tpTx7bburR LztWu iQZiz 9rx KQva,0.59375,0.0
+16,focusStep_16_timesR_size_30_sample_0015.tif,Times,Sharp GT,,,KpTy7bbegR DzEWu3QZtz 39rk KDQvc,1.0,1.0,KpTy7bbegR DzEWu3QZtz 39rk KDQvc,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0016.tif,Times,Blurred,13.375269257789384,0.5224722968509514,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0016.tif,Times,U-Net,18.61182423904468,0.8850526756847096,uZYQLNy x ELIcTXJtvM2 gJqdiLI c,0.3548387096774194,0.0,qzYQCtKs tLlTSJtri tslqdPLF,0.3548387096774194,0.0
+16,focusStep_16_timesR_size_30_sample_0016.tif,Times,Sharp GT,,,qZYQUrNy v DCKD6J6AfN uj4qdPLFc,1.0,1.0,qZYQUrNy v DCKD6J6AfN uj4qdPLFc,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0017.tif,Times,Blurred,13.278627135953133,0.5218848946910605,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0017.tif,Times,U-Net,18.411561633630978,0.8825916067029143,BtYKLit4yH 2Ykz4UiuJ dcIburGilj,0.625,0.0,fLYKatuit4sH 2YkxaVttLl ttcniuir i Tj,0.21875,0.0
+16,focusStep_16_timesR_size_30_sample_0017.tif,Times,Sharp GT,,,BEYKsUt4yH 2YXkg4UTGJ dcjpbuFGTj,1.0,1.0,BEYKsUt4yH 2YXkg4UTGJ dcjpbuFGTj,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0018.tif,Times,Blurred,13.344780879090832,0.5154716908746795,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0018.tif,Times,U-Net,18.271538817203535,0.8794121454760903,t2dJLGJ97 rlxcw6rJ tNe 7pJ9Uf ryV,0.28125,0.0,ttJaJmG9f rMxiv6Il tNe i7pJPUF rtyV,0.21875,0.0
+16,focusStep_16_timesR_size_30_sample_0018.tif,Times,Sharp GT,,,u76JTYGE9F jp6xw6H5Ne s7p3BDFnyY,1.0,1.0,u76JTYGE9F jp6xw6H5Ne s7p3BDFnyY,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0019.tif,Times,Blurred,13.694911933940926,0.5292853620071027,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0019.tif,Times,U-Net,18.36791997765729,0.8844182071697084,tNVCvIJ6 xIJttttrzx bTzAe5,0.375,0.0,r tIMVCCVH64 vIlttMtn uTr3e3 J v,0.21875,0.0
+16,focusStep_16_timesR_size_30_sample_0019.tif,Times,Sharp GT,,,gHNV7CyU6g ydHtdnrp3x bTzA9e33 9,1.0,1.0,gHNV7CyU6g ydHtdnrp3x bTzA9e33 9,1.0,1.0
+16,focusStep_16_timesR_size_30_sample_0020.tif,Times,Blurred,13.401084251455902,0.5191232282221334,,0.0,0.0,,0.0,0.0
+16,focusStep_16_timesR_size_30_sample_0020.tif,Times,U-Net,18.690193951474097,0.880070029335922,LiDsLJ6uIJ hSivV4Y APjDjLfVc i,0.4838709677419355,0.0,YLirsLturJ hSivVitY9qt APrDjLIVt i,0.4516129032258065,0.0
+16,focusStep_16_timesR_size_30_sample_0020.tif,Times,Sharp GT,,,YkiDsU6mD2 h8JvVtPY9q APjDjLfVG,1.0,1.0,YkiDsU6mD2 h8JvVtPY9q APjDjLfVG,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0001.tif,Verdana,Blurred,12.790027368286282,0.5114331449738508,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0001.tif,Verdana,U-Net,17.9976570961826,0.8830501731680754,RJyZKgYArC stkLxxZzby ofBSHz4,0.59375,0.0,RIv2KoYarC atHaxvCabv qu6SHzP4,0.40625,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0001.tif,Verdana,Sharp GT,,,BjyZKgYArC sukLevZzby qUN65MAzP4,1.0,1.0,BjyZKgYArC sukLevZzby qUN65MAzP4,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0002.tif,Verdana,Blurred,12.54180801472144,0.49752411592359813,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0002.tif,Verdana,U-Net,17.81688654563795,0.8763103367184547,7JC8gLaaa m5tiCV4vsVR3 QafKZCABda8e,0.53125,0.0,7JCrEnLaaq m0JtiV4vavR3 Qais2CABdt4q,0.5,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0002.tif,Verdana,Sharp GT,,,7JC48gLaae mJNKWyaVR3 QaN2CABdHe,1.0,1.0,7JC48gLaae mJNKWyaVR3 QaN2CABdHe,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0003.tif,Verdana,Blurred,12.854614578156996,0.5154021828684242,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0003.tif,Verdana,U-Net,17.992027043196497,0.8840246905538995,DFH77rfufL zNEzvLu9y VEcaBaSSYn,0.6875,0.0,DFH77rfufL rNzrxLlwSx VEqatBaSSYn,0.71875,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0003.tif,Verdana,Sharp GT,,,DFHf7rfsfL xMNzVLSw9x VEqaBaSSYn,1.0,1.0,DFHf7rfsfL xMNzVLSw9x VEqaBaSSYn,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0004.tif,Verdana,Blurred,12.82282049539456,0.5150140687023943,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0004.tif,Verdana,U-Net,18.179952445396083,0.8878351085381073,p3fEmm5xTO Uazy5tidLh T L2uJAfPqct,0.6875,0.0,paErrmXxTO Uazy5t idLh T L2aJAPqut,0.5,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0004.tif,Verdana,Sharp GT,,,p3fEmm5xTD Layy3HdLhT L2aJAfRqet,1.0,1.0,p3fEmm5xTD Layy3HdLhT L2aJAfRqet,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0005.tif,Verdana,Blurred,12.664108263975553,0.5047048788541746,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0005.tif,Verdana,U-Net,17.7608776229148,0.8755794734602113,FLzB80imRZ fu2Jgvyhm jwgdHaHpvL,0.5625,0.0,FLzB8aimEZ fr3Jpuvhm KvgdHaHxvL,0.625,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0005.tif,Verdana,Sharp GT,,,FLcB8fMmRZ fa3Jpp4vMm KwgdMaHjwL,1.0,1.0,FLcB8fMmRZ fa3Jpp4vMm KwgdMaHjwL,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0006.tif,Verdana,Blurred,12.829969422394507,0.5097564885145668,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0006.tif,Verdana,U-Net,18.38060734061929,0.8866000245843418,fPPhcaaBTr UruLz5iLch tntGfm3WaR,0.65625,0.0,fPPntaaaBTF UiLqLriLci tntGfm3VWaR,0.53125,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0006.tif,Verdana,Sharp GT,,,fPRheenBTF tAceLz5Lch tnuGfm3WaR,1.0,1.0,fPRheenBTF tAceLz5Lch tnuGfm3WaR,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0007.tif,Verdana,Blurred,12.65416818251268,0.5077548742627253,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0007.tif,Verdana,U-Net,17.639639674945276,0.8729287874136689,FS5xfShbc XJixiifBC guxYWdPig,0.53125,0.0,FS5vxRShbc KnJixeIiPBL quxnYY8Pid4p,0.5625,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0007.tif,Verdana,Sharp GT,,,FS5yxRSNbc KefixkMPBL guxeYW8RMp,1.0,1.0,FS5yxRSNbc KefixkMPBL guxeYW8RMp,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0008.tif,Verdana,Blurred,12.822359516190748,0.5078225306577973,q,0.03125,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0008.tif,Verdana,U-Net,17.8044808367243,0.8825910921888883,qVyyzQ5fo7A yJy7 quiIfi rn7DJumQHw,0.53125,0.0,avvvzQGPo7A y3y7 xQJIGT rn73DJumQHa,0.4375,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0008.tif,Verdana,Sharp GT,,,qVywQJPp7A yjyzxuibsh m73DJumQHw,1.0,1.0,qVywQJPp7A yjyzxuibsh m73DJumQHw,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0009.tif,Verdana,Blurred,12.954090699176534,0.5188524656897086,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0009.tif,Verdana,U-Net,18.2881114824095,0.8881287947785691,D bzuwPWr7 xdV7v4eaZFp PCyu93 Wfj,0.59375,0.4,D hrzuw7W7 NdVWv4tIu4GFn 2Iu93 wfJ,0.46875,0.2
+16,focusStep_16_verdanaRef_size_30_sample_0009.tif,Verdana,Sharp GT,,,D bixuwFW7 xdWv4Hw7Fp R2ju98 Wfj,1.0,1.0,D bixuwFW7 xdWv4Hw7Fp R2ju98 Wfj,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0010.tif,Verdana,Blurred,12.595933808055184,0.5073499006361007,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0010.tif,Verdana,U-Net,18.128762506205256,0.8804609875850363,NxxA 5FOf44 vZuJQPNAH bAvTB zHTq,0.65625,0.25,AIxxAY5FDfxq4 vZu3QPNtAH tNvT8 zHTq,0.65625,0.25
+16,focusStep_16_verdanaRef_size_30_sample_0010.tif,Verdana,Sharp GT,,,AHxAW5FDH4 yZh3QPNiAH bNvTB zHTq,1.0,1.0,AHxAW5FDH4 yZh3QPNiAH bNvTB zHTq,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0011.tif,Verdana,Blurred,12.87476360883408,0.50726638027304,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0011.tif,Verdana,U-Net,17.86811480977463,0.8820209137941737,oXrE77MvEg uEzu56BR Xq9Ier6x,0.5806451612903225,0.0,nXrE77MvEg urEz45RI HqJDeJrGtt,0.5161290322580645,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0011.tif,Verdana,Sharp GT,,,qXcE77MvEg unEzpJGGRr XqMD4ekGx,1.0,1.0,qXcE77MvEg unEzpJGGRr XqMD4ekGx,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0012.tif,Verdana,Blurred,12.662826629665524,0.5016869684687169,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0012.tif,Verdana,U-Net,17.670830020457018,0.8745307844840026,DGCMZxjBp 60P5adO Ad 77wpCAy6R,0.625,0.0,DGC3MTxjBp 60PGadQ vd 7JuuCAJ6R,0.6875,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0012.tif,Verdana,Sharp GT,,,DGC3MZxjBp 6DPXJadQwd 7AujCAfj6R,1.0,1.0,DGC3MZxjBp 6DPXJadQwd 7AujCAfj6R,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0013.tif,Verdana,Blurred,12.965227927609192,0.5118311347660486,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0013.tif,Verdana,U-Net,18.280643231217443,0.8875631508807653,6ZgTidegY zGtE6cdlLJt XcBjL7ZoZv,0.59375,0.0,ZgTictdanRY zGtr5ct Lri XcBfL7ZqZv,0.5,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0013.tif,Verdana,Sharp GT,,,8ZjTkdeARY zGfc6c84Ln KcBjL7ZqZv,1.0,1.0,8ZjTkdeARY zGfc6c84Ln KcBjL7ZqZv,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0014.tif,Verdana,Blurred,12.969884320987145,0.5068292019281535,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0014.tif,Verdana,U-Net,18.339115617500056,0.8829216876467947,RuYfcKw8Dc c7uvXnjiu0t Z6fwF737rH,0.71875,0.0,RarYTgYwQDc r7urvXnJiqDt Z6RxF73PrH,0.65625,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0014.tif,Verdana,Sharp GT,,,RaYfsKw8Dc r7uvXeRqDt Z6RwF737rH,1.0,1.0,RaYfsKw8Dc r7uvXeRqDt Z6RwF737rH,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0015.tif,Verdana,Blurred,12.943682446550111,0.5265457296151338,g,0.0,0.0,e,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0015.tif,Verdana,U-Net,19.027726596812833,0.8935563518689902,AaZJLhUGut ylwAcsRt6 t R2j uRr,0.6875,0.4,ADZJUMGut ylnNcsRi6 t R2t uXrTt,0.65625,0.2
+16,focusStep_16_verdanaRef_size_30_sample_0015.tif,Verdana,Sharp GT,,,ADZJLMJGut yh4Ncs4Rf6 t R2j uRKN,1.0,1.0,ADZJLMJGut yh4Ncs4Rf6 t R2j uRKN,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0016.tif,Verdana,Blurred,12.97056241795947,0.5146002203575344,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0016.tif,Verdana,U-Net,18.448856647994923,0.8858564934742126,PcUqF yPwe Xfd 7e 7Bj6 tyir7PRJpFD,0.59375,0.25,PuUqF yPre NRd7eZBatj6 t tr7PRJprD,0.59375,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0016.tif,Verdana,Sharp GT,,,PsUgF yPwe KRd7r7Bki8 tHr7PRJpKD,1.0,1.0,PsUgF yPwe KRd7r7Bki8 tHr7PRJpKD,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0017.tif,Verdana,Blurred,13.133672010100161,0.5197466175134562,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0017.tif,Verdana,U-Net,18.793685022658916,0.89136590811147,MjLv ZV2w8 7j237uBLt EZX ZdHxSF,0.71875,0.0,XtyLv2V2w8 7jJC37UJBLt E ZqHxSF,0.59375,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0017.tif,Verdana,Sharp GT,,,iMjLvZV3wB 7jJ237UBLi E2X ZdHx5F,1.0,1.0,iMjLvZV3wB 7jJ237UBLi E2X ZdHx5F,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0018.tif,Verdana,Blurred,12.809848173757338,0.5040004022872789,q,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0018.tif,Verdana,U-Net,18.621957625685614,0.8850780682566799,uiiDdhYCrzF IPHD2r9Zxd nQi5AfAmf,0.75,0.0,utuDdhYCritF IPFD2rrr22xd nQi5fAmJT,0.5625,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0018.tif,Verdana,Sharp GT,,,umDdhYCrzF iPkD2m92xd nQK5AfAmjf,1.0,1.0,umDdhYCrzF iPkD2m92xd nQK5AfAmjf,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0019.tif,Verdana,Blurred,12.909141730780195,0.5090703895534093,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0019.tif,Verdana,U-Net,18.286442887822044,0.8851063167531114,V85tVNkztF jCXRzh5ra dirqTnU9SaiU,0.5,0.0,YaitVNlztF IXRY4fn5ra drqTnU9SaU,0.65625,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0019.tif,Verdana,Sharp GT,,,YRi6VNkziF KKRYsBA5na drqTnU9SHU,1.0,1.0,YRi6VNkziF KKRYsBA5na drqTnU9SHU,1.0,1.0
+16,focusStep_16_verdanaRef_size_30_sample_0020.tif,Verdana,Blurred,13.022213640255053,0.5145013313057586,,0.0,0.0,,0.0,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0020.tif,Verdana,U-Net,18.68015101142589,0.8906118877193131,vtiSd6GLRJ vdZzZu vac nckAgSSX,0.4838709677419355,0.0,vdSdGGLRJ vtCc2t vact tqi4gfSX,0.5806451612903225,0.0
+16,focusStep_16_verdanaRef_size_30_sample_0020.tif,Verdana,Sharp GT,,,vdSd6GLRJ veZc2bwaex fiiqk4g9SX,1.0,1.0,vdSd6GLRJ veZc2bwaex fiiqk4g9SX,1.0,1.0
