@@ -1,0 +1,161 @@
+09:28:39 bundle /kaggle/input/notebooks/srijayaram/hdc2021-level17-unet-curriculum/level17/bundle fonts {'Times': PosixPath('/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf'), 'Verdana': PosixPath('/usr/local/lib/python3.13/dist-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf')}
+09:28:43 charset 62
+09:28:44 GLYDBG times_0072 lines 3 bands 3 dark max 0.8078431487083435 p99.9 0.772549033164978 [(np.int64(346), np.int64(576), np.int64(494), np.int64(1857)), (np.int64(625), np.int64(808), np.int64(396), np.int64(1956)), (np.int64(904), np.int64(1135), np.int64(421), np.int64(1947))]
+09:29:24 GLYDBG Times occ lines 267 skips bands/place [0, 0]
+09:29:31 GLYPHS Times iter 0 chars learned 48 of 62 occurrences 2598
+09:29:38 GLYPHS Times iter 1 chars learned 48 of 62 occurrences 2598
+09:29:46 GLYPHS Times iter 2 chars learned 48 of 62 occurrences 2598
+09:29:53 GLYPHS Times iter 3 chars learned 48 of 62 occurrences 2598
+09:29:53 GLYPHS Times space 81.7 adv sample {'a': 126.2, 'e': 123.7, 'm': 218.0, 'I': 92.5, 'W': 254.5, '0': 138.8} unlearned 0123456789IOlo
+09:30:43 GLYDBG Verdana occ lines 267 skips bands/place [0, 0]
+09:30:50 GLYPHS Verdana iter 0 chars learned 48 of 62 occurrences 2595
+09:30:57 GLYPHS Verdana iter 1 chars learned 48 of 62 occurrences 2595
+09:31:04 GLYPHS Verdana iter 2 chars learned 48 of 62 occurrences 2595
+09:31:12 GLYPHS Verdana iter 3 chars learned 48 of 62 occurrences 2595
+09:31:12 GLYPHS Verdana space 89.9 adv sample {'a': 152.5, 'e': 147.8, 'm': 241.9, 'I': 74.1, 'W': 247.2, '0': 160.0} unlearned 0123456789IOlo
+09:31:27 RENDER FIDELITY (sharp val lines, rel residual; lower = closer to the printed text) {'font': 0.6978730857372284, 'glyph': 0.4919399917125702}
+09:31:29 CONFUSABLE Times {'0': '96b', '1': 'Ils', '2': '35f', '3': '25x', '4': 'uJn', '5': '32x', '6': '0bn', '7': 'vrl', '8': 'qSb', '9': '0q6', 'A': 'Shd', 'B': 'HRQ', 'C': 'Lgy', 'D': 'QNB', 'E': 'YZF', 'F': 'ELV', 'G': 'UmX', 'H': 'BRW', 'I': '1zf', 'J': 'g4u'}
+09:31:29 CONFUSABLE Verdana {'0': 'UVX', '1': 'tcj', '2': '35z', '3': '25z', '4': 'azh', '5': 'zh3', '6': 'XEb', '7': 'Jfj', '8': 'SAg', '9': 'Xq0', 'A': '8Sw', 'B': 'MNQ', 'C': '0hU', 'D': 'GOS', 'E': '6SK', 'F': 'yYn', 'G': 'NgD', 'H': 'w89', 'I': 'lir', 'J': 'j71'}
+09:31:31 1 / 22 times_0013 letters so far 145 conf win so far 0.609
+09:31:33 2 / 22 times_0011 letters so far 295 conf win so far 0.593
+09:31:36 3 / 22 times_0089 letters so far 440 conf win so far 0.591
+09:31:38 4 / 22 times_0086 letters so far 580 conf win so far 0.606
+09:31:40 5 / 22 times_0005 letters so far 730 conf win so far 0.589
+09:31:42 6 / 22 times_0075 letters so far 880 conf win so far 0.589
+09:31:45 7 / 22 times_0012 letters so far 1020 conf win so far 0.601
+09:31:47 8 / 22 times_0001 letters so far 1165 conf win so far 0.605
+09:31:49 9 / 22 times_0015 letters so far 1310 conf win so far 0.613
+09:31:51 10 / 22 times_0057 letters so far 1455 conf win so far 0.604
+09:31:53 11 / 22 verdana_0056 letters so far 1605 conf win so far 0.605
+09:31:56 12 / 22 verdana_0083 letters so far 1755 conf win so far 0.604
+09:31:58 13 / 22 verdana_0045 letters so far 1905 conf win so far 0.603
+09:32:00 14 / 22 verdana_0091 letters so far 2050 conf win so far 0.607
+09:32:02 15 / 22 verdana_0020 letters so far 2200 conf win so far 0.608
+09:32:05 16 / 22 verdana_0051 letters so far 2345 conf win so far 0.607
+09:32:07 17 / 22 verdana_0061 letters so far 2490 conf win so far 0.603
+09:32:09 18 / 22 verdana_0076 letters so far 2635 conf win so far 0.604
+09:32:11 19 / 22 verdana_0069 letters so far 2780 conf win so far 0.604
+09:32:13 20 / 22 verdana_0055 letters so far 2920 conf win so far 0.601
+09:32:16 21 / 22 times_0100 letters so far 3070 conf win so far 0.597
+09:32:18 22 / 22 verdana_0089 letters so far 3220 conf win so far 0.599
+09:32:19 PHOTOSWAP SUMMARY {
+ "level": 17,
+ "images": 22,
+ "pairs": 3220,
+ "truth_win_rate": {
+  "conf": 0.5989,
+  "rand": 0.7748,
+  "self": 0.0
+ },
+ "truth_win_rate_by_font": {
+  "conf": {
+   "Times": 0.595,
+   "Verdana": 0.6027
+  },
+  "rand": {
+   "Times": 0.785,
+   "Verdana": 0.7647
+  },
+  "self": {
+   "Times": 0.0,
+   "Verdana": 0.0
+  }
+ },
+ "median_margin": {
+  "conf": 0.00031846168914900574,
+  "rand": 0.003219337445031112,
+  "self": -0.00012987435216961545
+ },
+ "worst_conf_pairs": [
+  [
+   "i",
+   "t",
+   0.0,
+   8
+  ],
+  [
+   "Q",
+   "G",
+   0.0,
+   3
+  ],
+  [
+   "d",
+   "U",
+   0.0,
+   4
+  ],
+  [
+   "r",
+   "t",
+   0.1111111111111111,
+   9
+  ],
+  [
+   "U",
+   "0",
+   0.125,
+   8
+  ],
+  [
+   "U",
+   "V",
+   0.125,
+   8
+  ],
+  [
+   "c",
+   "r",
+   0.14285714285714285,
+   7
+  ],
+  [
+   "r",
+   "l",
+   0.14285714285714285,
+   14
+  ],
+  [
+   "e",
+   "a",
+   0.14285714285714285,
+   7
+  ],
+  [
+   "r",
+   "i",
+   0.2,
+   5
+  ],
+  [
+   "r",
+   "I",
+   0.2,
+   5
+  ],
+  [
+   "n",
+   "u",
+   0.2,
+   5
+  ],
+  [
+   "s",
+   "o",
+   0.25,
+   8
+  ],
+  [
+   "s",
+   "x",
+   0.25,
+   8
+  ],
+  [
+   "H",
+   "W",
+   0.25,
+   8
+  ]
+ ]
+}
