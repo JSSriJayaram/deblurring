@@ -1,0 +1,22 @@
+{
+ "id": "srijayaram/hdc2021-level5-unet-pow2",
+ "title": "HDC2021 level5 UNet pow2",
+ "code_file": "train_pow2_level5.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "keywords": [
+  "gpu"
+ ],
+ "dataset_sources": [
+  "srijayaram/hdc-dataset-5-9"
+ ],
+ "kernel_sources": [
+  "srijayaram/hdc2021-step5-training-data"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}
