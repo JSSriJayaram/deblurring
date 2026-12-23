@@ -1,0 +1,16 @@
+level,model,image,psnr,ssim,crnn_text,crnn_char_acc,crnn_token_acc,crnn_letters_correct,mamba_text,mamba_char_acc,mamba_token_acc,mamba_letters_correct,true_text
+5,yours,GT (sharp),,,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ,1.0,1.0,30/30,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ,1.0,1.0,30/30,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ
+5,yours,Blurred,15.468,0.4131,vQz T MweW PewcN,0.1562,0.0,5/30,e e w M V eM F X7,0.125,0.0,2/30,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ
+5,yours,Your U-Net,24.156,0.9258,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ,1.0,1.0,30/30,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ,1.0,1.0,30/30,xfCnkQGCEL CMWAPEhpNh BmhjUAEcXJ
+9,yours,GT (sharp),,,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX,1.0,1.0,30/30,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX,1.0,1.0,30/30,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX
+9,yours,Blurred,14.578,0.4542,w ew,0.0938,0.0,2/30,e e,0.0312,0.0,0/30,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX
+9,yours,Your U-Net,23.072,0.9204,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX,1.0,1.0,30/30,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX,1.0,1.0,30/30,HmvkvJmpiw CSqYgNRvYz wdLLEjkPSX
+10,yours,GT (sharp),,,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ,1.0,1.0,29/29,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ,1.0,1.0,29/29,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ
+10,yours,Blurred,14.147,0.4466,oee,0.0,0.0,0/29,ee,0.0,0.0,0/29,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ
+10,yours,Your U-Net,23.747,0.8538,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ,1.0,1.0,29/29,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ,1.0,1.0,29/29,SJqCYSygJB xkYPWsYkMd u HMDTQGFJ
+11,yours,GT (sharp),,,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,1.0,1.0,29/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,1.0,1.0,29/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk
+11,yours,Blurred,14.155,0.4541,ee,0.0,0.0,0/29,e e,0.0312,0.0,0/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk
+11,yours,"Your U-Net (0.75 v7 + 0.25 v5, Times recipe)",25.065,0.8981,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,1.0,1.0,29/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk,1.0,1.0,29/29,M TJHSNuEn ViKMLtrnkY GkniRvdHEk
+13,yours,GT (sharp),,,XCbgmCfGyQ xecUtyTkXw UXcjwnuNuS,1.0,1.0,30/30,XCbgmCfGyQ xecUtyTkXw UXcjwnuNuS,1.0,1.0,30/30,XCbgmCfGyQ xecUtyTkXw UXcjwnuNuS
+13,yours,Blurred,14.42,0.4665,,0.0,0.0,0/30,V e,0.0625,0.0,1/30,XCbgmCfGyQ xecUtyTkXw UXcjwnuNuS
+13,yours,Your U-Net,22.619,0.915,XCbgmCfGyQ xecUtyTkXw UXcjwnNuS,0.9688,0.6667,29/30,XCbgmCfGyQ xecUJtyTkXw UXcjwnnNuS,0.9375,0.3333,29/30,XCbgmCfGyQ xecUtyTkXw UXcjwnuNuS
