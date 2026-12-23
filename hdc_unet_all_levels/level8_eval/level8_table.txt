@@ -1,0 +1,105 @@
+##### OCR = tesseract #####
+=== LEVEL 8 - TEST SET (n = 40) ===
+                           psnr    ssim  char_acc  token_acc
+method                                                      
+Blurred input           14.5022  0.4418    0.0000     0.0188
+U-Net (ours)            22.0631  0.9167    0.7365     0.2188
+Sharp GT (upper bound)      NaN     NaN    0.7711     0.2688
+
+=== By font ===
+                                      psnr    ssim  char_acc
+method                 font                                 
+Blurred input          timesR      14.8044  0.4469    0.0000
+                       verdanaRef  14.2000  0.4367    0.0000
+U-Net (ours)           timesR      21.5949  0.9147    0.6854
+                       verdanaRef  22.5313  0.9187    0.7876
+Sharp GT (upper bound) timesR          NaN     NaN    0.7481
+                       verdanaRef      NaN     NaN    0.7941
+
+=== Gains of U-Net ===
+vs blurred : PSNR +7.56 dB | SSIM +0.4750 | CharAcc +73.6 pts
+
+##### OCR = easyocr #####
+=== LEVEL 8 - TEST SET (n = 40) ===
+                           psnr    ssim  char_acc  token_acc
+method                                                      
+Blurred input           14.5022  0.4418    0.0000     0.0000
+U-Net (ours)            22.0631  0.9167    0.8599     0.3000
+Sharp GT (upper bound)      NaN     NaN    0.8906     0.4479
+
+=== By font ===
+                                      psnr    ssim  char_acc
+method                 font                                 
+Blurred input          timesR      14.8044  0.4469    0.0000
+                       verdanaRef  14.2000  0.4367    0.0000
+U-Net (ours)           timesR      21.5949  0.9147    0.7984
+                       verdanaRef  22.5313  0.9187    0.9213
+Sharp GT (upper bound) timesR          NaN     NaN    0.8523
+                       verdanaRef      NaN     NaN    0.9290
+
+=== Gains of U-Net ===
+vs blurred : PSNR +7.56 dB | SSIM +0.4750 | CharAcc +86.0 pts
+
+##### OCR = trocr #####
+=== LEVEL 8 - TEST SET (n = 40) ===
+                           psnr    ssim  char_acc  token_acc
+method                                                      
+Blurred input           14.5022  0.4418    0.0943     0.0000
+U-Net (ours)            22.0631  0.9167    0.5682     0.0250
+Sharp GT (upper bound)      NaN     NaN    0.5871     0.0312
+
+=== By font ===
+                                      psnr    ssim  char_acc
+method                 font                                 
+Blurred input          timesR      14.8044  0.4469    0.0880
+                       verdanaRef  14.2000  0.4367    0.1006
+U-Net (ours)           timesR      21.5949  0.9147    0.5152
+                       verdanaRef  22.5313  0.9187    0.6212
+Sharp GT (upper bound) timesR          NaN     NaN    0.5451
+                       verdanaRef      NaN     NaN    0.6291
+
+=== Gains of U-Net ===
+vs blurred : PSNR +7.56 dB | SSIM +0.4750 | CharAcc +47.4 pts
+
+##### OCR = ours_crnn #####
+=== LEVEL 8 - TEST SET (n = 40) ===
+                           psnr    ssim  char_acc  token_acc
+method                                                      
+Blurred input           14.5022  0.4418    0.0802     0.0000
+U-Net (ours)            22.0631  0.9167    0.9921     0.9417
+Sharp GT (upper bound)      NaN     NaN    0.9992     1.0000
+
+=== By font ===
+                                      psnr    ssim  char_acc
+method                 font                                 
+Blurred input          timesR      14.8044  0.4469    0.0802
+                       verdanaRef  14.2000  0.4367    0.0802
+U-Net (ours)           timesR      21.5949  0.9147    0.9858
+                       verdanaRef  22.5313  0.9187    0.9984
+Sharp GT (upper bound) timesR          NaN     NaN    1.0000
+                       verdanaRef      NaN     NaN    0.9984
+
+=== Gains of U-Net ===
+vs blurred : PSNR +7.56 dB | SSIM +0.4750 | CharAcc +91.2 pts
+
+##### OCR = ours_mamba #####
+=== LEVEL 8 - TEST SET (n = 40) ===
+                           psnr    ssim  char_acc  token_acc
+method                                                      
+Blurred input           14.5022  0.4418    0.0904     0.0000
+U-Net (ours)            22.0631  0.9167    0.9882     0.9021
+Sharp GT (upper bound)      NaN     NaN    0.9976     0.9875
+
+=== By font ===
+                                      psnr    ssim  char_acc
+method                 font                                 
+Blurred input          timesR      14.8044  0.4469    0.0927
+                       verdanaRef  14.2000  0.4367    0.0881
+U-Net (ours)           timesR      21.5949  0.9147    0.9779
+                       verdanaRef  22.5313  0.9187    0.9984
+Sharp GT (upper bound) timesR          NaN     NaN    0.9968
+                       verdanaRef      NaN     NaN    0.9984
+
+=== Gains of U-Net ===
+vs blurred : PSNR +7.56 dB | SSIM +0.4750 | CharAcc +89.8 pts
+
