@@ -1,0 +1,71 @@
+{
+  "level": 2,
+  "finetune_selected_epoch": 40,
+  "config": {
+    "FWD_EPOCHS": 20,
+    "PRETRAIN_SAMPLES": 4000,
+    "FT_EPOCHS": 40
+  },
+  "geometry": {
+    "Times": {
+      "size": 258,
+      "xscale": 1.0647764823947958,
+      "line_centres": [
+        459.75,
+        738.0,
+        1016.5
+      ],
+      "cx": 1187.75,
+      "ink": 0.7254902124404907,
+      "lines_measured": 192,
+      "heldout_median_height_error": 0.017391304347826042,
+      "heldout_median_width_error": 0.01782469827260913
+    },
+    "Verdana": {
+      "size": 245,
+      "xscale": 1.0254544785109692,
+      "line_centres": [
+        498.5,
+        793.5,
+        1088.0
+      ],
+      "cx": 1196.0,
+      "ink": 0.7372549176216125,
+      "lines_measured": 267,
+      "heldout_median_height_error": 0.005319148936170137,
+      "heldout_median_width_error": 0.0121212121212122
+    }
+  },
+  "validation": {
+    "psnr_blurred": 19.751923609261926,
+    "psnr_restored": 30.611533968957065,
+    "cer_restored": 0.18931451612903225,
+    "cer_sharp_reference": 0.20025201612903226,
+    "per_font": {
+      "Times": {
+        "psnr_restored": 32.33774288742495,
+        "cer_restored": 0.2036290322580645
+      },
+      "Verdana": {
+        "psnr_restored": 28.88532505048918,
+        "cer_restored": 0.175
+      }
+    }
+  },
+  "external_test_40": {
+    "psnr_blurred": 19.371981795694378,
+    "psnr_restored": 27.062972868585415,
+    "cer_restored": 0.20287298387096775,
+    "cer_sharp_reference": 0.2408014112903226,
+    "per_font": {
+      "Times": {
+        "psnr_restored": 24.795469247493184,
+        "cer_restored": 0.22565524193548386
+      },
+      "Verdana": {
+        "psnr_restored": 29.330476489677654,
+        "cer_restored": 0.1800907258064516
+      }
+    }
+  }
+}
