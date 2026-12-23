@@ -1,0 +1,52 @@
+{
+ "texts": {
+  "Times": {
+   "real_id": "times_0052",
+   "real_text": [
+    "phDAyCijRM",
+    "SATKhbHUFb",
+    "DTZPufjNyp"
+   ],
+   "word_text": [
+    "jungLe stReet",
+    "sHadoW Harbor",
+    "FoREst River"
+   ]
+  },
+  "Verdana": {
+   "real_id": "verdana_0063",
+   "real_text": [
+    "TLyMpjsHAE",
+    "hLWquRWzWT",
+    "mmrZXQbPtz"
+   ],
+   "word_text": [
+    "vIoLin heart",
+    "tRucK friEnd",
+    "DocTor hELmEt"
+   ]
+  }
+ },
+ "glyph_bank": {
+  "Times": {
+   "lines_used": 224,
+   "chars": 48,
+   "samples": 2058,
+   "gap": 7.0,
+   "space": 69.18636792976129,
+   "dropped_by_size_filter": 134,
+   "cap_h": 182.0,
+   "missing": "0123456789"
+  },
+  "Verdana": {
+   "lines_used": 263,
+   "chars": 48,
+   "samples": 2507,
+   "gap": 31.0,
+   "space": 78.81318180955815,
+   "dropped_by_size_filter": 56,
+   "cap_h": 182.0,
+   "missing": "0123456789"
+  }
+ }
+}
