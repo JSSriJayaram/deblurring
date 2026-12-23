@@ -1,0 +1,5 @@
+level,cer_unet_dotfix,cer_diffusion,psnr_unet_dotfix,psnr_diffusion,cer_sharp_reference,ourocr_cer_unet,ourocr_cer_diffusion,ourocr_cer_sharp,plain_psnr_blurred,plain_psnr_unet,plain_psnr_diffusion,ssim_blurred,ssim_unet,ssim_diffusion
+12,0.3914,0.3233,21.3006,21.8774,0.2061,,,,,,,,,
+14,0.4575,0.3929,20.904,21.6626,0.2187,0.0801,0.0771,0.0,13.9709,20.904,21.6626,0.4584,0.9074,0.9165
+15,0.7844,0.7071,17.7103,17.7009,0.2096,0.4336,0.4131,0.0,13.8966,17.7103,17.7009,0.4566,0.8756,0.837
+16,0.8101,0.6246,18.1694,17.9809,0.1986,0.4896,0.3746,0.0,13.0705,18.1694,17.9809,0.5147,0.8818,0.885
