@@ -1,0 +1,102 @@
+[{"stream_name":"stdout","time":39.522807128,"data":"     16s levels with a model [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\n"}
+,{"stream_name":"stdout","time":57.72733104,"data":"     34s reference line pitch 278.86323312235834\n"}
+,{"stream_name":"stdout","time":66.022611067,"data":"     43s table 0 7.5\n"}
+,{"stream_name":"stdout","time":73.324762531,"data":"     50s table 1 8.0\n"}
+,{"stream_name":"stdout","time":80.702092359,"data":"     57s table 2 12.0\n"}
+,{"stream_name":"stdout","time":87.956432297,"data":"     65s table 3 18.5\n"}
+,{"stream_name":"stdout","time":95.423752333,"data":"     72s table 4 27.0\n"}
+,{"stream_name":"stdout","time":102.68004107,"data":"     79s table 5 35.0\n"}
+,{"stream_name":"stdout","time":110.044272344,"data":"     87s table 6 43.5\n"}
+,{"stream_name":"stdout","time":117.321055783,"data":"     94s table 7 50.75\n"}
+,{"stream_name":"stdout","time":124.557538946,"data":"    101s table 8 60.0\n"}
+,{"stream_name":"stdout","time":131.760191137,"data":"    108s table 9 67.0\n"}
+,{"stream_name":"stdout","time":138.355264377,"data":"    115s table 10 74.0\n"}
+,{"stream_name":"stdout","time":144.84364518,"data":"    122s table 11 81.0\n"}
+,{"stream_name":"stdout","time":151.982698658,"data":"    129s table 12 87.5\n"}
+,{"stream_name":"stdout","time":158.127168346,"data":"    135s table 13 92.5\n"}
+,{"stream_name":"stdout","time":165.369689979,"data":"    142s table 14 100.0\n"}
+,{"stream_name":"stdout","time":172.713999616,"data":"    149s table 15 115.5\n"}
+,{"stream_name":"stdout","time":185.866876854,"data":"    163s PSF 0 2.0 measured 20.3 depth 0.701\n"}
+,{"stream_name":"stdout","time":447.581591504,"data":"    424s L 0 exact 1.0 {'oracle_acc': 1.0, 'oracle_psnr': 27.04, 'cal_acc': 1.0, 'cal_psnr': 27.04, 'camera_acc': 1.0, 'camera_psnr': 24.708, 'none_acc': 1.0, 'none_psnr': 24.765}\n"}
+,{"stream_name":"stdout","time":455.769705338,"data":"    432s PSF 1 4.5 measured 19.0 depth 0.693\n"}
+,{"stream_name":"stdout","time":717.497098911,"data":"    694s L 1 exact 0.0 {'oracle_acc': 0.998, 'oracle_psnr': 27.052, 'cal_acc': 0.998, 'cal_psnr': 22.47, 'camera_acc': 0.998, 'camera_psnr': 21.439, 'none_acc': 0.998, 'none_psnr': 21.641}\n"}
+,{"stream_name":"stdout","time":725.786821254,"data":"    702s PSF 2 9.5 measured 15.3 depth 0.683\n"}
+,{"stream_name":"stdout","time":990.659123926,"data":"    967s L 2 exact 0.05 {'oracle_acc': 0.997, 'oracle_psnr': 27.073, 'cal_acc': 0.997, 'cal_psnr': 21.805, 'camera_acc': 0.999, 'camera_psnr': 20.544, 'none_acc': 1.0, 'none_psnr': 20.471}\n"}
+,{"stream_name":"stdout","time":999.001598356,"data":"    976s PSF 3 19.0 measured 13.4 depth 0.485\n"}
+,{"stream_name":"stdout","time":1225.242119683,"data":"   1202s L 3 exact 1.0 {'oracle_acc': 0.998, 'oracle_psnr': 25.293, 'cal_acc': 0.998, 'cal_psnr': 25.293, 'camera_acc': 0.997, 'camera_psnr': 22.69, 'none_acc': 1.0, 'none_psnr': 22.414}\n"}
+,{"stream_name":"stdout","time":1233.453765615,"data":"   1210s PSF 4 27.2 measured 20.4 depth 0.221\n"}
+,{"stream_name":"stdout","time":1456.739684265,"data":"   1433s L 4 exact 1.0 {'oracle_acc': 0.998, 'oracle_psnr': 24.885, 'cal_acc': 0.998, 'cal_psnr': 24.885, 'camera_acc': 0.99, 'camera_psnr': 22.235, 'none_acc': 0.997, 'none_psnr': 22.15}\n"}
+,{"stream_name":"stdout","time":1464.937375746,"data":"   1442s PSF 5 35.5 measured 90.8 depth 0.201\n"}
+,{"stream_name":"stdout","time":1682.90441499,"data":"   1660s L 5 exact 1.0 {'oracle_acc': 0.994, 'oracle_psnr': 24.212, 'cal_acc': 0.994, 'cal_psnr': 24.212, 'camera_acc': 0.959, 'camera_psnr': 21.396, 'none_acc': 0.998, 'none_psnr': 21.632}\n"}
+,{"stream_name":"stdout","time":1691.175620611,"data":"   1668s PSF 6 44.0 measured 100.4 depth 0.186\n"}
+,{"stream_name":"stdout","time":1959.727413003,"data":"   1936s L 6 exact 0.975 {'oracle_acc': 0.998, 'oracle_psnr': 23.472, 'cal_acc': 0.995, 'cal_psnr': 23.33, 'camera_acc': 0.937, 'camera_psnr': 20.31, 'none_acc': 0.99, 'none_psnr': 21.077}\n"}
+,{"stream_name":"stdout","time":1967.977693064,"data":"   1945s PSF 7 51.2 measured 101.3 depth 0.197\n"}
+,{"stream_name":"stdout","time":2249.998124988,"data":"   2227s L 7 exact 1.0 {'oracle_acc': 0.998, 'oracle_psnr': 22.935, 'cal_acc': 0.998, 'cal_psnr': 22.935, 'camera_acc': 0.935, 'camera_psnr': 19.595, 'none_acc': 0.993, 'none_psnr': 20.748}\n"}
+,{"stream_name":"stdout","time":2258.376976387,"data":"   2235s PSF 8 60.5 measured 93.5 depth 0.192\n"}
+,{"stream_name":"stdout","time":2532.938174484,"data":"   2510s L 8 exact 1.0 {'oracle_acc': 0.992, 'oracle_psnr': 22.064, 'cal_acc': 0.992, 'cal_psnr': 22.064, 'camera_acc': 0.919, 'camera_psnr': 18.5, 'none_acc': 0.985, 'none_psnr': 19.232}\n"}
+,{"stream_name":"stdout","time":2541.22294738,"data":"   2518s PSF 9 68.0 measured 101.8 depth 0.189\n"}
+,{"stream_name":"stdout","time":2816.064822165,"data":"   2793s L 9 exact 1.0 {'oracle_acc': 0.977, 'oracle_psnr': 21.359, 'cal_acc': 0.977, 'cal_psnr': 21.359, 'camera_acc': 0.797, 'camera_psnr': 17.437, 'none_acc': 0.972, 'none_psnr': 18.793}\n"}
+,{"stream_name":"stdout","time":2824.296324322,"data":"   2801s PSF 10 77.5 measured 116.8 depth 0.197\n"}
+,{"stream_name":"stdout","time":3097.303335443,"data":"   3074s L 10 exact 0.525 {'oracle_acc': 0.965, 'oracle_psnr': 21.24, 'cal_acc': 0.955, 'cal_psnr': 20.801, 'camera_acc': 0.514, 'camera_psnr': 16.282, 'none_acc': 0.746, 'none_psnr': 16.299}\n"}
+,{"stream_name":"stdout","time":3105.40887924,"data":"   3082s PSF 11 84.0 measured 119.1 depth 0.192\n"}
+,{"stream_name":"stdout","time":3374.015826965,"data":"   3351s L 11 exact 0.4 {'oracle_acc': 0.951, 'oracle_psnr': 21.14, 'cal_acc': 0.951, 'cal_psnr': 20.802, 'camera_acc': 0.299, 'camera_psnr': 14.702, 'none_acc': 0.731, 'none_psnr': 16.574}\n"}
+,{"stream_name":"stdout","time":3382.000080553,"data":"   3359s PSF 12 90.5 measured 123.5 depth 0.193\n"}
+,{"stream_name":"stdout","time":3651.253046065,"data":"   3628s L 12 exact 0.05 {'oracle_acc': 0.944, 'oracle_psnr': 21.301, 'cal_acc': 0.898, 'cal_psnr': 20.315, 'camera_acc': 0.33, 'camera_psnr': 15.297, 'none_acc': 0.588, 'none_psnr': 16.465}\n"}
+,{"stream_name":"stdout","time":3659.512496393,"data":"   3636s PSF 13 96.5 measured 130.3 depth 0.188\n"}
+,{"stream_name":"stdout","time":3909.5583367,"data":"   3886s L 13 exact 0.075 {'oracle_acc': 0.91, 'oracle_psnr': 20.814, 'cal_acc': 0.869, 'cal_psnr': 20.101, 'camera_acc': 0.211, 'camera_psnr': 14.833, 'none_acc': 0.607, 'none_psnr': 16.692}\n"}
+,{"stream_name":"stdout","time":3917.740145152,"data":"   3894s PSF 14 103.8 measured 143.7 depth 0.187\n"}
+,{"stream_name":"stdout","time":4166.901799482,"data":"   4144s L 14 exact 1.0 {'oracle_acc': 0.901, 'oracle_psnr': 20.647, 'cal_acc': 0.901, 'cal_psnr': 20.647, 'camera_acc': 0.151, 'camera_psnr': 14.766, 'none_acc': 0.689, 'none_psnr': 16.945}\n"}
+,{"stream_name":"stdout","time":4175.158953208,"data":"   4152s PSF 15 108.8 measured 139.9 depth 0.19\n"}
+,{"stream_name":"stdout","time":4422.13504516,"data":"   4399s L 15 exact 0.875 {'oracle_acc': 0.526, 'oracle_psnr': 17.529, 'cal_acc': 0.556, 'cal_psnr': 17.793, 'camera_acc': 0.154, 'camera_psnr': 14.485, 'none_acc': 0.411, 'none_psnr': 15.529}\n"}
+,{"stream_name":"stdout","time":4430.227762879,"data":"   4407s PSF 16 137.5 measured 153.0 depth 0.161\n"}
+,{"stream_name":"stdout","time":4438.503183232,"data":"   4415s PSF 17 161.5 measured 169.6 depth 0.154\n"}
+,{"stream_name":"stdout","time":4446.851953525,"data":"   4424s PSF 18 182.5 measured 165.5 depth 0.132\n"}
+,{"stream_name":"stdout","time":4454.871824109,"data":"   4432s PSF 19 201.0 measured 175.7 depth 0.131\n"}
+,{"stream_name":"stdout","time":4535.825813432,"data":"   4513s zoom 3 sample_0001.tif [(0.5, 0.5, 0, 3, 0.97, 1.0), (0.75, 0.76, 1, 3, 0.93, 1.0), (1.0, 1.01, 3, 3, 1.0, 1.0), (1.25, 1.3, 4, 3, 1.0, 1.0), (1.5, 1.54, 4, 3, 1.0, 1.0)]\n"}
+,{"stream_name":"stdout","time":4550.46266083,"data":"   4527s zoom 3 sample_0002.tif [(0.5, 0.5, 0, 3, 0.75, 1.0), (0.75, 0.76, 1, 3, 0.88, 1.0), (1.0, 1.0, 3, 3, 1.0, 1.0), (1.25, 1.28, 4, 3, 1.0, 1.0), (1.5, 1.52, 4, 3, 0.94, 0.94)]\n"}
+,{"stream_name":"stdout","time":4565.127168751,"data":"   4542s zoom 3 sample_0003.tif [(0.5, 0.49, 0, 3, 0.75, 1.0), (0.75, 0.75, 1, 3, 0.81, 1.0), (1.0, 0.99, 3, 3, 1.0, 1.0), (1.25, 1.27, 4, 3, 1.0, 1.0), (1.5, 1.52, 4, 3, 0.94, 0.97)]\n"}
+,{"stream_name":"stdout","time":4579.545511691,"data":"   4556s zoom 3 sample_0004.tif [(0.5, 0.5, 0, 3, 0.78, 1.0), (0.75, 0.76, 1, 3, 0.88, 1.0), (1.0, 1.0, 3, 3, 1.0, 1.0), (1.25, 1.28, 3, 3, 1.0, 1.0), (1.5, 1.52, 4, 3, 1.0, 1.0)]\n"}
+,{"stream_name":"stdout","time":4595.078785686,"data":"   4572s zoom 3 sample_0005.tif [(0.5, 0.5, 0, 3, 0.9, 1.0), (0.75, 0.76, 1, 3, 0.83, 1.0), (1.0, 1.0, 3, 3, 1.0, 1.0), (1.25, 1.29, 4, 3, 1.0, 1.0), (1.5, 1.53, 4, 3, 1.0, 1.0)]\n"}
+,{"stream_name":"stdout","time":4610.338440904,"data":"   4587s zoom 3 sample_0006.tif [(0.5, 0.5, 0, 3, 0.88, 1.0), (0.75, 0.76, 1, 3, 0.97, 1.0), (1.0, 0.99, 3, 3, 1.0, 1.0), (1.25, 1.27, 4, 3, 1.0, 1.0), (1.5, 1.52, 4, 3, 1.0, 1.0)]\n"}
+,{"stream_name":"stdout","time":4625.578128294,"data":"   4602s zoom 3 sample_0007.tif [(0.5, 0.5, 0, 3, 0.78, 1.0), (0.75, 0.76, 1, 3, 0.94, 1.0), (1.0, 1.0, 3, 3, 1.0, 1.0), (1.25, 1.29, 3, 3, 1.0, 1.0), (1.5, 1.52, 2, 3, 0.91, 1.0)]\n"}
+,{"stream_name":"stdout","time":4640.647265708,"data":"   4617s zoom 3 sample_0008.tif [(0.5, 0.5, 0, 3, 0.84, 1.0), (0.75, 0.77, 1, 3, 1.0, 1.0), (1.0, 1.0, 3, 3, 1.0, 1.0), (1.25, 1.29, 4, 3, 1.0, 1.0), (1.5, 1.53, 4, 3, 1.0, 1.0)]\n"}
+,{"stream_name":"stdout","time":4656.104572372,"data":"   4633s zoom 7 sample_0001.tif [(0.5, 0.47, 4, 7, 0.72, 0.97), (0.75, 0.72, 5, 7, 0.97, 1.0), (1.0, 0.95, 7, 7, 1.0, 1.0), (1.25, 1.26, 9, 7, 0.88, 0.94), (1.5, 1.49, 11, 7, 0.62, 0.94)]\n"}
+,{"stream_name":"stdout","time":4671.148305919,"data":"   4648s zoom 7 sample_0002.tif [(0.5, 0.49, 4, 7, 0.72, 0.97), (0.75, 0.76, 5, 7, 0.91, 0.97), (1.0, 1.0, 7, 7, 0.97, 0.97), (1.25, 1.34, 9, 7, 0.88, 0.94), (1.5, 1.56, 10, 7, 0.66, 0.81)]\n"}
+,{"stream_name":"stdout","time":4686.050221333,"data":"   4663s zoom 7 sample_0003.tif [(0.5, 0.47, 4, 7, 0.81, 1.0), (0.75, 0.74, 5, 7, 0.97, 1.0), (1.0, 0.97, 7, 7, 1.0, 1.0), (1.25, 1.28, 8, 7, 0.84, 1.0), (1.5, 1.52, 10, 7, 0.59, 0.94)]\n"}
+,{"stream_name":"stdout","time":4700.803063982,"data":"   4677s zoom 7 sample_0004.tif [(0.5, 0.47, 4, 7, 0.84, 0.94), (0.75, 0.74, 5, 7, 0.94, 0.97), (1.0, 0.96, 7, 7, 0.97, 0.97), (1.25, 1.27, 9, 7, 0.94, 0.97), (1.5, 1.5, 10, 7, 0.81, 0.97)]\n"}
+,{"stream_name":"stdout","time":4715.909473963,"data":"   4693s zoom 7 sample_0005.tif [(0.5, 0.48, 4, 7, 0.53, 0.97), (0.75, 0.75, 5, 7, 0.94, 1.0), (1.0, 0.98, 7, 7, 1.0, 1.0), (1.25, 1.31, 9, 7, 0.75, 0.97), (1.5, 1.52, 10, 7, 0.56, 0.91)]\n"}
+,{"stream_name":"stdout","time":4730.516376817,"data":"   4707s zoom 7 sample_0006.tif [(0.5, 0.49, 4, 7, 0.75, 1.0), (0.75, 0.75, 5, 7, 0.94, 1.0), (1.0, 0.95, 7, 7, 1.0, 1.0), (1.25, 1.19, 7, 7, 0.44, 1.0), (1.5, 1.54, 7, 7, 0.09, 0.88)]\n"}
+,{"stream_name":"stdout","time":4745.173251267,"data":"   4722s zoom 7 sample_0007.tif [(0.5, 0.47, 4, 7, 0.75, 0.97), (0.75, 0.74, 5, 7, 0.97, 0.97), (1.0, 0.98, 7, 7, 1.0, 1.0), (1.25, 1.32, 8, 7, 0.97, 0.94), (1.5, 1.52, 10, 7, 0.75, 0.94)]\n"}
+,{"stream_name":"stdout","time":4759.878671048,"data":"   4737s zoom 7 sample_0008.tif [(0.5, 0.49, 4, 7, 0.66, 1.0), (0.75, 0.75, 5, 7, 0.97, 0.97), (1.0, 0.99, 7, 7, 0.97, 0.97), (1.25, 1.32, 9, 7, 0.97, 1.0), (1.5, 1.54, 10, 7, 0.84, 1.0)]\n"}
+,{"stream_name":"stdout","time":4774.741072676,"data":"   4751s zoom 9 sample_0001.tif [(0.5, 0.47, 5, 10, 0.34, 0.91), (0.75, 0.74, 7, 9, 0.88, 1.0), (1.0, 0.97, 9, 9, 1.0, 0.97), (1.25, 1.29, 11, 9, 0.75, 0.97), (1.5, 1.52, 14, 9, 0.09, 0.91)]\n"}
+,{"stream_name":"stdout","time":4789.67276692,"data":"   4766s zoom 9 sample_0002.tif [(0.5, 0.47, 4, 10, 0.09, 0.94), (0.75, 0.74, 7, 9, 0.69, 0.88), (1.0, 0.97, 9, 10, 0.94, 0.97), (1.25, 1.28, 11, 9, 0.69, 0.88), (1.5, 1.52, 14, 9, 0.03, 0.81)]\n"}
+,{"stream_name":"stdout","time":4804.442747354,"data":"   4781s zoom 9 sample_0003.tif [(0.5, 0.46, 5, 10, 0.16, 0.88), (0.75, 0.73, 7, 10, 0.72, 0.97), (1.0, 0.95, 9, 10, 0.94, 0.97), (1.25, 1.28, 12, 9, 0.78, 0.97), (1.5, 1.5, 14, 9, 0.03, 0.88)]\n"}
+,{"stream_name":"stdout","time":4819.082868885,"data":"   4796s zoom 9 sample_0004.tif [(0.5, 0.46, 5, 10, 0.34, 0.91), (0.75, 0.72, 6, 10, 0.5, 0.97), (1.0, 0.95, 9, 10, 0.91, 0.91), (1.25, 1.28, 11, 9, 0.78, 0.97), (1.5, 1.49, 14, 9, 0.06, 0.88)]\n"}
+,{"stream_name":"stdout","time":4833.656018434,"data":"   4810s zoom 9 sample_0005.tif [(0.5, 0.49, 5, 10, 0.25, 0.94), (0.75, 0.75, 7, 9, 0.75, 0.97), (1.0, 0.95, 9, 10, 1.0, 0.94), (1.25, 1.19, 11, 10, 0.94, 0.91), (1.5, 1.53, 13, 9, 0.06, 0.97)]\n"}
+,{"stream_name":"stdout","time":4848.527649137,"data":"   4825s zoom 9 sample_0006.tif [(0.5, 0.47, 5, 10, 0.25, 0.84), (0.75, 0.73, 7, 10, 0.72, 0.84), (1.0, 0.96, 9, 10, 0.94, 0.88), (1.25, 1.28, 12, 9, 0.66, 0.84), (1.5, 1.5, 14, 9, 0.16, 0.91)]\n"}
+,{"stream_name":"stdout","time":4863.395076683,"data":"   4840s zoom 9 sample_0007.tif [(0.5, 0.5, 5, 9, 0.34, 0.94), (0.75, 0.77, 15, 9, 0.09, 0.94), (1.0, 1.01, 9, 9, 0.94, 0.88), (1.25, 1.35, 11, 8, 0.69, 0.78), (1.5, 1.55, 14, 9, 0.19, 0.84)]\n"}
+,{"stream_name":"stdout","time":4877.739400082,"data":"   4854s zoom 9 sample_0008.tif [(0.5, 0.47, 4, 10, 0.19, 0.97), (0.75, 0.74, 6, 10, 0.56, 0.97), (1.0, 0.97, 9, 10, 0.94, 0.97), (1.25, 1.29, 12, 9, 0.84, 0.94), (1.5, 1.52, 14, 9, 0.25, 0.94)]\n"}
+,{"stream_name":"stdout","time":4892.921137009,"data":"   4870s zoom 12 sample_0001.tif [(0.5, 0.43, 6, 14, 0.47, 0.72), (0.75, 0.71, 9, 14, 0.62, 0.72), (1.0, 0.95, 13, 14, 0.88, 0.72), (1.25, 1.29, 15, 12, 0.38, 0.78), (1.5, 1.5, 15, 13, -0.03, 0.75)]\n"}
+,{"stream_name":"stdout","time":4907.229001729,"data":"   4884s zoom 12 sample_0002.tif [(0.5, 0.43, 6, 14, 0.47, 0.53), (0.75, 0.7, 9, 14, 0.69, 0.75), (1.0, 0.9, 13, 14, 0.91, 0.72), (1.25, 1.12, 15, 14, 0.31, 0.69), (1.5, 1.51, 15, 12, -0.06, 0.56)]\n"}
+,{"stream_name":"stdout","time":4921.898591111,"data":"   4899s zoom 12 sample_0003.tif [(0.5, 0.42, 6, 15, 0.31, 0.44), (0.75, 0.69, 9, 14, 0.59, 0.91), (1.0, 0.94, 13, 14, 0.84, 0.81), (1.25, 1.26, 15, 12, 0.44, 0.72), (1.5, 1.49, 15, 13, 0.19, 0.66)]\n"}
+,{"stream_name":"stdout","time":4936.262521324,"data":"   4913s zoom 12 sample_0004.tif [(0.5, 0.46, 6, 14, 0.44, 0.78), (0.75, 0.74, 9, 13, 0.56, 0.88), (1.0, 0.93, 13, 14, 0.91, 0.84), (1.25, 1.38, 15, 11, 0.09, 0.62), (1.5, 1.54, 15, 12, -0.16, 0.78)]\n"}
+,{"stream_name":"stdout","time":4950.934982372,"data":"   4928s zoom 12 sample_0005.tif [(0.5, 0.45, 6, 14, 0.38, 0.72), (0.75, 0.72, 15, 13, 0.12, 0.88), (1.0, 0.91, 13, 14, 0.94, 0.78), (1.25, 1.14, 15, 14, 0.28, 0.59), (1.5, 1.51, 15, 12, 0.0, 0.44)]\n"}
+,{"stream_name":"stdout","time":4965.192613273,"data":"   4942s zoom 12 sample_0006.tif [(0.5, 0.45, 6, 14, 0.38, 0.69), (0.75, 0.72, 9, 13, 0.56, 0.81), (1.0, 0.96, 13, 13, 0.88, 0.88), (1.25, 1.3, 15, 12, 0.31, 0.66), (1.5, 1.52, 15, 12, 0.0, 0.62)]\n"}
+,{"stream_name":"stdout","time":4979.471971938,"data":"   4956s zoom 12 sample_0007.tif [(0.5, 0.43, 6, 14, 0.35, 0.48), (0.75, 0.52, 15, 15, 0.13, 0.0), (1.0, 0.95, 13, 13, 0.9, 0.84), (1.25, 1.3, 15, 15, 0.19, 0.06), (1.5, 1.49, 15, 13, -0.06, 0.58)]\n"}
+,{"stream_name":"stdout","time":4993.890715839,"data":"   4971s zoom 12 sample_0008.tif [(0.5, 0.45, 6, 14, 0.31, 0.81), (0.75, 0.73, 9, 13, 0.59, 0.88), (1.0, 0.97, 13, 13, 0.84, 0.88), (1.25, 1.32, 15, 12, 0.41, 0.56), (1.5, 1.53, 15, 13, 0.06, 0.56)]\n"}
+,{"stream_name":"stdout","time":5008.409988064,"data":"   4985s zoom 15 sample_0001.tif [(0.5, 0.46, 7, 15, 0.19, 0.52), (0.75, 0.71, 15, 15, 0.13, 0.55), (1.0, 0.92, 15, 15, 0.48, 0.58), (1.25, 1.36, 15, 14, 0.1, 0.65), (1.5, 1.53, 15, 14, -0.06, 0.26)]\n"}
+,{"stream_name":"stdout","time":5022.889880443,"data":"   5000s zoom 15 sample_0002.tif [(0.5, 0.43, 7, 15, 0.28, 0.41), (0.75, 0.62, 11, 15, 0.31, 0.28), (1.0, 0.91, 15, 15, 0.5, 0.75), (1.25, 1.3, 15, 14, 0.16, 0.66), (1.5, 1.48, 15, 15, -0.06, 0.47)]\n"}
+,{"stream_name":"stdout","time":5037.141297496,"data":"   5014s zoom 15 sample_0003.tif [(0.5, 0.44, 7, 15, 0.22, 0.25), (0.75, 0.62, 15, 15, 0.03, 0.16), (1.0, 0.88, 15, 15, 0.41, 0.31), (1.25, 1.1, 15, 15, 0.06, 0.25), (1.5, 1.52, 15, 14, -0.03, 0.47)]\n"}
+,{"stream_name":"stdout","time":5051.436293388,"data":"   5028s zoom 15 sample_0004.tif [(0.5, 0.45, 7, 15, 0.31, 0.59), (0.75, 0.69, 11, 15, 0.31, 0.53), (1.0, 0.95, 15, 15, 0.44, 0.59), (1.25, 1.31, 15, 14, 0.38, 0.56), (1.5, 1.53, 15, 14, 0.12, 0.25)]\n"}
+,{"stream_name":"stdout","time":5065.86308994,"data":"   5043s zoom 15 sample_0005.tif [(0.5, 0.44, 7, 15, 0.19, 0.5), (0.75, 0.64, 15, 15, 0.09, 0.44), (1.0, 0.93, 15, 15, 0.53, 0.62), (1.25, 1.32, 15, 14, 0.19, 0.53), (1.5, 1.51, 15, 15, 0.03, 0.38)]\n"}
+,{"stream_name":"stdout","time":5079.860546024,"data":"   5057s zoom 15 sample_0006.tif [(0.5, 0.45, 7, 15, 0.31, 0.56), (0.75, 0.69, 15, 15, 0.09, 0.72), (1.0, 0.91, 15, 15, 0.5, 0.69), (1.25, 1.14, 15, 15, 0.12, 0.75), (1.5, 1.56, 15, 14, -0.28, 0.41)]\n"}
+,{"stream_name":"stdout","time":5094.087654075,"data":"   5071s zoom 15 sample_0007.tif [(0.5, 0.45, 7, 15, 0.25, 0.56), (0.75, 0.67, 11, 15, 0.34, 0.44), (1.0, 0.9, 15, 15, 0.41, 0.44), (1.25, 1.12, 15, 15, 0.12, 0.38), (1.5, 1.55, 15, 14, -0.06, 0.59)]\n"}
+,{"stream_name":"stdout","time":5108.114564027,"data":"   5085s zoom 15 sample_0008.tif [(0.5, 0.46, 7, 15, 0.38, 0.81), (0.75, 0.71, 15, 15, 0.12, 0.66), (1.0, 0.97, 15, 15, 0.41, 0.53), (1.25, 1.15, 15, 15, 0.09, 0.66), (1.5, 1.55, 15, 14, -0.34, 0.22)]\n"}
+,{"stream_name":"stdout","time":5108.132709513,"data":"   5085s DONE\n"}
+,{"stream_name":"stderr","time":5116.111530924,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5116.111565507,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5116.429538082,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5116.429584726,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5117.369537945,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5118.511930254,"data":"[NbConvertApp] Writing 357125 bytes to __results__.html\n"}
+]
