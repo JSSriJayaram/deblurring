@@ -1,0 +1,124 @@
+07:54:37 fonts {'Times': PosixPath('/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf'), 'Verdana': PosixPath('/usr/local/lib/python3.13/dist-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf')} chars 63
+07:54:39 val images 20 test images 40
+07:54:41 confusables ready 7.7857584953308105
+07:55:09 1/60 val times_0001 pool [79, 68, 73] truth_in_pool [False, True, True] 36s
+07:55:31 2/60 val times_0005 pool [63, 70, 79] truth_in_pool [False, False, True] 58s
+07:55:51 3/60 val times_0011 pool [64, 72, 63] truth_in_pool [True, False, True] 78s
+07:56:12 4/60 val times_0012 pool [49, 80, 68] truth_in_pool [True, False, True] 99s
+07:56:33 5/60 val times_0013 pool [73, 79, 58] truth_in_pool [False, False, True] 121s
+07:56:55 6/60 val times_0015 pool [70, 66, 68] truth_in_pool [True, False, False] 142s
+07:57:16 7/60 val times_0057 pool [66, 73, 70] truth_in_pool [True, True, True] 163s
+07:57:35 8/60 val times_0075 pool [61, 56, 57] truth_in_pool [False, True, True] 182s
+07:57:56 9/60 val times_0086 pool [65, 76, 67] truth_in_pool [True, True, True] 203s
+07:58:17 10/60 val times_0089 pool [67, 77, 64] truth_in_pool [True, True, True] 224s
+07:58:36 11/60 val verdana_0020 pool [63, 63, 52] truth_in_pool [True, True, True] 243s
+07:58:56 12/60 val verdana_0045 pool [60, 60, 62] truth_in_pool [True, True, True] 263s
+07:59:14 13/60 val verdana_0051 pool [64, 50, 57] truth_in_pool [True, True, False] 281s
+07:59:33 14/60 val verdana_0055 pool [52, 57, 66] truth_in_pool [True, True, True] 300s
+07:59:52 15/60 val verdana_0056 pool [50, 64, 60] truth_in_pool [True, True, True] 319s
+08:00:11 16/60 val verdana_0061 pool [61, 69, 53] truth_in_pool [True, True, True] 339s
+08:00:31 17/60 val verdana_0069 pool [65, 65, 60] truth_in_pool [True, True, True] 359s
+08:00:50 18/60 val verdana_0076 pool [66, 51, 54] truth_in_pool [True, True, True] 377s
+08:01:10 19/60 val verdana_0083 pool [58, 56, 68] truth_in_pool [True, True, True] 397s
+08:01:29 20/60 val verdana_0091 pool [48, 66, 58] truth_in_pool [True, True, True] 416s
+08:01:53 21/60 test times_0001 pool [80, 80, 80] truth_in_pool [False, False, False] 440s
+08:02:16 22/60 test times_0002 pool [77, 80, 80] truth_in_pool [False, False, False] 463s
+08:02:40 23/60 test times_0003 pool [80, 80, 80] truth_in_pool [False, False, False] 487s
+08:03:04 24/60 test times_0004 pool [80, 80, 80] truth_in_pool [False, False, False] 511s
+08:03:27 25/60 test times_0005 pool [72, 80, 79] truth_in_pool [True, False, False] 534s
+08:03:50 26/60 test times_0006 pool [78, 79, 80] truth_in_pool [False, False, False] 557s
+08:04:13 27/60 test times_0007 pool [80, 77, 80] truth_in_pool [False, False, False] 581s
+08:04:37 28/60 test times_0008 pool [80, 80, 80] truth_in_pool [False, False, False] 605s
+08:05:01 29/60 test times_0009 pool [79, 80, 80] truth_in_pool [False, False, False] 628s
+08:05:24 30/60 test times_0010 pool [80, 80, 80] truth_in_pool [False, False, False] 652s
+08:05:48 31/60 test times_0011 pool [79, 78, 77] truth_in_pool [False, False, False] 675s
+08:06:11 32/60 test times_0012 pool [80, 80, 80] truth_in_pool [False, False, False] 699s
+08:06:35 33/60 test times_0013 pool [80, 80, 80] truth_in_pool [False, False, False] 722s
+08:06:59 34/60 test times_0014 pool [79, 80, 80] truth_in_pool [False, False, False] 746s
+08:07:22 35/60 test times_0015 pool [80, 80, 79] truth_in_pool [False, False, False] 770s
+08:07:46 36/60 test times_0016 pool [79, 80, 79] truth_in_pool [False, False, False] 793s
+08:08:09 37/60 test times_0017 pool [79, 80, 80] truth_in_pool [False, False, False] 816s
+08:08:32 38/60 test times_0018 pool [79, 80, 80] truth_in_pool [False, False, False] 839s
+08:08:56 39/60 test times_0019 pool [80, 80, 80] truth_in_pool [False, True, False] 863s
+08:09:19 40/60 test times_0020 pool [80, 78, 80] truth_in_pool [False, False, False] 886s
+08:09:43 41/60 test verdana_0001 pool [79, 80, 80] truth_in_pool [False, False, False] 910s
+08:10:06 42/60 test verdana_0002 pool [79, 80, 73] truth_in_pool [False, False, True] 933s
+08:10:29 43/60 test verdana_0003 pool [78, 80, 79] truth_in_pool [True, False, True] 956s
+08:10:51 44/60 test verdana_0004 pool [77, 80, 68] truth_in_pool [False, False, False] 979s
+08:11:14 45/60 test verdana_0005 pool [73, 80, 77] truth_in_pool [False, False, False] 1002s
+08:11:38 46/60 test verdana_0006 pool [80, 80, 76] truth_in_pool [False, False, True] 1025s
+08:12:01 47/60 test verdana_0007 pool [80, 80, 78] truth_in_pool [False, False, False] 1048s
+08:12:24 48/60 test verdana_0008 pool [78, 80, 80] truth_in_pool [False, False, False] 1072s
+08:12:48 49/60 test verdana_0009 pool [79, 80, 77] truth_in_pool [False, False, True] 1095s
+08:13:10 50/60 test verdana_0010 pool [80, 80, 64] truth_in_pool [False, False, True] 1117s
+08:13:34 51/60 test verdana_0011 pool [79, 80, 80] truth_in_pool [False, False, False] 1141s
+08:13:57 52/60 test verdana_0012 pool [80, 80, 77] truth_in_pool [False, False, False] 1165s
+08:14:21 53/60 test verdana_0013 pool [80, 76, 79] truth_in_pool [False, False, False] 1188s
+08:14:45 54/60 test verdana_0014 pool [79, 80, 78] truth_in_pool [False, False, False] 1212s
+08:15:09 55/60 test verdana_0015 pool [80, 80, 80] truth_in_pool [False, False, False] 1236s
+08:15:32 56/60 test verdana_0016 pool [79, 80, 70] truth_in_pool [True, False, True] 1259s
+08:15:54 57/60 test verdana_0017 pool [80, 72, 66] truth_in_pool [False, False, False] 1281s
+08:16:18 58/60 test verdana_0018 pool [80, 80, 78] truth_in_pool [False, False, False] 1305s
+08:16:41 59/60 test verdana_0019 pool [80, 80, 71] truth_in_pool [False, False, False] 1328s
+08:17:05 60/60 test verdana_0020 pool [79, 80, 80] truth_in_pool [False, False, False] 1352s
+08:17:05 VAL curve {'0': 0.8709, '0.0001': 0.8709, '0.0003': 0.8709, '0.001': 0.8694, '0.003': 0.8694, '0.01': 0.8741, '0.03': 0.8804, '0.1': 0.8928, '0.3': 0.9054, '1': 0.9086, 'ocr': 0.9008} best 1
+08:17:05 SUMMARY {
+ "level": 15,
+ "val_images": 20,
+ "test_images": 40,
+ "val_curve_lambda": {
+  "0": 0.8709,
+  "0.0001": 0.8709,
+  "0.0003": 0.8709,
+  "0.001": 0.8694,
+  "0.003": 0.8694,
+  "0.01": 0.8741,
+  "0.03": 0.8804,
+  "0.1": 0.8928,
+  "0.3": 0.9054,
+  "1": 0.9086,
+  "ocr": 0.9008
+ },
+ "chosen_lambda": 1,
+ "note": "character accuracy = 1 - CER on the 3-line text; HDC pass rule >= 0.70; lambda chosen on validation only",
+ "test_all": {
+  "greedy_crnn_unet": 0.5655,
+  "greedy_mamba_unet": 0.5394,
+  "greedy_crnn_diffusion": 0.5909,
+  "greedy_mamba_diffusion": 0.5846,
+  "ocr_rerank": 0.6358,
+  "physics_rerank": 0.5992,
+  "combined_val_tuned": 0.6285,
+  "truth_in_pool": 0.0833
+ },
+ "test_Times": {
+  "greedy_crnn_unet": 0.4848,
+  "greedy_mamba_unet": 0.4645,
+  "greedy_crnn_diffusion": 0.5163,
+  "greedy_mamba_diffusion": 0.5006,
+  "ocr_rerank": 0.5461,
+  "physics_rerank": 0.5113,
+  "combined_val_tuned": 0.5332,
+  "truth_in_pool": 0.0333
+ },
+ "test_Verdana": {
+  "greedy_crnn_unet": 0.6461,
+  "greedy_mamba_unet": 0.6144,
+  "greedy_crnn_diffusion": 0.6655,
+  "greedy_mamba_diffusion": 0.6687,
+  "ocr_rerank": 0.7255,
+  "physics_rerank": 0.6872,
+  "combined_val_tuned": 0.7239,
+  "truth_in_pool": 0.1333
+ },
+ "val_all": {
+  "greedy_crnn_unet": 0.8947,
+  "greedy_mamba_unet": 0.8679,
+  "greedy_crnn_diffusion": 0.9052,
+  "greedy_mamba_diffusion": 0.8899,
+  "ocr_rerank": 0.9008,
+  "physics_rerank": 0.8709,
+  "combined_val_tuned": 0.9086,
+  "truth_in_pool": 0.8167
+ }
+}

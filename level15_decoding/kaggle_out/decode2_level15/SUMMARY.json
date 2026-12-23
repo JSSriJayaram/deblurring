@@ -1,0 +1,60 @@
+{
+  "level": 15,
+  "val_images": 20,
+  "test_images": 40,
+  "val_curve_lambda": {
+    "0": 0.8709,
+    "0.0001": 0.8709,
+    "0.0003": 0.8709,
+    "0.001": 0.8694,
+    "0.003": 0.8694,
+    "0.01": 0.8741,
+    "0.03": 0.8804,
+    "0.1": 0.8928,
+    "0.3": 0.9054,
+    "1": 0.9086,
+    "ocr": 0.9008
+  },
+  "chosen_lambda": 1,
+  "note": "character accuracy = 1 - CER on the 3-line text; HDC pass rule >= 0.70; lambda chosen on validation only",
+  "test_all": {
+    "greedy_crnn_unet": 0.5655,
+    "greedy_mamba_unet": 0.5394,
+    "greedy_crnn_diffusion": 0.5909,
+    "greedy_mamba_diffusion": 0.5846,
+    "ocr_rerank": 0.6358,
+    "physics_rerank": 0.5992,
+    "combined_val_tuned": 0.6285,
+    "truth_in_pool": 0.0833
+  },
+  "test_Times": {
+    "greedy_crnn_unet": 0.4848,
+    "greedy_mamba_unet": 0.4645,
+    "greedy_crnn_diffusion": 0.5163,
+    "greedy_mamba_diffusion": 0.5006,
+    "ocr_rerank": 0.5461,
+    "physics_rerank": 0.5113,
+    "combined_val_tuned": 0.5332,
+    "truth_in_pool": 0.0333
+  },
+  "test_Verdana": {
+    "greedy_crnn_unet": 0.6461,
+    "greedy_mamba_unet": 0.6144,
+    "greedy_crnn_diffusion": 0.6655,
+    "greedy_mamba_diffusion": 0.6687,
+    "ocr_rerank": 0.7255,
+    "physics_rerank": 0.6872,
+    "combined_val_tuned": 0.7239,
+    "truth_in_pool": 0.1333
+  },
+  "val_all": {
+    "greedy_crnn_unet": 0.8947,
+    "greedy_mamba_unet": 0.8679,
+    "greedy_crnn_diffusion": 0.9052,
+    "greedy_mamba_diffusion": 0.8899,
+    "ocr_rerank": 0.9008,
+    "physics_rerank": 0.8709,
+    "combined_val_tuned": 0.9086,
+    "truth_in_pool": 0.8167
+  }
+}
