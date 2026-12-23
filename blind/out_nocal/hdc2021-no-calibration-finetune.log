@@ -1,0 +1,106 @@
+[{"stream_name":"stdout","time":190.163962177,"data":"    182s photos 1188 test 240\n"}
+,{"stream_name":"stdout","time":7447.767739505,"data":"   7439s prepared\n"}
+,{"stream_name":"stdout","time":7503.799219961,"data":"   7495s L 10 ep 0 val acc 0.9843\n"}
+,{"stream_name":"stdout","time":7541.668893862,"data":"   7533s L 10 ep 1 val acc 0.9906\n"}
+,{"stream_name":"stdout","time":7580.25123443,"data":"   7572s L 10 ep 2 val acc 0.9938\n"}
+,{"stream_name":"stdout","time":7618.521426112,"data":"   7610s L 10 ep 3 val acc 0.9938\n"}
+,{"stream_name":"stdout","time":7656.735337465,"data":"   7648s L 10 ep 4 val acc 0.9922\n"}
+,{"stream_name":"stdout","time":7695.334376361,"data":"   7687s L 10 ep 5 val acc 0.9937\n"}
+,{"stream_name":"stdout","time":7733.540857578,"data":"   7725s L 10 ep 6 val acc 0.9969\n"}
+,{"stream_name":"stdout","time":7771.62549025,"data":"   7763s L 10 ep 7 val acc 0.9906\n"}
+,{"stream_name":"stdout","time":7809.898370302,"data":"   7801s L 10 ep 8 val acc 0.989\n"}
+,{"stream_name":"stdout","time":7848.521149724,"data":"   7840s L 10 ep 9 val acc 0.9906\n"}
+,{"stream_name":"stdout","time":7886.822439548,"data":"   7878s L 10 ep 10 val acc 0.9969\n"}
+,{"stream_name":"stdout","time":7924.998118248,"data":"   7917s L 10 ep 11 val acc 0.9938\n"}
+,{"stream_name":"stdout","time":7963.160478798,"data":"   7955s L 10 ep 12 val acc 0.9938\n"}
+,{"stream_name":"stdout","time":8001.525516342,"data":"   7993s L 10 ep 13 val acc 0.9938\n"}
+,{"stream_name":"stdout","time":8001.544652405,"data":"   7993s L 10 best (0.996875, 6)\n"}
+,{"stream_name":"stdout","time":8047.905874105,"data":"   8039s L 11 ep 0 val acc 0.9828\n"}
+,{"stream_name":"stdout","time":8086.733690097,"data":"   8078s L 11 ep 1 val acc 0.9859\n"}
+,{"stream_name":"stdout","time":8125.410089864,"data":"   8117s L 11 ep 2 val acc 0.9844\n"}
+,{"stream_name":"stdout","time":8164.097748829,"data":"   8156s L 11 ep 3 val acc 0.9781\n"}
+,{"stream_name":"stdout","time":8202.964781893,"data":"   8194s L 11 ep 4 val acc 0.9906\n"}
+,{"stream_name":"stdout","time":8241.362429209,"data":"   8233s L 11 ep 5 val acc 0.9922\n"}
+,{"stream_name":"stdout","time":8279.936977089,"data":"   8271s L 11 ep 6 val acc 0.9891\n"}
+,{"stream_name":"stdout","time":8318.729287716,"data":"   8310s L 11 ep 7 val acc 0.9891\n"}
+,{"stream_name":"stdout","time":8357.335319362,"data":"   8349s L 11 ep 8 val acc 0.9984\n"}
+,{"stream_name":"stdout","time":8396.132985701,"data":"   8388s L 11 ep 9 val acc 0.9922\n"}
+,{"stream_name":"stdout","time":8434.688822234,"data":"   8426s L 11 ep 10 val acc 0.9938\n"}
+,{"stream_name":"stdout","time":8473.294942424,"data":"   8465s L 11 ep 11 val acc 0.9906\n"}
+,{"stream_name":"stdout","time":8511.55983393,"data":"   8503s L 11 ep 12 val acc 0.9906\n"}
+,{"stream_name":"stdout","time":8549.966968999,"data":"   8541s L 11 ep 13 val acc 0.9922\n"}
+,{"stream_name":"stdout","time":8549.983785239,"data":"   8541s L 11 best (0.9984375, 8)\n"}
+,{"stream_name":"stdout","time":8595.315412169,"data":"   8587s L 12 ep 0 val acc 0.9778\n"}
+,{"stream_name":"stdout","time":8634.176872215,"data":"   8626s L 12 ep 1 val acc 0.989\n"}
+,{"stream_name":"stdout","time":8672.951904045,"data":"   8664s L 12 ep 2 val acc 0.9827\n"}
+,{"stream_name":"stdout","time":8711.916748516,"data":"   8703s L 12 ep 3 val acc 0.9811\n"}
+,{"stream_name":"stdout","time":8750.526164857,"data":"   8742s L 12 ep 4 val acc 0.989\n"}
+,{"stream_name":"stdout","time":8789.079902481,"data":"   8781s L 12 ep 5 val acc 0.9889\n"}
+,{"stream_name":"stdout","time":8827.643450515,"data":"   8819s L 12 ep 6 val acc 0.9874\n"}
+,{"stream_name":"stdout","time":8866.038205935,"data":"   8858s L 12 ep 7 val acc 0.989\n"}
+,{"stream_name":"stdout","time":8904.528361332,"data":"   8896s L 12 ep 8 val acc 0.989\n"}
+,{"stream_name":"stdout","time":8943.210013591,"data":"   8935s L 12 ep 9 val acc 0.9906\n"}
+,{"stream_name":"stdout","time":8981.637474563,"data":"   8973s L 12 ep 10 val acc 0.9937\n"}
+,{"stream_name":"stdout","time":9020.007635215,"data":"   9012s L 12 ep 11 val acc 0.9906\n"}
+,{"stream_name":"stdout","time":9058.466771144,"data":"   9050s L 12 ep 12 val acc 0.9921\n"}
+,{"stream_name":"stdout","time":9096.849816534,"data":"   9088s L 12 ep 13 val acc 0.9921\n"}
+,{"stream_name":"stdout","time":9096.865609366,"data":"   9088s L 12 best (0.9936995967741936, 10)\n"}
+,{"stream_name":"stdout","time":9140.39580692,"data":"   9132s L 13 ep 0 val acc 0.9654\n"}
+,{"stream_name":"stdout","time":9178.531059984,"data":"   9170s L 13 ep 1 val acc 0.9685\n"}
+,{"stream_name":"stdout","time":9216.589475825,"data":"   9208s L 13 ep 2 val acc 0.9653\n"}
+,{"stream_name":"stdout","time":9254.641776581,"data":"   9246s L 13 ep 3 val acc 0.9558\n"}
+,{"stream_name":"stdout","time":9293.103166036,"data":"   9285s L 13 ep 4 val acc 0.9685\n"}
+,{"stream_name":"stdout","time":9331.554929929,"data":"   9323s L 13 ep 5 val acc 0.97\n"}
+,{"stream_name":"stdout","time":9370.308498463,"data":"   9362s L 13 ep 6 val acc 0.9747\n"}
+,{"stream_name":"stdout","time":9409.182062756,"data":"   9401s L 13 ep 7 val acc 0.9683\n"}
+,{"stream_name":"stdout","time":9448.071817132,"data":"   9440s L 13 ep 8 val acc 0.9715\n"}
+,{"stream_name":"stdout","time":9487.060280173,"data":"   9479s L 13 ep 9 val acc 0.9651\n"}
+,{"stream_name":"stdout","time":9526.07724447,"data":"   9518s L 13 ep 10 val acc 0.9684\n"}
+,{"stream_name":"stdout","time":9564.919693284,"data":"   9556s L 13 ep 11 val acc 0.9651\n"}
+,{"stream_name":"stdout","time":9603.308640277,"data":"   9595s L 13 ep 12 val acc 0.9651\n"}
+,{"stream_name":"stdout","time":9641.679007301,"data":"   9633s L 13 ep 13 val acc 0.9652\n"}
+,{"stream_name":"stdout","time":9641.694939047,"data":"   9633s L 13 best (0.9747446236559141, 6)\n"}
+,{"stream_name":"stdout","time":9685.944483453,"data":"   9677s L 14 ep 0 val acc 0.9212\n"}
+,{"stream_name":"stdout","time":9724.234929742,"data":"   9716s L 14 ep 1 val acc 0.948\n"}
+,{"stream_name":"stdout","time":9762.707094973,"data":"   9754s L 14 ep 2 val acc 0.959\n"}
+,{"stream_name":"stdout","time":9800.847961471,"data":"   9792s L 14 ep 3 val acc 0.9636\n"}
+,{"stream_name":"stdout","time":9839.234227341,"data":"   9831s L 14 ep 4 val acc 0.9669\n"}
+,{"stream_name":"stdout","time":9877.573096673,"data":"   9869s L 14 ep 5 val acc 0.9684\n"}
+,{"stream_name":"stdout","time":9916.04342874,"data":"   9908s L 14 ep 6 val acc 0.9638\n"}
+,{"stream_name":"stdout","time":9954.730419934,"data":"   9946s L 14 ep 7 val acc 0.9701\n"}
+,{"stream_name":"stdout","time":9993.060371553,"data":"   9985s L 14 ep 8 val acc 0.9607\n"}
+,{"stream_name":"stdout","time":10031.352395419,"data":"  10023s L 14 ep 9 val acc 0.97\n"}
+,{"stream_name":"stdout","time":10069.879573788,"data":"  10061s L 14 ep 10 val acc 0.9684\n"}
+,{"stream_name":"stdout","time":10108.330376694,"data":"  10100s L 14 ep 11 val acc 0.9685\n"}
+,{"stream_name":"stdout","time":10146.947351198,"data":"  10138s L 14 ep 12 val acc 0.9732\n"}
+,{"stream_name":"stdout","time":10185.424891295,"data":"  10177s L 14 ep 13 val acc 0.9716\n"}
+,{"stream_name":"stdout","time":10185.442028062,"data":"  10177s L 14 best (0.9731854838709678, 12)\n"}
+,{"stream_name":"stdout","time":10229.974325624,"data":"  10221s L 15 ep 0 val acc 0.7765\n"}
+,{"stream_name":"stdout","time":10268.343816488,"data":"  10260s L 15 ep 1 val acc 0.7749\n"}
+,{"stream_name":"stdout","time":10306.822739061,"data":"  10298s L 15 ep 2 val acc 0.8047\n"}
+,{"stream_name":"stdout","time":10344.996989702,"data":"  10337s L 15 ep 3 val acc 0.7765\n"}
+,{"stream_name":"stdout","time":10383.142665841,"data":"  10375s L 15 ep 4 val acc 0.8678\n"}
+,{"stream_name":"stdout","time":10421.394029846,"data":"  10413s L 15 ep 5 val acc 0.8789\n"}
+,{"stream_name":"stdout","time":10459.568196515,"data":"  10451s L 15 ep 6 val acc 0.8739\n"}
+,{"stream_name":"stdout","time":10497.615036711,"data":"  10489s L 15 ep 7 val acc 0.8677\n"}
+,{"stream_name":"stdout","time":10535.808526497,"data":"  10527s L 15 ep 8 val acc 0.8773\n"}
+,{"stream_name":"stdout","time":10574.201243301,"data":"  10566s L 15 ep 9 val acc 0.896\n"}
+,{"stream_name":"stdout","time":10612.590133828,"data":"  10604s L 15 ep 10 val acc 0.9007\n"}
+,{"stream_name":"stdout","time":10650.82333963,"data":"  10642s L 15 ep 11 val acc 0.9008\n"}
+,{"stream_name":"stdout","time":10689.211598671,"data":"  10681s L 15 ep 12 val acc 0.8961\n"}
+,{"stream_name":"stdout","time":10727.451657036,"data":"  10719s L 15 ep 13 val acc 0.9007\n"}
+,{"stream_name":"stdout","time":10727.469024056,"data":"  10719s L 15 best (0.9007560483870968, 11)\n"}
+,{"stream_name":"stdout","time":10863.067705622,"data":"  10855s TEST 10 0.9756300403225808 19.182249754129387\n"}
+,{"stream_name":"stdout","time":10863.067873837,"data":"  10855s TEST 11 0.970967741935484 19.09688335231013\n"}
+,{"stream_name":"stdout","time":10863.067955112,"data":"  10855s TEST 12 0.935581317204301 18.67348787219753\n"}
+,{"stream_name":"stdout","time":10863.068184526,"data":"  10855s TEST 13 0.9144388440860215 18.91242577148492\n"}
+,{"stream_name":"stdout","time":10863.068303741,"data":"  10855s TEST 14 0.9410248655913979 18.90497191249495\n"}
+,{"stream_name":"stdout","time":10863.068491083,"data":"  10855s TEST 15 0.8636592741935484 18.22329970252887\n"}
+,{"stream_name":"stdout","time":10863.068542266,"data":"  10855s DONE\n"}
+,{"stream_name":"stderr","time":10871.812490647,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10871.812524291,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10872.100043257,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10872.100072803,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":10872.989877364,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":10874.06012771,"data":"[NbConvertApp] Writing 331745 bytes to __results__.html\n"}
+]
