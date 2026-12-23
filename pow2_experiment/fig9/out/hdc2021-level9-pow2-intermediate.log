@@ -1,0 +1,9 @@
+[{"stream_name":"stdout","time":13.937895308,"data":"{'Native 1460x2360': PosixPath('/kaggle/input/notebooks/srijayaram/hdc2021-level9-unet-deblurring/level9/bundle'), 'Power of 2 1024x2048': PosixPath('/kaggle/input/notebooks/srijayaram/hdc2021-level9-unet-pow2/level9_pow2/bundle'), 'Padding 1472x2368': PosixPath('/kaggle/input/notebooks/srijayaram/hdc2021-level9-unet-pad32/level9_pad/bundle')}\n"}
+,{"stream_name":"stdout","time":106.014553122,"data":"{'Native 1460x2360': {'psnr': 21.358673692790596, 'crnn_acc': 0.9773185483870968}, 'Power of 2 1024x2048': {'psnr': 20.560686261028927, 'crnn_acc': 0.9710433467741936}, 'Padding 1472x2368': {'psnr': 20.169949141043983, 'crnn_acc': 0.9647681451612904}}\n"}
+,{"stream_name":"stderr","time":111.522363035,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":111.522394578,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":111.76084731,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":111.76087315,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":112.56769412,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":113.492338666,"data":"[NbConvertApp] Writing 320468 bytes to __results__.html\n"}
+]
