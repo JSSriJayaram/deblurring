@@ -1,0 +1,27 @@
+{
+  "seed": 20261026,
+  "external_test_policy": "never used for training, validation, calibration, or selection",
+  "levels": [
+    {
+      "level": 4,
+      "training_pairs": 160,
+      "validation_pairs": 40,
+      "synthetic_samples": 1500,
+      "geometry": {
+        "Times": {
+          "font_size": 12,
+          "x_scale": 1.25,
+          "height": 5.0,
+          "character_width": 10.716666666666665
+        },
+        "Verdana": {
+          "font_size": 12,
+          "x_scale": 1.25,
+          "height": 5.0,
+          "character_width": 11.233333333333334
+        }
+      },
+      "best_validation_loss": 0.06209078878164291
+    }
+  ]
+}
