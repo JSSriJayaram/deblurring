@@ -1,0 +1,77 @@
+{
+  "level": 15,
+  "finetune_selected_epoch": 12,
+  "config": {
+    "FWD_EPOCHS": 1,
+    "PRETRAIN_SAMPLES": 0,
+    "FT_EPOCHS": 24
+  },
+  "geometry": {
+    "Times": {
+      "size": 260,
+      "xscale": 1.063939148765145,
+      "line_centres": [
+        461.0,
+        740.0,
+        1018.5
+      ],
+      "cx": 1183.5,
+      "ink": 0.7137255072593689,
+      "lines_measured": 222,
+      "heldout_median_height_error": 0.017316017316017396,
+      "heldout_median_width_error": 0.013489590096524284
+    },
+    "Verdana": {
+      "size": 245,
+      "xscale": 1.0254456054653325,
+      "line_centres": [
+        499.0,
+        794.0,
+        1089.0
+      ],
+      "cx": 1188.5,
+      "ink": 0.7215686440467834,
+      "lines_measured": 267,
+      "heldout_median_height_error": 0.008368200836820106,
+      "heldout_median_width_error": 0.01259622113365988
+    }
+  },
+  "validation": {
+    "psnr_blurred": 14.883923868033042,
+    "psnr_restored": 21.388913049265113,
+    "cer_restored": 0.3887600806451613,
+    "cer_sharp_reference": 0.1477318548387097,
+    "crnn_acc": 0.938508064516129,
+    "per_font": {
+      "Times": {
+        "psnr_restored": 20.831974456812333,
+        "cer_restored": 0.4780241935483871,
+        "crnn_acc": 0.9116935483870968
+      },
+      "Verdana": {
+        "psnr_restored": 21.9458516417179,
+        "cer_restored": 0.2994959677419355,
+        "crnn_acc": 0.9653225806451612
+      }
+    }
+  },
+  "external_test_40": {
+    "psnr_blurred": 15.00067679783073,
+    "psnr_restored": 18.081207922836445,
+    "cer_restored": 0.7084677419354839,
+    "cer_sharp_reference": 0.20961357526881716,
+    "crnn_acc": 0.6072177419354838,
+    "per_font": {
+      "Times": {
+        "psnr_restored": 18.000115930808466,
+        "cer_restored": 0.7902721774193548,
+        "crnn_acc": 0.5772681451612903
+      },
+      "Verdana": {
+        "psnr_restored": 18.16229991486442,
+        "cer_restored": 0.626663306451613,
+        "crnn_acc": 0.6371673387096775
+      }
+    }
+  }
+}
