@@ -1,0 +1,286 @@
+{
+ "results": {
+  "15": {
+   "psnr": {
+    "meaningful_val": 25.61066373882626,
+    "meaningful_test": 25.660949601607797,
+    "random_test": 24.43210113850514
+   },
+   "val_grid": {
+    "0.0/0.0": 0.8836229780915005,
+    "0.3/0.0": 0.9370842375789737,
+    "0.3/1.0": 0.9438600620631316,
+    "0.3/2.0": 0.9438600620631316,
+    "0.6/0.0": 0.909976328893252,
+    "0.6/1.0": 0.9224411295108513,
+    "0.6/2.0": 0.9350162858360075,
+    "1.0/0.0": 0.8464474437946748,
+    "1.0/1.0": 0.8894777723422447,
+    "1.0/2.0": 0.9230833585484222,
+    "1.5/0.0": 0.8022310187233647,
+    "1.5/1.0": 0.849416080547357,
+    "1.5/2.0": 0.8993044295781742
+   },
+   "chosen": [
+    0.3,
+    1.0
+   ],
+   "meaningful_test": {
+    "greedy": 0.8748736326281303,
+    "lm": 0.9316623549280971
+   },
+   "random_test": {
+    "greedy": 0.8758333333333332,
+    "lm": 0.8541666666666667
+   }
+  },
+  "16": {
+   "psnr": {
+    "meaningful_val": 24.139216465182898,
+    "meaningful_test": 24.11931508148576,
+    "random_test": 22.724757279780125
+   },
+   "val_grid": {
+    "0.0/0.0": 0.8725891305085755,
+    "0.3/0.0": 0.9199088566339152,
+    "0.3/1.0": 0.928793716452683,
+    "0.3/2.0": 0.9306714151694623,
+    "0.6/0.0": 0.8755689866302981,
+    "0.6/1.0": 0.9026248197924532,
+    "0.6/2.0": 0.9195122721432757,
+    "1.0/0.0": 0.8139170959635399,
+    "1.0/1.0": 0.864335130993644,
+    "1.0/2.0": 0.8903157793224933,
+    "1.5/0.0": 0.7747258857899754,
+    "1.5/1.0": 0.833342394310315,
+    "1.5/2.0": 0.8677250080248252
+   },
+   "chosen": [
+    0.3,
+    2.0
+   ],
+   "meaningful_test": {
+    "greedy": 0.8365037221440893,
+    "lm": 0.9123199369762339
+   },
+   "random_test": {
+    "greedy": 0.8625,
+    "lm": 0.8441666666666666
+   }
+  },
+  "17": {
+   "psnr": {
+    "meaningful_val": 20.441604047830936,
+    "meaningful_test": 20.524336378699967,
+    "random_test": 19.248705227910946
+   },
+   "val_grid": {
+    "0.0/0.0": 0.6117656366593904,
+    "0.3/0.0": 0.6952253787818572,
+    "0.3/1.0": 0.7211984011691723,
+    "0.3/2.0": 0.7363234953172549,
+    "0.6/0.0": 0.6430001315099062,
+    "0.6/1.0": 0.6678448912011573,
+    "0.6/2.0": 0.717736490234123,
+    "1.0/0.0": 0.5960062994306234,
+    "1.0/1.0": 0.649798445581771,
+    "1.0/2.0": 0.679852257874316,
+    "1.5/0.0": 0.5528308159103124,
+    "1.5/1.0": 0.6139731334418037,
+    "1.5/2.0": 0.6365430326783696
+   },
+   "chosen": [
+    0.3,
+    2.0
+   ],
+   "meaningful_test": {
+    "greedy": 0.6287342673568311,
+    "lm": 0.6965198151701151
+   },
+   "random_test": {
+    "greedy": 0.7358333333333335,
+    "lm": 0.7175
+   }
+  },
+  "18": {
+   "psnr": {
+    "meaningful_val": 20.923163955940883,
+    "meaningful_test": 20.87438293953568,
+    "random_test": 19.391977803232017
+   },
+   "val_grid": {
+    "0.0/0.0": 0.6616764449238508,
+    "0.3/0.0": 0.7360457103803851,
+    "0.3/1.0": 0.7513684682867033,
+    "0.3/2.0": 0.7678409948947871,
+    "0.6/0.0": 0.6944403578868746,
+    "0.6/1.0": 0.7219077160788707,
+    "0.6/2.0": 0.7539073067116447,
+    "1.0/0.0": 0.6325988733614033,
+    "1.0/1.0": 0.6618146420796084,
+    "1.0/2.0": 0.706690203406319,
+    "1.5/0.0": 0.6004071882063479,
+    "1.5/1.0": 0.6436426614057371,
+    "1.5/2.0": 0.6713599931290428
+   },
+   "chosen": [
+    0.3,
+    2.0
+   ],
+   "meaningful_test": {
+    "greedy": 0.6619962092435856,
+    "lm": 0.7369372824410305
+   },
+   "random_test": {
+    "greedy": 0.75,
+    "lm": 0.725
+   }
+  },
+  "19": {
+   "psnr": {
+    "meaningful_val": 20.674284280830317,
+    "meaningful_test": 20.66360932907948,
+    "random_test": 18.876650483700946
+   },
+   "val_grid": {
+    "0.0/0.0": 0.5821648843839887,
+    "0.3/0.0": 0.6647415901319212,
+    "0.3/1.0": 0.6929308885942081,
+    "0.3/2.0": 0.6964974879304228,
+    "0.6/0.0": 0.625719272604021,
+    "0.6/1.0": 0.665964437107369,
+    "0.6/2.0": 0.6894757596586946,
+    "1.0/0.0": 0.5701599091912488,
+    "1.0/1.0": 0.612512150682983,
+    "1.0/2.0": 0.6515617991622917,
+    "1.5/0.0": 0.5319633884470873,
+    "1.5/1.0": 0.5707485567534326,
+    "1.5/2.0": 0.6209987341515985
+   },
+   "chosen": [
+    0.3,
+    2.0
+   ],
+   "meaningful_test": {
+    "greedy": 0.5658377868244809,
+    "lm": 0.653873949056108
+   },
+   "random_test": {
+    "greedy": 0.6925,
+    "lm": 0.6558333333333334
+   }
+  }
+ },
+ "examples": {
+  "15": [
+   {
+    "truth": "them run about a great deal",
+    "greedy": "themrun abQuta greatdeaf",
+    "lm": "themmun abouta great deal"
+   },
+   {
+    "truth": "an urgency which she knew would",
+    "greedy": "anurgenCy whichshe knewwouid",
+    "lm": "anurgency whichshe knewwouid"
+   },
+   {
+    "truth": "man And is he to be rewarded",
+    "greedy": "manAndiS hetobe rewarded",
+    "lm": "manAndis hetobe rewarded"
+   },
+   {
+    "truth": "herself to feel so much pain",
+    "greedy": "herseifto feeiSQ muchpain",
+    "lm": "herseifto feeiSQ muchpain"
+   }
+  ],
+  "16": [
+   {
+    "truth": "them run about a great deal",
+    "greedy": "tiemrun ebourd greatdeaf",
+    "lm": "thierrun abourd great deaf"
+   },
+   {
+    "truth": "an urgency which she knew would",
+    "greedy": "anurgenCy Whichshe knewwouid",
+    "lm": "anurgency Whichshe knewwouid"
+   },
+   {
+    "truth": "man And is he to be rewarded",
+    "greedy": "manAndis heiobe rewarded",
+    "lm": "mpnAndis herebe rewarded"
+   },
+   {
+    "truth": "herself to feel so much pain",
+    "greedy": "herseifto feeiSQ muCnpain",
+    "lm": "herself to feefso mucnpain"
+   }
+  ],
+  "17": [
+   {
+    "truth": "them run about a great deal",
+    "greedy": "ttiemhum ebGcfa gretdeaf",
+    "lm": "ttemium ebecta greedeat"
+   },
+   {
+    "truth": "an urgency which she knew would",
+    "greedy": "aniuqeNcy whchshe Knewwouid",
+    "lm": "aniurgency whchshe Knewwouid"
+   },
+   {
+    "truth": "man And is he to be rewarded",
+    "greedy": "mxmnAzdiS bxghe mewerded",
+    "lm": "nxmnArdis beighe rewerded"
+   },
+   {
+    "truth": "herself to feel so much pain",
+    "greedy": "hersaMfto feeFSD mUchpain",
+    "lm": "hersetto feeks muchpain"
+   }
+  ],
+  "18": [
+   {
+    "truth": "them run about a great deal",
+    "greedy": "tepisudf buuLa greatdeai",
+    "lm": "tepisunf buuta great deat"
+   },
+   {
+    "truth": "an urgency which she knew would",
+    "greedy": "anurgeBjCy vhichshe knewwouid",
+    "lm": "anurserjCy whichshe knewwouid"
+   },
+   {
+    "truth": "man And is he to be rewarded",
+    "greedy": "mqpAndis hetebe rewarded",
+    "lm": "mqpAndis herebe rewarded"
+   },
+   {
+    "truth": "herself to feel so much pain",
+    "greedy": "herseifTo feefSd mUchpain",
+    "lm": "herseifTo feefsd mUchpain"
+   }
+  ],
+  "19": [
+   {
+    "truth": "them run about a great deal",
+    "greedy": "themnumi dbGuLB gPeatdeaf",
+    "lm": "thernumi dbGuid geeabdeaf"
+   },
+   {
+    "truth": "an urgency which she knew would",
+    "greedy": "dpuijeRCy wtchSjje knewwquid",
+    "lm": "dpuijeRCy witchbje knewwquid"
+   },
+   {
+    "truth": "man And is he to be rewarded",
+    "greedy": "manAddiiS hEtebe Pewarded",
+    "lm": "manAddis BEtebe rewarded"
+   },
+   {
+    "truth": "herself to feel so much pain",
+    "greedy": "herseiftd feeisd mucbipein",
+    "lm": "hersets feeisd muchipain"
+   }
+  ]
+ }
+}
