@@ -1,0 +1,100 @@
+08:19:29 bundle /kaggle/input/notebooks/srijayaram/hdc2021-level17-unet-curriculum/level17/bundle fonts {'Times': PosixPath('/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf'), 'Verdana': PosixPath('/usr/local/lib/python3.13/dist-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf')}
+08:19:33 charset 62
+08:19:34 GLYDBG times_0072 lines 3 bands 3 dark max 0.8078431487083435 p99.9 0.772549033164978 [(np.int64(346), np.int64(576), np.int64(494), np.int64(1857)), (np.int64(625), np.int64(808), np.int64(396), np.int64(1956)), (np.int64(904), np.int64(1135), np.int64(421), np.int64(1947))]
+08:20:11 GLYDBG Times occ lines 267 skips bands/place [0, 0]
+08:20:18 GLYPHS Times iter 0 chars learned 48 of 62 occurrences 2598
+08:20:24 GLYPHS Times iter 1 chars learned 48 of 62 occurrences 2598
+08:20:30 GLYPHS Times iter 2 chars learned 48 of 62 occurrences 2598
+08:20:37 GLYPHS Times iter 3 chars learned 48 of 62 occurrences 2598
+08:20:37 GLYPHS Times space 81.7 adv sample {'a': 126.2, 'e': 123.7, 'm': 218.0, 'I': 92.5, 'W': 254.5, '0': 138.8} unlearned 0123456789IOlo
+08:21:10 GLYDBG Verdana occ lines 267 skips bands/place [0, 0]
+08:21:17 GLYPHS Verdana iter 0 chars learned 48 of 62 occurrences 2595
+08:21:23 GLYPHS Verdana iter 1 chars learned 48 of 62 occurrences 2595
+08:21:29 GLYPHS Verdana iter 2 chars learned 48 of 62 occurrences 2595
+08:21:36 GLYPHS Verdana iter 3 chars learned 48 of 62 occurrences 2595
+08:21:36 GLYPHS Verdana space 89.9 adv sample {'a': 152.5, 'e': 147.8, 'm': 241.9, 'I': 74.1, 'W': 247.2, '0': 160.0} unlearned 0123456789IOlo
+08:21:47 RENDER FIDELITY (sharp val lines, rel residual; lower = closer to the printed text) {'font': 0.6978730857372284, 'glyph': 0.4919399917125702}
+08:21:48 CONFUSABLE Times {'0': '96b', '1': 'Ils', '2': '35f', '3': '25x', '4': 'uJn', '5': '32x', '6': '0bn', '7': 'vrl', '8': 'qSb', '9': '0q6', 'A': 'Shd', 'B': 'HRQ', 'C': 'Lgy', 'D': 'QNB', 'E': 'YZF', 'F': 'ELV', 'G': 'UmX', 'H': 'BRW', 'I': '1zf', 'J': 'g4u'}
+08:21:49 CONFUSABLE Verdana {'0': 'UVX', '1': 'tcj', '2': '35z', '3': '25z', '4': 'azh', '5': 'zh3', '6': 'XEb', '7': 'Jfj', '8': 'SAg', '9': 'Xq0', 'A': '8Sw', 'B': 'MNQ', 'C': '0hU', 'D': 'GOS', 'E': '6SK', 'F': 'yYn', 'G': 'NgD', 'H': 'w89', 'I': 'lir', 'J': 'j71'}
+08:21:52 skip times_0013 bands 4 lines 3
+08:23:41 2 / 22 times_0011 Times rel residual truth per line [0.2171] win 0.758 reads ['ZuYiTETJuAv', 'ivBcTzifYJ', 'yALzLuua'] truth ['ZhYhTEDuAv', 'zbBeTrHNGJ', 'gvfzUpnzuq']
+08:25:25 3 / 22 times_0089 Times rel residual truth per line [0.2265] win 0.717 reads ['wScSPzuRJ', 'wkCaQysAp', 'RwufVn'] truth ['wRCSPgcnWJ', 'swkGpQysMp', 'WwafVtBag']
+08:27:04 4 / 22 times_0086 Times rel residual truth per line [0.2452] win 0.695 reads ['SD LAaEu', 'ZcCXiUAaH', 'qjtR cnJ'] truth ['SstD gkeEu', 'ZCCXbUfAxU', 'qxmcR cugG']
+08:27:05 skip times_0005 bands 5 lines 3
+08:28:54 6 / 22 times_0075 Times rel residual truth per line [0.2347] win 0.758 reads ['tMAXBeRN', 'iJuHLJnhz', 'PIdquAYrfIt j'] truth ['FMAXBgRWBX', 'iJuPEJpkSq', 'PRquAYrHLj']
+08:30:33 7 / 22 times_0012 Times rel residual truth per line [0.1953] win 0.897 reads ['xatiNf zg', 'eIfipxuitD', 'nVq vVyYG'] truth ['jgCbMsf zg', 'vrHtjtqmED', 'ukVq vVyYG']
+08:32:17 8 / 22 times_0001 Times rel residual truth per line [0.2229] win 0.806 reads ['UVtSYt LxI', 'XdUdYAJHTP', 'mIVirziSSw'] truth ['DVtSYa LxF', 'XdUdYSJHTP', 'mHViiziSSv']
+08:34:02 9 / 22 times_0015 Times rel residual truth per line [0.228] win 0.744 reads [' tsmanTiAA', 'eaqBtfhuLV', 'Eg NQZebt'] truth ['ygTqsmmUAA', 'beqBubahPV', 'Eig SQZehL']
+08:35:45 10 / 22 times_0057 Times rel residual truth per line [0.2434] win 0.756 reads ['sCtZ CWY', 'WLxwrtjuKx9', ' t XIjytt'] truth ['siCrZ CWrY', 'WUxrnJaKSK', 'YrinFxrjym']
+08:37:34 11 / 22 verdana_0056 Verdana rel residual truth per line [0.1959] win 0.731 reads ['nBJbuTG', 'rnCUuCrttvz', 'xyrQRUnvJ'] truth ['VaBitiieTG', 'mUCUuCrttw', 'xwvQRJUhvJ']
+08:39:23 12 / 22 verdana_0083 Verdana rel residual truth per line [0.2247] win 0.769 reads ['GJLPuXhBmp', 'v4c7ckFwcev', 'sBXyKXeGX'] truth ['GPLPuKhBmp', 'wcNkFwcAMw', 'sBXyKXeGKj']
+08:41:12 13 / 22 verdana_0045 Verdana rel residual truth per line [0.2325] win 0.618 reads ['nvrnULrNcuK', 'YYJuUaHA', 'iGjhducMtw'] truth ['nwmULrNcuK', 'YWJqtJaaMA', 'iGshducMHw']
+08:42:56 14 / 22 verdana_0091 Verdana rel residual truth per line [0.2576] win 0.767 reads ['wJyCmGZUl4', 'asxKf5kLav', 'SCXoLUFOfP'] truth ['wJyCmGZUM', 'asxKgGXLav', 'SCXeLUFDfP']
+08:42:57 skip verdana_0020 bands 4 lines 3
+08:44:41 16 / 22 verdana_0051 Verdana rel residual truth per line [0.2043] win 0.811 reads ['LamLuDAV', 'ygIVSrxKry', 'rysOfdoT'] truth ['LfamLuDAV', 'ygiVSwvKsP', 'wUysDfdeTm']
+08:46:25 17 / 22 verdana_0061 Verdana rel residual truth per line [0.1903] win 0.706 reads ['KxrodX8DK', 'cGHEY77jVf', 'zpdNE Pyhw'] truth ['KsredXtRDK', 'cGsHEYPJMf', 'zpdNE Pvhw']
+08:48:10 18 / 22 verdana_0076 Verdana rel residual truth per line [0.2044] win 0.789 reads ['Lc6SLNCB6r', 'wCMfmtlmSuhb', 'HfVzroCf wuC'] truth ['LcGSLNCBtn', 'wCMmKmSqhb', 'NWreCT wbC']
+08:48:10 skip verdana_0069 bands 4 lines 3
+08:49:50 20 / 22 verdana_0055 Verdana rel residual truth per line [0.1861] win 0.879 reads ['hgyfxEhc1', 'fuhxfQiob7', 'Gicoqb r S'] truth ['ngyPxjEhct', 'fuhxGQipbf', 'Gfcbqb r S']
+08:51:39 21 / 22 times_0100 Times rel residual truth per line [0.2357] win 0.801 reads ['exDyYaUcLV', 'frJaatvCj', 'tLIzccVyuLU'] truth ['syPyYaUcLV', 'RpJsjzsucG', 'xEHqxMyckU']
+08:53:28 22 / 22 verdana_0089 Verdana rel residual truth per line [0.2413] win 0.683 reads ['PCZJSymGTG', 'KDzpVwlRA', 'VIzNbHHmD'] truth ['PEJJSymGTG', 'KDzpVwkhRD', 'VpzNbMNmhD']
+08:53:29 SUMMARY {
+ "render_fidelity": {
+  "font": 0.6978730857372284,
+  "glyph": 0.4919399917125702
+ },
+ "level": 17,
+ "images": 18,
+ "pairs": 3264,
+ "truth_win_rate": {
+  "conf": {
+   "Times": 0.6997,
+   "Verdana": 0.7184
+  },
+  "ocr_crnn": {
+   "Times": 0.9259,
+   "Verdana": 0.9259
+  },
+  "ocr_mamba": {
+   "Times": 1.0,
+   "Verdana": 0.8889
+  },
+  "rand": {
+   "Times": 0.827,
+   "Verdana": 0.7689
+  }
+ },
+ "truth_win_rate_jitter": {
+  "conf": {
+   "Times": 0.6985,
+   "Verdana": 0.702
+  },
+  "ocr_crnn": {
+   "Times": 0.8889,
+   "Verdana": 0.8519
+  },
+  "ocr_mamba": {
+   "Times": 0.9259,
+   "Verdana": 0.8889
+  },
+  "rand": {
+   "Times": 0.8066,
+   "Verdana": 0.779
+  }
+ },
+ "truth_win_rate_jitter_overall": {
+  "conf": 0.7003,
+  "ocr_crnn": 0.8704,
+  "ocr_mamba": 0.9074,
+  "rand": 0.7928
+ },
+ "median_rel_residual_truth_jitter": 0.19418273625518123,
+ "truth_win_rate_overall": {
+  "conf": 0.7091,
+  "ocr_crnn": 0.9259,
+  "ocr_mamba": 0.9444,
+  "rand": 0.7978
+ },
+ "median_rel_residual_truth": 0.19559093003035893,
+ "forward_rel_residual_photo_median": 0.1907963827252388
+}

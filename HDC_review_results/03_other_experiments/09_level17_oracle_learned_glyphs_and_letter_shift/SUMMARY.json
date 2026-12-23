@@ -1,0 +1,60 @@
+{
+  "render_fidelity": {
+    "font": 0.6978730857372284,
+    "glyph": 0.4919399917125702
+  },
+  "level": 17,
+  "images": 18,
+  "pairs": 3264,
+  "truth_win_rate": {
+    "conf": {
+      "Times": 0.6997,
+      "Verdana": 0.7184
+    },
+    "ocr_crnn": {
+      "Times": 0.9259,
+      "Verdana": 0.9259
+    },
+    "ocr_mamba": {
+      "Times": 1.0,
+      "Verdana": 0.8889
+    },
+    "rand": {
+      "Times": 0.827,
+      "Verdana": 0.7689
+    }
+  },
+  "truth_win_rate_jitter": {
+    "conf": {
+      "Times": 0.6985,
+      "Verdana": 0.702
+    },
+    "ocr_crnn": {
+      "Times": 0.8889,
+      "Verdana": 0.8519
+    },
+    "ocr_mamba": {
+      "Times": 0.9259,
+      "Verdana": 0.8889
+    },
+    "rand": {
+      "Times": 0.8066,
+      "Verdana": 0.779
+    }
+  },
+  "truth_win_rate_jitter_overall": {
+    "conf": 0.7003,
+    "ocr_crnn": 0.8704,
+    "ocr_mamba": 0.9074,
+    "rand": 0.7928
+  },
+  "median_rel_residual_truth_jitter": 0.19418273625518123,
+  "truth_win_rate_overall": {
+    "conf": 0.7091,
+    "ocr_crnn": 0.9259,
+    "ocr_mamba": 0.9444,
+    "rand": 0.7978
+  },
+  "median_rel_residual_truth": 0.19559093003035893,
+  "forward_rel_residual_photo_median": 0.1907963827252388
+}
