@@ -1,0 +1,25 @@
+[{"stream_name":"stdout","time":55.025016208,"data":"     47s calibration photos 120\n"}
+,{"stream_name":"stdout","time":188.540100609,"data":"    181s L 0 {'acc1': 1.0, 'psnr1': 18.79, 'acc4': 1.0, 'psnr4': 21.23, 'acc5': 1.0, 'psnr5': 21.483, 'acc6': 1.0, 'psnr6': 21.68}\n"}
+,{"stream_name":"stdout","time":301.913933245,"data":"    294s L 1 {'acc1': 0.993, 'psnr1': 19.226, 'acc4': 0.997, 'psnr4': 22.977, 'acc5': 0.997, 'psnr5': 23.07, 'acc6': 0.997, 'psnr6': 22.864}\n"}
+,{"stream_name":"stdout","time":416.293386517,"data":"    408s L 2 {'acc1': 0.991, 'psnr1': 17.161, 'acc4': 0.992, 'psnr4': 18.471, 'acc5': 0.993, 'psnr5': 18.923, 'acc6': 0.995, 'psnr6': 19.192}\n"}
+,{"stream_name":"stdout","time":530.31089142,"data":"    522s L 3 {'acc1': 0.979, 'psnr1': 16.226, 'acc4': 0.987, 'psnr4': 17.29, 'acc5': 0.984, 'psnr5': 17.423, 'acc6': 0.984, 'psnr6': 17.443}\n"}
+,{"stream_name":"stdout","time":645.747726837,"data":"    638s L 4 {'acc1': 0.855, 'psnr1': 15.196, 'acc4': 0.994, 'psnr4': 16.002, 'acc5': 0.995, 'psnr5': 16.134, 'acc6': 0.994, 'psnr6': 16.174}\n"}
+,{"stream_name":"stdout","time":760.491513108,"data":"    753s L 5 {'acc1': 0.8, 'psnr1': 14.595, 'acc4': 0.98, 'psnr4': 15.14, 'acc5': 0.983, 'psnr5': 15.238, 'acc6': 0.98, 'psnr6': 15.291}\n"}
+,{"stream_name":"stdout","time":878.946275804,"data":"    871s L 6 {'acc1': 0.535, 'psnr1': 14.282, 'acc4': 0.961, 'psnr4': 14.677, 'acc5': 0.957, 'psnr5': 14.76, 'acc6': 0.951, 'psnr6': 14.796}\n"}
+,{"stream_name":"stdout","time":991.99810669,"data":"    984s L 7 {'acc1': 0.578, 'psnr1': 14.016, 'acc4': 0.975, 'psnr4': 14.313, 'acc5': 0.977, 'psnr5': 14.402, 'acc6': 0.962, 'psnr6': 14.44}\n"}
+,{"stream_name":"stdout","time":1105.906374121,"data":"   1098s L 8 {'acc1': 0.2, 'psnr1': 13.365, 'acc4': 0.925, 'psnr4': 13.668, 'acc5': 0.912, 'psnr5': 13.75, 'acc6': 0.883, 'psnr6': 13.782}\n"}
+,{"stream_name":"stdout","time":1226.574938091,"data":"   1219s L 9 {'acc1': 0.071, 'psnr1': 13.226, 'acc4': 0.875, 'psnr4': 13.534, 'acc5': 0.856, 'psnr5': 13.619, 'acc6': 0.801, 'psnr6': 13.64}\n"}
+,{"stream_name":"stdout","time":1350.715653342,"data":"   1343s L 10 {'acc1': -0.117, 'psnr1': 12.994, 'acc4': 0.628, 'psnr4': 13.344, 'acc5': 0.586, 'psnr5': 13.432, 'acc6': 0.564, 'psnr6': 13.446}\n"}
+,{"stream_name":"stdout","time":1474.595425296,"data":"   1467s L 11 {'acc1': 0.03, 'psnr1': 12.922, 'acc4': 0.582, 'psnr4': 13.335, 'acc5': 0.551, 'psnr5': 13.423, 'acc6': 0.574, 'psnr6': 13.432}\n"}
+,{"stream_name":"stdout","time":1598.513658597,"data":"   1591s L 12 {'acc1': 0.111, 'psnr1': 12.839, 'acc4': 0.647, 'psnr4': 13.285, 'acc5': 0.582, 'psnr5': 13.382, 'acc6': 0.496, 'psnr6': 13.41}\n"}
+,{"stream_name":"stdout","time":1723.633189772,"data":"   1716s L 13 {'acc1': 0.091, 'psnr1': 12.687, 'acc4': 0.61, 'psnr4': 13.212, 'acc5': 0.517, 'psnr5': 13.301, 'acc6': 0.424, 'psnr6': 13.326}\n"}
+,{"stream_name":"stdout","time":1848.404070948,"data":"   1841s L 14 {'acc1': 0.049, 'psnr1': 12.586, 'acc4': 0.312, 'psnr4': 13.154, 'acc5': 0.315, 'psnr5': 13.238, 'acc6': 0.259, 'psnr6': 13.265}\n"}
+,{"stream_name":"stdout","time":1970.123372235,"data":"   1962s L 15 {'acc1': 0.028, 'psnr1': 12.469, 'acc4': 0.267, 'psnr4': 13.076, 'acc5': 0.263, 'psnr5': 13.154, 'acc6': 0.142, 'psnr6': 13.162}\n"}
+,{"stream_name":"stdout","time":1970.137364027,"data":"   1962s DONE\n"}
+,{"stream_name":"stderr","time":1976.567607149,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1976.567667644,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1976.816563414,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1976.816589717,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1977.59912093,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1978.55689904,"data":"[NbConvertApp] Writing 304523 bytes to __results__.html\n"}
+]
