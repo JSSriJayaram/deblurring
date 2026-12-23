@@ -1,0 +1,4 @@
+level,image,psnr,ssim,crnn_text,crnn_char_acc,crnn_token_acc,crnn_letters_correct,mamba_text,mamba_char_acc,mamba_token_acc,mamba_letters_correct,true_text
+8,GT (sharp),,,NxXTb eivb cSkqHazuBz MtUxbTnEfb,1.0,1.0,29/29,NxXTb eivb cSkqHazuBz MtUxbTnEfb,1.0,1.0,29/29,NxXTb eivb cSkqHazuBz MtUxbTnEfb
+8,Blurred,14.911,0.4555,o w,0.0312,0.0,0/29,e e e,0.0938,0.0,1/29,NxXTb eivb cSkqHazuBz MtUxbTnEfb
+8,U-Net,25.004,0.9368,NxXTb eivb cSkqHazuBz MtUxbTnEfb,1.0,1.0,29/29,NxXTb eivb cSkqHazuBz MtUxbTnEfb,1.0,1.0,29/29,NxXTb eivb cSkqHazuBz MtUxbTnEfb
