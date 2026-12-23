@@ -1,0 +1,39 @@
+{
+  "level": 5,
+  "seed": 1236,
+  "image_size": [
+    1460,
+    2360
+  ],
+  "kernel_size": 701,
+  "forward": {
+    "kernel": "closed-form least squares (Wiener, lam=1e-3*mean)",
+    "distortion_epochs": 20,
+    "distortion_lr": 2e-06
+  },
+  "unet": {
+    "base_features": 16,
+    "loss": "L1 + 0.1*MSE",
+    "amp": "fp16"
+  },
+  "pretrain": {
+    "samples": 4000,
+    "lr": 0.0001,
+    "optimizer": "AdamW",
+    "noise_variance": 0.001,
+    "synthetic_fonts": {
+      "Times": "LiberationSerif-Regular.ttf",
+      "Verdana": "DejaVuSans.ttf"
+    }
+  },
+  "finetune": {
+    "epochs": 40,
+    "lr": 0.0001,
+    "schedule": "cosine",
+    "optimizer": "AdamW",
+    "hflip": true,
+    "selected_epoch": 39
+  },
+  "split": "89 train / 10 val / 1 internal test per font, seed 1234",
+  "preprocessing": "uint16/256 -> uint8, subtract PSF calibration image (Times CAM01/CAM02)"
+}
