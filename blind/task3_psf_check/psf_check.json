@@ -1,0 +1,182 @@
+[
+ {
+  "level": 0,
+  "r_vertical_line": 3.0,
+  "r_horizontal_line": 4.0,
+  "r_dot": 4.0,
+  "r_measured": 3.5,
+  "r_blind": 2.0,
+  "error_pct": -42.85714285714286
+ },
+ {
+  "level": 1,
+  "r_vertical_line": 7.0,
+  "r_horizontal_line": 4.0,
+  "r_dot": 6.0,
+  "r_measured": 5.5,
+  "r_blind": 4.5,
+  "error_pct": -18.181818181818176
+ },
+ {
+  "level": 2,
+  "r_vertical_line": 16.0,
+  "r_horizontal_line": 14.0,
+  "r_dot": 14.0,
+  "r_measured": 15.0,
+  "r_blind": 9.5,
+  "error_pct": -36.66666666666667
+ },
+ {
+  "level": 3,
+  "r_vertical_line": 24.0,
+  "r_horizontal_line": 21.0,
+  "r_dot": 20.0,
+  "r_measured": 22.5,
+  "r_blind": 19.0,
+  "error_pct": -15.555555555555555
+ },
+ {
+  "level": 4,
+  "r_vertical_line": 33.0,
+  "r_horizontal_line": 29.0,
+  "r_dot": 30.0,
+  "r_measured": 31.0,
+  "r_blind": 27.25,
+  "error_pct": -12.096774193548388
+ },
+ {
+  "level": 5,
+  "r_vertical_line": 40.0,
+  "r_horizontal_line": 37.0,
+  "r_dot": 36.0,
+  "r_measured": 38.5,
+  "r_blind": 35.5,
+  "error_pct": -7.792207792207795
+ },
+ {
+  "level": 6,
+  "r_vertical_line": 48.0,
+  "r_horizontal_line": 44.0,
+  "r_dot": 44.0,
+  "r_measured": 46.0,
+  "r_blind": 44.0,
+  "error_pct": -4.347826086956519
+ },
+ {
+  "level": 7,
+  "r_vertical_line": 55.0,
+  "r_horizontal_line": 51.0,
+  "r_dot": 52.0,
+  "r_measured": 53.0,
+  "r_blind": 51.25,
+  "error_pct": -3.301886792452835
+ },
+ {
+  "level": 8,
+  "r_vertical_line": 64.0,
+  "r_horizontal_line": 61.0,
+  "r_dot": 60.0,
+  "r_measured": 62.5,
+  "r_blind": 60.5,
+  "error_pct": -3.200000000000003
+ },
+ {
+  "level": 9,
+  "r_vertical_line": 71.0,
+  "r_horizontal_line": 68.0,
+  "r_dot": 68.0,
+  "r_measured": 69.5,
+  "r_blind": 68.0,
+  "error_pct": -2.1582733812949617
+ },
+ {
+  "level": 10,
+  "r_vertical_line": 81.0,
+  "r_horizontal_line": 77.0,
+  "r_dot": 76.0,
+  "r_measured": 79.0,
+  "r_blind": 77.5,
+  "error_pct": -1.898734177215189
+ },
+ {
+  "level": 11,
+  "r_vertical_line": 87.0,
+  "r_horizontal_line": 83.0,
+  "r_dot": 84.0,
+  "r_measured": 85.0,
+  "r_blind": 84.0,
+  "error_pct": -1.17647058823529
+ },
+ {
+  "level": 12,
+  "r_vertical_line": 93.0,
+  "r_horizontal_line": 91.0,
+  "r_dot": 90.0,
+  "r_measured": 92.0,
+  "r_blind": 90.5,
+  "error_pct": -1.6304347826086918
+ },
+ {
+  "level": 13,
+  "r_vertical_line": 99.0,
+  "r_horizontal_line": 97.0,
+  "r_dot": 96.0,
+  "r_measured": 98.0,
+  "r_blind": 96.5,
+  "error_pct": -1.5306122448979553
+ },
+ {
+  "level": 14,
+  "r_vertical_line": 107.0,
+  "r_horizontal_line": 105.0,
+  "r_dot": 104.0,
+  "r_measured": 106.0,
+  "r_blind": 103.75,
+  "error_pct": -2.1226415094339646
+ },
+ {
+  "level": 15,
+  "r_vertical_line": 111.0,
+  "r_horizontal_line": 109.0,
+  "r_dot": 108.0,
+  "r_measured": 110.0,
+  "r_blind": 108.75,
+  "error_pct": -1.1363636363636354
+ },
+ {
+  "level": 16,
+  "r_vertical_line": 140.0,
+  "r_horizontal_line": 136.0,
+  "r_dot": 136.0,
+  "r_measured": 138.0,
+  "r_blind": 137.5,
+  "error_pct": -0.36231884057971175
+ },
+ {
+  "level": 17,
+  "r_vertical_line": 160.0,
+  "r_horizontal_line": 155.0,
+  "r_dot": 156.0,
+  "r_measured": 157.5,
+  "r_blind": 161.5,
+  "error_pct": 2.5396825396825307
+ },
+ {
+  "level": 18,
+  "r_vertical_line": 185.0,
+  "r_horizontal_line": 183.0,
+  "r_dot": 190.0,
+  "r_measured": 184.0,
+  "r_blind": 182.5,
+  "error_pct": -0.8152173913043459
+ },
+ {
+  "level": 19,
+  "r_vertical_line": 210.0,
+  "r_horizontal_line": 204.0,
+  "r_dot": 208.0,
+  "r_measured": 207.0,
+  "r_blind": 201.0,
+  "error_pct": -2.898550724637683
+ }
+]
