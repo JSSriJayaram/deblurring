@@ -1,0 +1,122 @@
+{
+ "L15_syn": {
+  "truth": [
+   "a few hours",
+   "of noisy",
+   "nothing to"
+  ],
+  "original CRNN": [
+   "a feW hous",
+   "oI olSy",
+   "nothing to"
+  ],
+  "lm": [
+   "afewbours",
+   "OFnoisy",
+   "nothingto"
+  ],
+  "fine-tuned CRNN (L15-19)": [
+   "afewbourS",
+   "QFnoiSy",
+   "nothingto"
+  ]
+ },
+ "L15_real": {
+  "file": "focusStep_15_verdanaRef_size_30_sample_0001.tif",
+  "truth": [
+   "CsbakHQwDx",
+   "fQnJYAwXSL",
+   "MGRj84LXKs"
+  ],
+  "original CRNN": [
+   "CsbaIzHQvrOx",
+   "fQrtJlAgX5",
+   "MGRB4LXGo"
+  ],
+  "fine-tuned CRNN (L15-19)": [
+   "CsbakHQwQx",
+   "fQnJWwXSU",
+   "NGRjBALXKa"
+  ]
+ },
+ "L17_syn": {
+  "truth": [
+   "a few hours",
+   "of noisy",
+   "nothing to"
+  ],
+  "original CRNN": [
+   "a fw hou7",
+   "ofnohsy",
+   "nothng t"
+  ],
+  "lm": [
+   "afewhours",
+   "onosy",
+   "nothgi"
+  ],
+  "fine-tuned CRNN (L15-19)": [
+   "afewhQurs",
+   "otnpSsy",
+   "nothmgip"
+  ]
+ },
+ "L17_real": {
+  "file": "focusStep_17_verdanaRef_size_30_sample_0001.tif",
+  "truth": [
+   "ShHAKtSw9R",
+   "3qyQYEnfEW",
+   "Kz8kbnpHKu"
+  ],
+  "original CRNN": [
+   "ShHAXSvz8B",
+   "3qvQYtfElW",
+   "KzUkbnpHiKu"
+  ],
+  "fine-tuned CRNN (L15-19)": [
+   "ShHAKtSwBR",
+   "3qyQYEfEW",
+   "KzBkbnpHKu"
+  ]
+ },
+ "L19_syn": {
+  "truth": [
+   "a few hours",
+   "of noisy",
+   "nothing to"
+  ],
+  "original CRNN": [
+   "a fdw hndrS",
+   "0 L nuuV",
+   "noumng to"
+  ],
+  "lm": [
+   "atewsburs",
+   "GEritty",
+   "Bethingt"
+  ],
+  "fine-tuned CRNN (L15-19)": [
+   "afqwhuurS",
+   "GFrtiy",
+   "Bqthmgtd"
+  ]
+ },
+ "L19_real": {
+  "file": "focusStep_19_verdanaRef_size_30_sample_0001.tif",
+  "truth": [
+   "BcsWr xNEn",
+   "kR3DMmvqTN",
+   "nB5Kk25jBT"
+  ],
+  "original CRNN": [
+   "5sczadVf htf Lr",
+   "rU94awdZ4i",
+   "n59225fiP"
+  ],
+  "fine-tuned CRNN (L15-19)": [
+   "EazAfaNYLe",
+   "wGWidWA",
+   "nBBKXZSjBP"
+  ]
+ }
+}
