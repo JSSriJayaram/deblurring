@@ -1,0 +1,23 @@
+{
+  "tile": 384,
+  "stride": 320,
+  "channels": 48,
+  "inputs": "[noisy residual, 4*U-Net output (dot-free bg space), 4*undistorted blurred]",
+  "schedule": "cosine",
+  "choice": {
+    "Times": {
+      "sampler": "one_step_x4",
+      "strength": 1.0,
+      "val_cer": 0.4310483870967742,
+      "val_psnr": 21.10363426208496,
+      "val_cer_unet_only": 0.6164314516129032
+    },
+    "Verdana": {
+      "sampler": "one_step_x4",
+      "strength": 1.0,
+      "val_cer": 0.22026209677419356,
+      "val_psnr": 22.263450050354002,
+      "val_cer_unet_only": 0.333366935483871
+    }
+  }
+}

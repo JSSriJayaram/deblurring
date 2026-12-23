@@ -1,0 +1,75 @@
+{
+  "level": 15,
+  "iters": 12000,
+  "patch": 384,
+  "batch": 8,
+  "timesteps": 1000,
+  "residual_scale": 0.25,
+  "choice": {
+    "Times": {
+      "sampler": "one_step_x4",
+      "strength": 1.0,
+      "val_cer": 0.4310483870967742,
+      "val_psnr": 21.10363426208496,
+      "val_cer_unet_only": 0.6164314516129032
+    },
+    "Verdana": {
+      "sampler": "one_step_x4",
+      "strength": 1.0,
+      "val_cer": 0.22026209677419356,
+      "val_psnr": 22.263450050354002,
+      "val_cer_unet_only": 0.333366935483871
+    }
+  },
+  "test_40": {
+    "all": {
+      "cer_unet_dotfix": 0.784361559139785,
+      "cer_diffusion": 0.7071370967741936,
+      "psnr_unet_dotfix": 17.710296154022217,
+      "psnr_diffusion": 17.70088834762573,
+      "cer_sharp_reference": 0.20961357526881716,
+      "ourocr_cer_unet": 0.43360719086021504,
+      "ourocr_cer_diffusion": 0.4130695564516129,
+      "ourocr_cer_sharp": 0.0,
+      "plain_psnr_blurred": 13.896634080402725,
+      "plain_psnr_unet": 17.710295862384044,
+      "plain_psnr_diffusion": 17.700887930136894,
+      "ssim_blurred": 0.45663195300419473,
+      "ssim_unet": 0.8756231685608082,
+      "ssim_diffusion": 0.8369537297005278
+    },
+    "Times": {
+      "cer_unet_dotfix": 0.8653225806451612,
+      "cer_diffusion": 0.7840221774193548,
+      "psnr_unet_dotfix": 17.68995304107666,
+      "psnr_diffusion": 17.635917282104494,
+      "cer_sharp_reference": 0.2581149193548387,
+      "ourocr_cer_unet": 0.5259072580645161,
+      "ourocr_cer_diffusion": 0.4898689516129032,
+      "ourocr_cer_sharp": 0.0,
+      "plain_psnr_blurred": 14.186394628769358,
+      "plain_psnr_unet": 17.68995273955243,
+      "plain_psnr_diffusion": 17.635916692326585,
+      "ssim_blurred": 0.4606887080184281,
+      "ssim_unet": 0.8744530847662018,
+      "ssim_diffusion": 0.8257129340729549
+    },
+    "Verdana": {
+      "cer_unet_dotfix": 0.7034005376344086,
+      "cer_diffusion": 0.6302520161290321,
+      "psnr_unet_dotfix": 17.730639266967774,
+      "psnr_diffusion": 17.765859413146973,
+      "cer_sharp_reference": 0.16111223118279572,
+      "ourocr_cer_unet": 0.341307123655914,
+      "ourocr_cer_diffusion": 0.3362701612903226,
+      "ourocr_cer_sharp": 0.0,
+      "plain_psnr_blurred": 13.606873532036095,
+      "plain_psnr_unet": 17.730638985215656,
+      "plain_psnr_diffusion": 17.76585916794721,
+      "ssim_blurred": 0.4525751979899614,
+      "ssim_unet": 0.8767932523554147,
+      "ssim_diffusion": 0.8481945253281008
+    }
+  },
+  "note": "U-Net = frozen level-15 v3 bundle; ourocr = level-12 robust CRNN; background = median-filtered PSF calibration image (removes the centre dot)"
+}
